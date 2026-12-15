@@ -1,0 +1,679 @@
+[Music]
+[Music]
+hello uh welcome to uh marketing
+analytics course this is Dr shag chatari
+from Viti kakur who is taking this
+particular course for you and uh today
+this is week one session five so till
+now we have uh discussed about a little
+bit of art programming we have started
+with vector and then we have also dealt
+with uh numeric and categorical Vector
+Factor vectors we have also talked about
+uh matrices and data set so till now we
+have not come into the marketing
+analytics per se we are still dealing
+with basic data uh analytics so whenever
+you have some data how to clean them how
+to deal with them and Etc so today I
+will actually bring in a little bit of
+flavor of marketing but still today the
+major Focus will be how to handle
+data so in your uh files you will see
+that there is a W1 s5r file so I have
+opened that particular file which is R
+file and you will see that uh there is
+also a data file that has been given to
+you and that file is called sample Hotel
+data. CSV so we will today deal with
+these two files one is this W1 S5 that
+is Week 1 session 5. R file so I would
+suggest again keep your console clean
+keep your global environment clean leave
+whatever is there in the fourth quadrant
+and in your second quadrant where the
+editor is open only w1s
+5.4 R should be open any other file
+should not be open at that particular
+part so when we are at this particular
+stage where uh everything is clean my
+console is clean my uh global
+environment is clean and the only this
+file is open we can further work on it
+so let us
+start so as you know that the uh file
+that we are working on with this sample
+Hotel data.csv this is actually uh more
+related to the kind of research work I
+do and I will try to show you that what
+this particular this is a subset of the
+data that I have collected for one of my
+resarch work so this data looks like
+this and I will a little bit make it a
+little bit bigger so that it can be seen
+and okay so now if you can see this you
+will see that there this is a CSV
+file and there are lots of data rows
+that are available and probably a few
+columns are also available and before I
+jump into the data analytics of this
+particular thing I would want you to
+want to explain to you what this data
+has so this data has been collected from
+uh some uh website which is his uh
+review website uh where uh people
+actually post their online reviews so uh
+it's a very popular review website and
+from where we have collected so there
+are around 40 randomly selected 40 uh
+hotels and for each of the hotel we have
+selected some of their reviews probably
+almost all of their reviews till a
+certain point of time and it was
+collected long back around if I am not
+wrong around uh probably 5 years back so
+we have this data was collected and then
+lots of research paper has come up on
+this data but I will focus on a simple
+problem here so when you post a review
+if you would know that ever if you have
+ever posted a review or if you have ever
+seen a review that has been posted in
+online you will see
+that that people actually post lots of
+stuff they give a overall heading of the
+review and then the content of the
+review now here we are not doing any
+kind of text mining at least in this
+class so I will not go into the table uh
+heading content or the or that actual
+text content of the review but along
+with that you also give from one star to
+five star one kind some some some
+quantitative uh rating and along with
+that you also give along with the
+quantitative rating sometimes in some of
+the uh review websites people actually
+ask for uh other attribute wise ratings
+as well so by attribute wise rating I
+mean to say let's say value for money or
+location or or quality of the food
+quality of the rooms and so
+on so this is this data set also has
+those kind of stuff so the the First
+Column is the hotel name the second
+column is the overall review review
+overall rating so this talks about the
+overall review the in a 1 to five point
+scale whatever you have given then the
+date in which the review has been posted
+the month of visit in which month he has
+visited the reviewer type whether he has
+visited uh as a family or or let's say
+with their business colleagues or with
+his spouse or solo even solo alone and
+then there are six attribute wise rating
+that means different aspects of the
+hotel you have given rating so value
+location probably slep quality and then
+if you go ahead rooms and then
+cleanliness and service so these are the
+six aspects based on which people have
+given this rating and we have this data
+set so again I will ask you at this
+point please pause the video and
+probably before you go ahead in the
+video please pause the video and think
+probably for 2 3 minutes that if this
+kind of a data set comes up to me what
+will I do with this data set but I let's
+say I am one of the hotel owners so out
+of these 900 something reviews that are
+there probably around 100 reviews of for
+me for my hotel so then if that is the
+case if let's say or around 50 reviews
+are for my hotels and that is the
+reviews that I've got then what will I
+do with this data
+set so you can think a little
+bit what you can do some of the possible
+options when I asked the same thing in
+my uh my class some of the earlier uh
+answers that I've got from the students
+is that one hotel can know that what is
+his overall power performance so what is
+overall performance he can get a
+probably all the so if there are 50
+reviews and there's overall rating he
+can get a mean value of that rating so
+that will give him an idea that how much
+is the average and mean and standard
+deviation might be also there so that
+will give an idea that what is the
+average uh satisfaction score of the
+people uh regarding that particular
+hotel and they will also know that how
+that varies a little
+bit so
+then somebody might want to ask that
+okay so there every time when we try to
+create a marketing story there is a what
+there is a why and there is a
+how so the what part is given that okay
+I'm doing good or bad then the average
+so I can get my uh hotels mean value I
+can get my competitor's hotels mean
+value as well or even if if I do not get
+only the competitors I can get the
+overall industry average as well
+and then I can compare My overall
+performance with the industry average
+that is one
+step but that is the primary step that
+you have to do now let's say once I find
+out that and I found out that okay I am
+not doing very good I am doing a little
+bit lower than the
+average then comes that okay so if I'm
+doing a little bit lower than the
+average why the next question is why why
+why I'm doing a little bit lower than
+the average obviously the second
+question so then you might be actually
+finding out all possible options which
+can actually lead into this thing so
+there are VI scores available how so
+ideally ideally we also have six aspects
+if you have seen these are the six
+aspects based on which people also give
+reviews so either you are good in those
+six aspects or bad in those six aspects
+in comparison to your industry average
+or in comparison to the competitors so
+then question comes in that in which of
+the aspects out of the six aspects I am
+good and which of them I am bad so that
+might probably give you a little bit of
+hint about why you are performing bad if
+you find out that there are two aspects
+or three aspects out of those six where
+you are much lower than the industry
+aage then they are the possible
+reasons now next comes how how means
+that should I improve if I aspect one
+aspect two and aspect three if this
+three aspects are doing bad which one
+will I improve and how will I improve so
+this is a very classic problem so this
+comes under the overall problem of
+resource allocation which we'll do in in
+a later class a little bit of uh service
+improvement which also comes under the
+perview of operations and marketing
+together whatever be the case it is A1
+A2 A3 for a analytics point of view this
+is A1 A2 and A3 and I want to know that
+which one I should focus more think
+about a situation let's say let's say
+that there
+is you are a student and you got around
+63 as your overall score 63 overall and
+this overall score came up from let's
+say quantitative ability and
+lrdi and English these are the three
+things that contributes to this 63 the
+overall average is
+75 and you did lower than the average
+let's say you have you have done
+that now quantitative ability you got 78
+ldi you got let's say 82 but English you
+got 54 something like that and the
+average the in the the average of other
+people in in this group is let's say
+here it is 80 so you are a little bit
+lower than that here it is let's say 90
+so you are still lower than that but
+here it is let's say around I don't know
+let's say
+69 so if I ask you now that which one
+you should focus on you see that here it
+is min -2 here it is min -8 and here it
+is almost minus5 so a common sense is
+that okay I will focus on English
+because English is something what I'm
+doing most bad in comparison to the
+average but then some if I tell you that
+okay the score is this score is
+calculated in a different way the when I
+calculated this score 63 and 75 I didn't
+give equal weightages to all these three
+aspects I gave let's say 60% to this
+somehow I don't know let's say 30% to
+this and 10% to this this might not add
+up to 63 but I'm just saying that if the
+weightages are different if the
+weightages are not same then this
+distance alone does not say me anything
+I have to also consider the weightages
+so in some way or other I have to find
+out these weightages how much is the
+weight for the aspects that I have in my
+hand the story does not end here as
+well the story has another line so let's
+say you find out that now based on this
+it is is 60% but you are almost closer
+to q and a quantitative ability so
+though it is 60% you will not focus on
+quantitive ability because the distance
+is very low you might probably focus on
+ldi because the distance is minus8 and
+that has 30% importance so that has
+pretty good importance so you focus on
+ldi you decided that I will focus on ldi
+but then you came to know that till now
+we have not taken help of anybody in in
+the exam preparations and you came to
+know that okay you have a person in your
+family let's say your younger your elder
+brother or elder sister or your father
+or mom who is a professor of English who
+can actually help you in English very or
+or any any verbal ability very very
+easily he can actually contribute it
+very easily and you have not taken his
+help till now on the other hand for Elia
+you have to go to a coaching Center and
+you have to get uh you have to actually
+pay a lot of money to improve your score
+in other words I'm trying to say that
+let's say improving English is easy and
+improving ldi is a little bit tough if
+this information comes in your hand now
+then again the situation changes you
+cannot only depend on this you cannot
+only depend on this then another
+variable comes into the picture which is
+the cost so that's how I'm trying to
+create the story there are lots of
+aspects in the
+story now coming back to our problem
+let's say I want to find out I'm a hotel
+and I want to find out that out of these
+three aspects which one I should focus
+on first thing is to know that which one
+I'm doing worse whether I'm doing worse
+here or here or here where the distance
+is higher that is the first step the
+second step is that I have to find out
+which of these distan is more important
+than the other one where I will focus
+more where the customers who are giving
+review if they are saying that I have
+got very bad review three or two out of
+five why it is that is it they are
+giving more Focus to Sleep Quality or
+they are giving more Focus to let's say
+rooms or the location or the food which
+one I have to find out that how to find
+out that if you have done a little bit
+if you think a little bit you will
+understand that I my B column is my y
+variable and column F to column K is my
+X variables and I can do a regression to
+find out that how these six aspects
+impact my y
+variable so that is what we are at the
+end of the day going to do step by step
+with this data so in the first step what
+we will do is we will collect this
+particular data read this particular
+data
+and then we'll try to find out that what
+are the various things that I can do
+with this
+data how I can find out a basic details
+about the data and then after that I
+will try to see that how people are
+giving different relative importance to
+different aspects aspect one aspect two
+aspect three and so on how they are
+giving different importance to different
+aspects
+then I might also want to know that
+let's say some people let's say in the
+in the same example that I was talking
+about in this particular example where Q
+and A ldi andine English is there there
+will be some people who are from high
+Quant background they have studied in
+let's say let's assume that they have
+studied in let's say engineering and and
+probably the science subjects and Etc so
+they are
+a little bit more quantitative oriented
+and there will be some people who will
+be not so much quantitative oriented so
+the guys who will be quantitive oriented
+will might give more vitage to Q&A and
+the guys who are not so quantitive
+oriented might give more vitage to
+English so if there are different people
+in the in the in the selection body who
+decides that how much weightage to be
+given to Q&A ldi and verbal ability
+then the the the weightages given are
+also different for different kind of
+people so that is something is also an
+interesting story so for example here if
+I know that out of the six aspects I
+know that okay service is more important
+but if I by chance find out that for a
+customer who is traveling alone service
+is not that important because he
+generally do not get take all the
+services he just probably goes into the
+restaurant eats goes to the bar uh have
+some drink and then go back to his room
+that's all on the other hand a person
+who is traveling with his friends or
+family will take lots of services he
+will go he will eat in the morning
+probably go go in the lunch because his
+kids want to have a little bit fun his
+family members want to have a little bit
+fun so all the various aspects of the
+hotel like the like the swimming pool
+and the and and the restaurant and the
+free morning breakfast etc etc
+everything he will take and that's why
+the service requirement is much more for
+you if that is something that we can
+find out from this kind of a data then
+that's also a new insight and that is
+also something that will help in for a
+marketer so given that as the background
+I will start this particular
+coding so first job
+first so I will I will go here and first
+thing I will do is I will to read a data
+set I will set a working directory so I
+have kept this W1 S5 . R and my data set
+in the same folder so I can just go to
+session working directory to source file
+location that sets my working directory
+then line number one the data set name
+is sample Hotel data.csv in the last
+video I have shown you how to read and
+write a data set so I am reading a data
+set and I'm saving the data set in the
+name of data d a d Capital so that's the
+data
+set so once you read the data set the
+best thing to do is to see the structure
+of the data set so how to see the
+structure of the data set the easy form
+function is St and then within bracket
+data so the moment I see that this is
+what comes up the structure of the data
+set the lots of things have come up and
+I will try to explain one by one what
+these are so at the first line it is
+saying that it is a data frame so
+whatever you told the this guy is a data
+frame which has 942 observations of 11
+variables so this guy has 942
+observations that means 942 rows and 11
+variables now it is also giving me
+listing down the variable names so the
+first one is Hotel name City the second
+one is probably review overall rating
+and the third one is date of review
+fourth one is month of visit and so on
+and it is also telling me what are the
+various types of these guys so the first
+one hotel name city is a factor variable
+with 23 labels 23 labels means there is
+actually 23 unique hotel names are
+there then comes the review overall
+rating that is in a 1 to 5 point scale
+you are giving overall rating that so
+that is a integer variable the date of
+review here it has been taken as a
+factor variable so if I want to do
+anything with this I have to change it
+to its date form and in a later class if
+it is required we'll show you how to
+change a factor variable to its date
+form if it is required if it is a date
+actually so there is a function called
+as. Date uh if you want to know now you
+can go and search and find out how that
+works as dot date so fact it cannot
+change a factor variable directly you
+have to change the factor variable to
+its character form and from the
+character form you can change it to date
+so you have to first change it to as.
+character and then you change it to
+character form and then as do dat so I
+would suggest you to just Google it up
+and then and in a in a different class
+if it is required we will also show you
+then review type review type is like
+there are five levels whether you are a
+visited as a Caple or visited as a
+businessman or whatever and then these
+are the six aspects which are also there
+they are all
+integers so next I I've cleaned the
+console now I also want to know the
+names the column names of the data set
+so if I just run this line it gives me
+the column names these particular names
+within bracket data will come handy when
+you write the codes later you see that
+there will be lots of codes that I will
+show you in the late at later point of
+time you will see that uh the codes are
+probably two three sentences long now I
+have not written those those codes in
+one single line one single go I have
+when I was writing the code for this
+particular class I was doing iterations
+I was doing mistakes and whatever code
+you see is the final no mistake version
+of this particular thing but ideally
+it's it's a iterative process and you
+slowly learn how to code and you make
+mistakes and when you make mistakes
+these small small things like names of
+data and St Str of data these small
+things comes in handy to find out where
+this particular mistake is for example
+this names within bracket data which giv
+me the column names will come in handy
+to know that which column number is
+associated with which column name for
+example rating service is 11th this
+information will be needed when I go
+ahead at a later point of time and I
+will show you so that's why names.
+data then head of data so head of data
+will actually print the first
+six observations the top six
+observations so this is how it is looked
+like the first is Hotel name City and
+like Bombay Hotel jaur and then coffee
+adomar Resort varar and then this is the
+first six overall rating this is the
+first six dates first six month of visit
+and so on so often times we also print
+it to see the data set we can also see
+the data set by running the line number
+eight view. data or I can click on here
+click here both will do the same job
+which will give me a spreadsheet like
+view of the data set so this is how the
+data set looks like if you do not want
+to open in CSV file in your Excel if
+there are lots of uh rows it is not
+suggested that you open in Excel in that
+case you will open here using few data
+set now the question comes up the first
+one is whether I'm doing good enough or
+not that's the first question so to do
+that what will I do I will find out the
+average of my hotel and average of all
+other
+hotels fair enough average of my hotel
+and average of all other hotels probably
+my competitor hotels here the hotels
+were hosly conncted so I do not know who
+is competitor of whom so I we randomly
+selected around 40 hotels so all the
+hotels so we have done this in the last
+class how to summarize data so I see I
+am calling a library called
+dplr we have you have to install it if
+you is it is not there
+and once you have actually installed it
+and and it got you called this Library
+dpyr you have to go to summary One
+summary 1 is the name that I've given
+summary 1 is equal
+to data this is the original data set
+and then this piping sign and then Group
+by Hotel name City so Hotel name city is
+the First Column of your data data set
+so you are breaking the whole data set
+based on Hotel name City so Hotel based
+on Hotel name you are actually breaking
+the whole data set and
+then in the next
+step you summarize the
+data you summarize the data in such a
+way such that or is equal to summarize
+means a new data set will be created the
+previous data set will not be appended
+with anything a new data set will be
+created and where or is equal to mean of
+review overall rating so what will it
+give it will give something like this so
+let me just clean it
+up so what will it give it will give
+something like this it will first create
+a hotel name
+City and A1 A2 A3 are the hotel names
+let's say and then it will create a
+overall rating so a different this thing
+which is O is equal to mean of overall
+rating so
+o and it will actually if the A1 hotel
+has 10 reviews so those 10 reviews mean
+will come here
+so mean of overall rating of a1s and
+then mean of overall rating of A2 and
+mean of overall rating of A3 and so on
+that will come up here so that is
+something that I am expecting so if I
+just run this
+line you will get summary one which is
+exactly what I told so each of these
+hotels there are 23 hotels and
+corresponding overall ratings now let's
+say I also I told that I also want to
+know
+that why I am doing bad it is overall
+rating I'm doing bad I understand I my
+hotel is not up to the Mark I understand
+but why the question is
+why so then I have to so in the previous
+lines I have added this part only this
+part is what I have added so don't get
+scared there are three four lines but
+don't get scared what I do
+over and above whatever I've done this
+or is equal to mean of overall rating
+then I wrote
+comma then vfm value for money this is a
+new column again I'm adding on the
+summary data set so vfm is equal to mean
+of rating value and why did I put comma
+na RM isal to
+True can do you remember that is because
+that there are any values so be if this
+particular column has any values then
+you cannot do mean because mean will
+give you not available there are some
+missing values it will give you okay I
+do not know what to do with these
+missing values so okay no result so you
+have to write na. RM is equal to true we
+did it in the last class so that means
+we have to remove the na value before I
+do the mean so here the first one is vfm
+which is mean of rating value which is
+value for
+money then lo lo stands for location
+which is mean of rating location again
+na. RM is equal to true and then service
+quality RMA stands for I think rooms cln
+stands for cleanliness and SRV stands
+for service so all the six aspects I'm
+finding out the mean and if I just find
+out the mean if I run this line number
+one to line number uh 19 together I have
+to run because all of these things are
+in the same code if I just run this I
+get a better version of summary so which
+has the hotel name and then there is
+overall rating or and then there is all
+this rating so here I can probably a
+little bit sort them up also so here if
+I have sorted up B on the overall rating
+I know that let's say this guy this this
+uh scroll down version let's say this
+guy 2.85 is not doing good but 2.85 is
+not doing good because of what not
+because of location because location is
+pretty good enough probably because of
+cleanliness so something like that a
+basic idea I sometimes get so what I
+will do in the next probably two minutes
+is that I will find out I will change
+this particular data to a data data
+frame form still in data frame form I am
+ensuring it that it is in data frame and
+then I am taking the 16th and 17th row
+of data frame so if I see the summary
+see somehow I find found out while I was
+creating this that 16 and 17 both are
+from R Killa so by Chance the two two
+hotels that has been taken are from the
+same city so I'm taking these two and
+they probably they are not their each
+other's competitor I do not know so it's
+it's just a dummy data set I am not
+trying to say anything about the hotels
+but probably they are competitors so I
+will just collect this 16 and 17 and
+then so I am taking 16 and 17 as the row
+number nothing nothing after the comma
+means all the columns I'm subsetting
+this data
+set so now as I have subsetted this data
+set and I have only summary two where
+only two hotels are there you will see
+the two hotels data is there so I can
+know that okay which hotel is doing good
+which hotel is doing bad so as I was
+telling that if you want to compare with
+your competitors you can do that and you
+can also create a bar plot for to do
+that you can you can give a graphical
+view of that by doing a b plot and that
+is that is the part that we'll do in the
+next video thank you for being with me
+for the in this particular video and I
+will come back in a few minutes thank
+you

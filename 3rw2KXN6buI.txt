@@ -1,0 +1,674 @@
+[Music]
+[Music]
+hello everybody uh welcome to marketing
+analytics course this is Dr shag from
+vti kakur who is taking this course for
+you uh we are in currently in week 11
+and this is session three and we are
+discussing about sentiment Mining and
+text uh under text Mining and sentiment
+analytics and we are trying to find out
+till the last class we have found out
+that how why we can use various kinds of
+lexicons which are libraries to to get
+sentiment from a data set so in this
+particular class we will actually do
+that in hand and then we will also try
+to find out certain other insights from
+this particular thing so the data set
+that I'm going to use is the same old
+data set which has been used in week one
+so let me just open the data
+set so this is the data set that we have
+if you know the hotel review the review
+title at the second column then the
+overall rating in the third column and
+the review content in the fourth column
+so this is the same data set which we
+will be using and I have Cent do s2. R
+which is another R
+file with which we will be doing our
+work in this particular session so first
+job in any any this any kind of this
+thing the first job is to read the data
+set so we first will read the data set
+to read the data set the first thing
+that I have to do is to set my working
+directory to source file location so
+this is something that I'm doing and
+then the second step is to read the data
+set so data is equal to this is a is
+equal to sign read. CSV read. CSV is a
+is a code that reads the Cs CV file and
+the hotel data set is Hotel review. CSV
+file which is the same CSV file which
+has kept in session three uh which we
+have also used in session one also of
+this
+week and then header is equal to
+true so I run
+it once I have run it need to check the
+structure of the data so the structure
+of the data say that you see there is a
+a review title and there is a review
+Hotel name City and there's a review
+title Hotel name city is about the name
+of the hotel and review title is about
+the title of this particular review and
+then review is overall rating and then
+review content so these kind of things
+are there some basic things are
+there so then what we will do the first
+job is in in any any data analysis the
+first job is is that you got the raw
+data from there you have to convert it
+to a
+corpus from there you have to clean the
+Corpus so after cleaning the Corpus you
+have to uh let's
+say uh do data mining in this case
+tokenize and then for each token that
+since each word is a token find
+sentiments and
+emotions and with this we will do some
+analysis so this is our steps that are
+involved now if I want to know that uh
+what what what I'm going to do here is
+that we remember we will be using
+lexicons
+lexicons are basically
+libraries with pre-leveled wordss so
+pre-labeled wordss where wordss are
+either has been labeled as
+sentiment or has been labeled as
+emotions or has been scored as sentiment
+so
+sentiment
+scores these are the three choices that
+we have and for that we have three
+lexicons basically if you remember in
+the last class we discussed there are
+lexicons there are
+lexicons so three lexicons lexicon
+number one is
+being lexicon number number two is
+NRC uh also known as
+imox and next number three is
+aine so being only says whether it is
+positive or negative that's all this guy
+says positive or negative and then eight
+emotions and this guy says minus5 to + 5
+in this Continuum whatever scod that do
+you have and then these eight emotions
+are there are four negative emotions and
+four positive emotions the negative
+emotions are basically uh
+sadness and then uh
+disgust and then
+anger and uh s and fear these are the
+and in this case there are eight classic
+emotion the basic emotion s are like
+joy and then
+probably uh uh
+anticipation and then here it is
+surprise and the last one Joy
+anticipation surprise and the fourth one
+will be uh let's say
+uh
+Delight oh no trap TR the fourth one if
+I'm not wrong fourth one is
+trust so these are the eight basic
+emotions based on which the scores are
+given if my focus is only to find out
+positive sentiment or negative sentiment
+I will use being if my focus is to use
+the emotions course also we will use
+this NRC library or imox library and
+that is what we are going to do now so I
+have read the data so as I told before
+after reading the data I have to change
+it to Corpus and I have to clean the
+Corpus so this is something that I'm
+going to do now so the library that will
+be required is
+TM so I call this TM library and here
+I'm changing it to my Corpus and data
+dollar review content which is the text
+of the review is my my data set with
+which I will play so data isal dataor
+Corpus is equal to Corpus and then
+Vector Source data dollar review content
+and I have read that and this Corpus of
+942 elements has been created so if I
+want to print the Corpus it will just
+say that I have 942 documents right now
+and if I want to inspect the documents
+at least the first 10 is the same old
+code and these are my first 10 documents
+so uh so I I and my wife had booked
+tonight which is the seventh document
+and 3 days stay it was raining all time
+the resort is around couple of
+kilometers to the top of the main road
+blah blah blah so this kind of thing is
+there fair enough so
+now but the next job is I have to change
+it to the lower me all the text I will
+change it to the lower
+case why will I change it to the lower
+case yes so that but this this two
+things are understood equally let's say
+somebody
+says and somebody
+says and somebody
+says these three things should be
+same all will be converted
+to this will be the case so I have to
+make sure that these three guys are con
+considered as the same word so so that's
+why I will change it to
+lower then I remove the numbers from the
+data set the whole the Corpus from Whole
+Corpus I am uh I'm removing the
+numbers then I am removing the stop
+words
+also fair enough what are the stop words
+that are currently there if I just write
+stop words and like this so these are
+the stop words like I me my myself we
+our yourself these theirs some of the uh
+some of the other things like while
+through of
+how so there can be some pronouns
+some
+conjunctions some wh words all of these
+things are your stop Words which has
+been removed from the data set I remove
+the punctuation
+also and I remove the white space Also
+so once I removed all of this thing this
+data set has become clean data now I
+have to convert this clean data to
+understand this data set ultimately is a
+corpus which is a text data and there
+are some TM Library can work with this
+kind of a corpus not other libraries can
+do that so some other libraries require
+some other kind of uh data set
+requirement and a very basic kind of
+data set requirement in Text data is the
+character form so you have change it to
+basic raw character form so so I have to
+do that again I have to change it to
+basic raw character form so if I see
+Corpus
+clean
+dollar and then let's say
+one if I
+just so so wait a minute so if I just
+try to see the how the Corpus C looks
+like it's a large simple Corpus and the
+content is the first content is this the
+second content is this where the content
+is there and correspondingly the other
+details are also there so if I want to
+inspect the Corpus
+clean first element it will look like
+this kind of a
+text so what we are trying to do right
+now is we will be applying a identity on
+the Corpus
+cleen so what is the identity function
+identity function will only take the
+text of it identity function will take
+the text of it and put it in this text
+column and then strings as factors so
+change the strings to the factors this
+is false so do not when you convert to a
+data frame do not consider the strings
+to be factors keep it strings that means
+Keep It
+characters so that is how I'm changing
+the data
+set so now that I have changed
+it I got this thing see here I got a
+data frame of 942 observations where
+each observation each cell is a cleaned
+data file which is a cleaned text file
+and there is no punctuation there no
+Capital numbers are there and anything
+is there so the data frame is data
+frame and if I just say that okay first
+row this is looks like this this is the
+first one second row will look like this
+so each are text which no space no no
+Blank Space more than one one space bar
+on not there no numbers are there no no
+punctuation is there no stop wordss are
+there clean Corpus value is what I'm
+getting now what does this nercy and Etc
+will be doing Nery to to to for example
+let's say bing bing as I told Bing is a
+library which talks about positive and
+negative so if I just uh call the
+libraries
+first so let's these are the libraries
+that we'll
+need so I will call the library one by
+one okay so there are some Library which
+are not there like tidy text is not
+there and tidy text is only not there so
+I will have to install tidy text so
+install
+packages and then tidy
+text so let it get
+installed so tidy text is is the the in
+the last class we were discussing uh in
+terms of uh uh in terms of this
+particular link We were discussing that
+in that link we found the Tidy text is
+the library for where this NRC and Etc
+things are kept for example if I just
+open the
+link tidy
+text sentiment analysis
+okay so let me installed
+[Music]
+one
+3.6.2 uh so till now we have just
+converted the Cass file to the uh
+character file and it is a clean version
+of the character as I just have shown
+you so right now what we will do is we
+will try to find out what are the
+sentiment in each of these things so the
+library that we will be required is
+these four libraries so I will call them
+so tidy Tex is the same Library the the
+the thing that we are discussing in the
+last class about the uh library that has
+been created and we have dis we were
+discussing in this website how how uh
+tid test can help so so so we have
+discussed all of this thing in the last
+class so this is something that we are
+using now in the ID text we work for our
+version 3.6.3 so if you have a earlier
+version please download and install a in
+latest version of R and then you call
+this libraries so next what we will
+do is see what is our purpose here what
+what is the thing that I'm going to do
+here so I have a data frame with 942
+observations and one column each column
+is one text each column is one text from
+here I want this particular columns 942
+observation again I want the positive
+sentiment how many words are there in
+positive sentiment how many words are
+there in negative sentiment and if I'm
+using imox then all the eight emotions
+each of these eight emotions how many
+words are there this is what I want and
+then rather I want at the end total
+sentiment total sentiment I have I can
+write it as sentiment is equal to uh
+probably positive minus
+negative so something like that is what
+I am trying so here how many uh columns
+are there two columns here eight columns
+here and then last one uh sentiment
+column so total 11 columns are there so
+that's why you are creating right now A
+blank Matrix a is Matrix
+zero n row N row means number of rows
+that is dim data frame one what is dim
+data frame one so let's just write down
+what is De of data frame de of data
+frame is the dimension of data frame
+which is giving me uh 942 comma 1 that
+means this data frame has 942 rows and
+one column dim data frame one is only
+the first entry of this thing which is
+942 so basically I'm writing that but
+I'm creating a matrix which has 942 rows
+and 11 columns 11 columns why because
+one is positive one is negative then
+eight emotions and then the total
+overall sentiment all of these things
+are there so the values will be the
+count of words that means in document
+one how many words are there in positive
+sentiment that will be in the positive
+one how many words are there which is
+associated with negative sentiment that
+will go to the negative one and then how
+many words are associated with with
+anger fear blah blah blah all of these
+things will be
+populated so I'm creating a matrix like
+that then what I'm doing is I am write
+running a for Loop so this is a for Loop
+which starts from here and ends here so
+let's just assume to understand what
+this thing is let's just assume that I
+is equal to 1 so I is equal to varies
+from 1 to 942 D data frame 1 means 942
+so I is varying from 1 to 942 but let's
+assume I is equal to 1 what then is
+happening when I is equal to 1 then this
+is basically the
+fast text the text of the fast entry so
+what I'm doing is I am creating tokens
+for those Tes so wordwise tokens so I am
+just running this so if I'm running this
+what are The Tokens The Tokens are
+basically they're breaking this thing
+into wordss so Place nice stay close
+Railway uh station owners base so I can
+create tokens as S as even even
+sentences also or something like that
+also so here we are creating Word wise
+token each word is one token so I have
+20 into one that means 20 unique words
+are there in this particular text then
+what I'm doing just check this part that
+I am using one by one H so I will just
+run this much okay copy this much and
+pasted it here so I am picking up tokens
+and then inner join sentiments from nerc
+so if I done this it will just say that
+out of all these words that I have in my
+tokens in my tokens which words are
+having these are the words out of these
+20 Words which words are associated with
+certain sentiment or emotions from this
+NRC library now first time you run this
+first time you run this NRC it will ask
+that why don't you install a library
+called Text data so you have to again
+install a package called text Data then
+again you run it it will say that okay
+there is a uh there is a researcher
+called sa Muhammad who has created this
+Library so he will say that uh okay
+before you can use this Library why
+don't
+you give me the uh credit for this
+particular thing so you have to write
+one and then press enter you will face
+these things I'm telling you so once
+you press one and enter Then 127 MB file
+will get downloaded which is actually
+the library so after that gets
+downloaded only you can run this so I am
+not doing that in this particular video
+because that will take time uh m in my
+case it is already downloaded so now I'm
+using this nercy Library so nercy
+library has 8 emotion s and two
+sentiment positive and negative so after
+that what I'm doing is I'm joining it
+and in this joint what I'm getting is
+for every
+word corresponding sentiment and emotion
+is getting so for example here there is
+a world card recomment which is
+basically a positive sentiment and the
+emotion associated with this word is
+trust similarly there is a festival
+which is a positive sentiment and the
+emotion that are associated with this
+word is anticipation so we anticipate
+what will happen in a festival we wait
+for a Diwali or Durga Puja then the joy
+and then a surprise so these are the
+certain certain I would say emotions and
+sentiments that are associated with
+certain wordss so for first entry only I
+found basically one two words one is two
+positive
+words and three sentiments or four
+sentiments probably
+each has a count one see positive has a
+count two this and this trust has a
+count one anticipation has a count one
+Joy has a count one and surprise has a
+count one so other guys are not counted
+then what I'm doing I will be running
+one step ahead now this guy will give
+count up to this point if I just copy
+and paste and run this is giving me the
+count they are saying that anticipation
+there is one word Joy there is one word
+positive there there is two words as I
+told then what I'm doing then I'm
+spreading it up spreading it up means
+I'm making it looking like this
+anticipation Joy positive uh surprise
+trust and corresponding count so
+whatever was the view uh previously I am
+just converting the view in a rowwise
+now comes the next step now remember we
+with this thing what we are trying to do
+we will be mutating means changing this
+particular thing such that I have how
+many positive I need all the 11 counts I
+need uh the positive
+count I need the positive
+count the negative count the four eight
+emotions
+basically and sentiment all of these
+things I need so by chance if some
+sentiments are missing they should come
+as
+Zero by chance some sentiments are there
+they should come as corresponding
+counts so this count should be there
+this count should be zero in this
+particular case so how I can ensure that
+that this count will be zero to ensure
+that I am writing this particular
+function you see I'm writing PO is equal
+to if else function there's the E
+function which says by chance positive
+exists what does this positive exists
+mean for example let's say in this
+particular thing do you think anything
+called let's say b or a A or B is not
+here right now or let's say my name
+swagato there is nothing in my name
+swagato so if I just say
+exists
+swagato it will say false there is
+nothing called Swagat in my global
+environment but if I say exist
+and then write data it will WR say true
+or if I write exist data frame it will
+say true because there is a data here
+there's a data frame here similarly if I
+say exists
+here positive positive is there which is
+a value of two so then I'm saying that
+if positive exists then put positive
+whatever corresponding value otherwise
+zero
+for example negative does not exist so
+any G this value should be zero trust
+exists so trust should be whatever the
+value of trust has come up which is one
+but joy does not ex oh joy also exist
+but let's say sadness does not exist so
+corresponding value should be zero so I
+am manually populating all the values
+based on the check that whether that
+particular sentiment is existing in this
+particular document or not and last
+sentiment is equal to positive minus
+negative so everything I'm doing so now
+if I run this
+much if I run this much and and and
+populate
+it I will say that so this was the
+initial anti service enjoy surprise up
+to this point you have got from the
+previous calculation then the rest like
+positive negative anticipation surprise
+sadness anger and there were three more
+variables which has not been printed
+here these are the calculated one so
+because there is nothing negative n has
+come zero because there is nothing
+sadness initially s has come zero and so
+on now I change this thing to a numeric
+variable and save it at
+B so what is B then B looks like this
+11211 now remember the last 11 values
+which is 1 2 3 4 5 6 7 8 9 10 11 up to
+this these values are something that is
+Meaningful to me last 11 values are
+meaningful to me the rest of the values
+are not so meaningful to me so this is
+something that I will be picking up the
+last 11 values why 11 because there are
+positive negative then trust Joy
+anticipation surprise sad angle fear and
+this uh and let's say disgust there are
+eight motions and then one sentiment so
+uh 5 another 4 9 and 2 11 so these are
+my basic values based on which I will be
+trying to calculate everything so that
+is what I am taking up tell 11 B is
+equal to B tell 11 means take last 11
+values and populate it in AI that means
+in the first row of a okay so a I have
+not
+created so in the first first row of a
+because I is equal to 1 populate that
+means right now the a has become like
+this everything is zero in the first Lo
+got populated the values are coming up
+now I will run this for the whole Loop
+so if I run this for the whole loop I
+will select the from
+here I will select the whole Loop and
+run it so you can check what is the
+count here right now if I just refresh I
+equal to 82 I will run from 1 to
+942 so just keep on checking this
+number so it will run from 1 to 942 each
+one of them it will pick up calculate
+based on NC Library what is coming up as
+your uh various kinds of emotions and
+sentiments and then it will populate it
+in a now the next job is to join this a
+with the original data set to see that
+how emotions and sentiments is driving
+your rating Behavior so how the emotions
+and sentiments expressed in the text
+will impact your uh your overall rating
+is something that we are trying to
+do uh so let's
+see now I will bind this a which is this
+values where there are sentiments and
+emotions all are populated here I will
+bind this one uh
+just one
+minute yeah I will bind this one with
+the data set so I've bounded
+it fair enough and then the data set has
+become like this the review title
+overall rating content and then positive
+negative Etc and sentiment those values
+are here so those values are
+given so next what will I
+do if I got these values next what will
+I do I will just go and find out
+how this thing is impacted by let's say
+positive plus negative how negative and
+positive sentiment is impacting me and
+how the various emotions are impacting
+my overall rating so first thing is
+positive and negative and then the
+emotions so let's see first positive by
+negative so if I run this and then if I
+try to see summary of Feit it is giving
+me that positive ratings are highly
+associated with my codes but negative
+are not so
+much so my overall rating is
+highly uh I can say being being
+explained by my positive ratings but
+this is coming negative which is
+something we have to check first this
+should not come negative you have to
+check this code one again now next thing
+is I am trying to check the emotions
+let's say along with that so I have come
+come up with
+emotions and summary of
+it if I see then certain emotions
+summary of fit one sorry sorry summary
+of fit one then certain emotions are
+also associated with for example disgust
+and fear as you feel disgust or fear
+your NE rating goes down even sometimes
+as you feel trust your rating goes up
+something like that but I can believe
+only this only if that uh the the
+particular this particular uh X
+variables are not correlated with each
+other so to check that I will call for
+the library called C so car car library
+is not there we will quickly install
+this card Library it's a small Library
+it will not take much time
+so car Library helps you to check uh all
+this
+uh all this uh multicolinearity and Etc
+so that will get
+downloaded okay it has been downloaded
+and if I now call the car library and
+want to check the
+multicity it will give me the variance
+inflation factors and you can see that
+anticipation has very high variance
+inflation factor
+7.10 and sadness is also high so my our
+cut off is generally four so I will
+first drop anticipation so here I
+dropped anticipation and run this thing
+once more and if I now check
+it if I now check it with the rest the
+vif is more or less okay still sadness
+is high probably so I will also remove
+sadness from my
+model and then I will run the fit two so
+if that is the case then now after
+removing sadness and Etc everybody's VF
+is smaller than four so no
+multicolinearity
+anymore and this is my observation see
+now I can tell that positive is
+properly contributing towards my overall
+rating now it makes sense then trust is
+also significantly contributing towards
+my overall rating surprise has a
+negative so not everybody like surprise
+elements don't keep even if it is
+pleasant surprise preferably don't keep
+surprise elements fear and disgust
+probably disgust is the most
+contributing emotion towards the
+negative rating so these are some of the
+insights that you can generate from the
+text data which can be used to
+ultimately predict the uh quantitative
+data that are available so basic job is
+to find out from the text the emotions
+the sentiment ments populate it in a
+table form and then use that table for
+any prediction purpose so that is where
+we will stop today in the next video
+we'll discuss a little bit about topic
+modeling thank you

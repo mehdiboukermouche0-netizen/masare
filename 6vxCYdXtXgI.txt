@@ -1,0 +1,471 @@
+[music]
+>> Welcome to marketing analytics course.
+This is Dr. Chatterjee from IIT
+Kharagpur who is taking this course for
+you.
+And
+this is probably the last video of this
+particular course.
+And [clears throat] we will In this
+particular video I will be showing how
+to create this dashboard from a data set
+like this
+which is a scratch data set, absolutely
+scratch. So, first thing I will do is I
+will delete all these things. So, I will
+delete
+this particular dashboard.
+And then all the individual
+All the individual pages I will just
+delete them.
+So, that I can create a fresh one.
+So, the first job when you create a
+dashboard is to just visualize what will
+be there in the dashboard.
+So, if you remember that we will have
+sales uh
+per month at the top. And then sales per
+uh region and sales per sales person in
+the in in somewhere. And I will also
+have the
+inverse size distribution.
+So, let's [clears throat] create one by
+one these
+uh charts.
+So, to do that we will use something
+called a pivot chart.
+What is a pivot chart?
+A pivot [clears throat] chart is
+something where you can put some values
+in the rows, some values in the columns.
+And And these whatever you put in rows
+and columns, it's better to be something
+which is
+categorical. [clears throat]
+And then some values in the numeric And
+these values can be a numeric sum or
+numeric average. You will see.
+>> [clears throat and cough]
+>> So, to start with let's say
+what I have to do is I have to go to
+insert.
+And then insert pivot table.
+While doing this pivot table, at least
+means before before you go ahead here
+you have to select any cell which is not
+blank
+in the [clears throat] table.
+And then you go to pivot table. It will
+automatically capture the table. If you
+do not know you will not know how to
+capture then you have to
+get this table range manually.
+And then press okay.
+So, then it comes up with a new page
+which is basically the
+So, I will
+shift this one
+probably here.
+That is what will help
+to see that
+You [clears throat] see that there is
+something called
+There there is something called
+uh the revenue.
+And then [clears throat] I want the year
+was revenue or month wise. So, where
+would I get month from this order date?
+So, let's put it this year.
+>> [cough]
+[clears throat]
+>> And put this revenue here.
+So, then what I have here is for every
+date there is how much revenue.
+Now, I don't want it a date wise. I want
+it month wise. So, select any date
+and then right click on it.
+Go to group.
+And once I go to group
+it's saying that
+these [clears throat] dates are starting
+at 1st of January 2014.
+And goes the last date is 30th of
+January 2014. So, it is the 2014 data.
+And [clears throat]
+how do you want to group? Do you want to
+group it with the seconds or minutes
+or hours or days or month or
+quarter or year? So, let's say I want in
+months.
+So, press okay.
+So, now I have our various months.
+Various sum of revenue. I can also make
+it average of revenue or something.
+>> [clears throat]
+>> But I want sum of revenue itself.
+If you want let's say along with this
+you want the
+uh the number of invoices that is
+getting generated.
+So, you can bring in revenue
+and then change it to
+count of revenue. What did I do? I I
+dragged revenue once more and then I
+clicked here.
+Value field set value field
+uh
+settings and make it count.
+So, count of revenue is basically how
+many invoices we have.
+>> [clears throat]
+>> Okay.
+Now, if I try to plot this these two
+values
+in a in a chart, let's say I insert a
+pivot chart.
+And
+>> [cough and clears throat]
+>> So, let's say this is one pivot chart
+that I want to make.
+If I press okay
+the pivot chart will be made.
+But see this count of revenue is coming
+very small.
+That is because the scales are
+different. So, I will
+uh include probably a different scale.
+So, let's see whether that can be
+done or not.
+So, how to include
+the second one?
+Okay, or let's say this one on itself.
+Can I Can I shift the
+So, format data series.
+>> [clears throat]
+>> And
+here
+I make it secondary axis.
+So, if I now make this one as secondary
+axis
+So, now I have values which are okay.
+So, instead of stacked bar chart, let's
+why don't I change the bar chart type
+and make it
+uh
+Let's say a combo chart where the first
+chart and the second chart is this one
+is secondary axis.
+And instead of clustered column
+Yeah, this is clustered column.
+And this one is
+uh also clustered column. Okay.
+And
+what can we do?
+Let's make it instead of
+uh clustered column, let's make it a bar
+chart.
+Can it be done?
+Yes, now
+>> [clears throat]
+>> this is something which looks good.
+Or the
+opposite. Make this line
+and make this bar.
+So, this looks good in my eyes. So, this
+is up to you how will you do the sum of
+revenue and this thing.
+And then
+I can probably to make it look better
+I can probably uh hide all the field
+buttons.
+And then I can select this and reduce
+the gap width by let's say 25%.
+And make this
+>> [clears throat]
+>> 25%
+which is a little bit fatter.
+And then I can change probably the
+uh colors also. So, I can make it
+uh some other color. The fill
+might be
+Let's say green.
+Uh or yeah, this green.
+So, a little bit better in my eyes. And
+then this should This may come down. So,
+let's say the legend should come
+at the bottom.
+So, let me
+just find out how to put it.
+>> [clears throat]
+>> Legend
+and move their position to bottom.
+So, now there should be a chart title
+also. Okay, data levels do you want? It
+becomes clumsy. I will not want. Chart
+title.
+The [clears throat] title will be the
+monthly
+revenue and
+let's say
+number of
+invoices.
+That is one chart that we have created
+till now.
+So, now
+So, similar [clears throat] thing I will
+be doing. Let's say instead of monthly,
+exactly same and I will I will just
+probably rename this one also. Okay,
+this is
+monthly.
+So, I might might want to see the same
+thing for different regions.
+And then different sales persons. So,
+what I will do is I will create a copy.
+And rename [clears throat] it as uh
+sales person.
+Now, if you're using a older version of
+Excel
+you should not create a copy. You should
+create another
+dashboard from here. Like
+from inside the pivot chart and etc. So,
+another pivot chart. But, if you're
+using 2010, then it [clears throat] is
+okay. So, anything which is let's say
+uh
+Windows is what is 10 or 13,
+uh this thing can be done.
+So, now instead of month,
+Okay, in the field this it does not come
+here. You have to select like this.
+Instead of order date,
+I want
+>> [clears throat]
+>> let's say a sales person.
+So, I have the same values for the sales
+persons.
+I can change this thing. The color I can
+change.
+Uh the fill I am changing
+to a different color. Let's say here I
+will
+orange.
+And this is
+revenue
+and number of inserts
+uh
+per sales person.
+So, that gives me another chart.
+And if I do not
+>> [clears throat]
+>> want this kind of a chart,
+I can change the chart type also. So,
+let's change the
+Or, can I do this? No, that looks very
+bad.
+Okay, control Z, control Z.
+I change chart type.
+>> [cough]
+>> So, here [clears throat] this one,
+can I make a bar chart?
+Uh
+no, because bar chart and line chart
+will not work together. So, cancel. So,
+let's let it be.
+Fair enough. So, the next one is nothing
+but uh another thing, which is
+uh move or copy
+and create a copy. And now instead of
+sales person, this should be
+region.
+>> [clears throat]
+>> And instead of sales person here also,
+it should be region.
+This one is straightforward.
+So, I have in the count of under total
+revenue per region as well.
+So, once I have this,
+I want the
+uh another [clears throat]
+pivot table,
+which is based on the count of revenue.
+>> [clears throat]
+>> So, which is based on the
+invoice size. So, what is invoice size?
+If you if you
+understand, invoice size is like I want
+to know between 0 to 100, 100 to 2,000,
+sorry, 0 to 1,000, 1,000 to 2,000, 2,000
+to 3,000 and so on. How many
+uh
+>> [clears throat]
+>> these things are there. So, the count is
+important. So, instead of sum,
+I will put here count.
+So, total this many revenues are there.
+And all these are the values. So, $0 are
+three.
+>> [clears throat]
+>> $38.5 are two. $71.76 are one and so on.
+Now, I have to group these guys up. So,
+I will select any one
+and then group. Right click and group.
+It is saying that it starts from 2,000
+0, goes up to 7,938
+by a jump of thousand. You like go for
+that?
+So, let's say okay.
+So, it gives me this kind of a graph.
+And if I try to plot them
+in pivot chart,
+I get [clears throat] something like
+this.
+So, again I will remove this.
+So, remove all
+hide all field settings. I will delete
+this one.
+I might remove this one.
+I might have
+>> [clears throat]
+>> format data series.
+I might reduce the percentage to let's
+say 25% again.
+And I can say that this is the
+>> [clears throat]
+>> histogram
+of ticket size.
+Fair enough. And I can name it
+histogram. So, I have made all these uh
+graphs. [clears throat]
+One is monthly.
+And then there is a sales person wise.
+There's region wise. Now, my job is to
+put all of these things in a dashboard.
+>> [clears throat]
+>> So, I create a new sheet,
+which is called
+dashboard.
+And it's a blank sheet. I select all the
+cells
+and give a fill.
+So, let's say this is my fill packet.
+Now, my job is to just copy and paste.
+So, copy this thing
+>> [clears throat]
+>> and paste it here.
+Depending on my size requirement and
+etc., I will size it.
+And then
+sales person, I copy it
+and paste it here.
+You can resize it based on your size
+requirement. I'm just making it a little
+bit smaller.
+Doesn't matter.
+>> [cough]
+[clears throat]
+>> So,
+yes,
+done it.
+Should I make it bigger a little bit?
+Fair enough.
+And then
+I do the same thing with the region one.
+In the dashboard, I copy the region and
+then I paste it
+and then resize it as per my
+requirement.
+And [clears throat] probably
+I also bring in this histogram.
+Okay.
+So,
+this is my histogram.
+I bring this one here.
+>> [clears throat]
+>> Okay. Fair enough.
+This is my histogram. Let's resize this
+one a little bit.
+Now, I need the filters. So, what are
+the filters that I had, if you remember?
+I had the sales person name.
+And you can have whatever filter you
+want. So, analyze.
+Select any one of these charts and go to
+analyze. And there's something called
+insert slicer, available from Excel 2007
+onwards. Before that, it is not
+available.
+So, insert slicer. It is not insert
+filter, it's insert slicer.
+And let's say I need this
+>> [clears throat]
+>> sales person and region. So, when I just
+press okay, these two slicers
+comes up.
+This is slicer number one.
+And this one is slicer number
+two.
+So, let me show you what they do.
+Now, if I select let's say region,
+uh
+>> [clears throat]
+>> the graph changing.
+If I select the sales person name,
+the graph is again changing.
+But, you see that only one graph is
+changing.
+This graph, this graph and this graph is
+not changing. And why is that? Because
+these three graphs are not connected
+with the slicer. When I inserted this
+slicer, I selected this particular
+graph, not the other three graphs. So,
+there is somewhere I have to connect
+these two slicers with the other three
+graphs. Easy. Right click on it. There's
+something called report connections.
+Check all these things.
+Again, right click on it.
+There's something called report
+connections.
+Check all the three.
+Once you do that, now it gets connected
+with all the slicers. So, if I select
+this, everything gets selected.
+If I select multiple,
+again all the charts are getting
+selected. So, now I have created a true
+interactive dashboard. I can make it
+bigger
+in size.
+And you can share this kind of a slide
+dashboard with your boss or whoever
+to
+uh demonstrate [clears throat] the
+result to diagnose the result further.
+So, this kind of a dashboard is very
+easy to make in Excel. Similar thing you
+do it in
+uh
+when the data size is much bigger and
+and more complex, you can do it
+uh VI tools, but that is out of scope.
+Uh here it's a simple, easy, everyday
+kind of a
+uh Excel based dashboard is what I have
+shown you.
+So, thank you very much. Thank you for
+being with me in this particular course.
+We have uh came a long path. Uh we safe,
+we happy.
+And try to
+use whatever you have learned in this
+market analysis course in your daily
+life. Keep practicing, that helps. Thank
+you very much. I will
+see you in a different course probably
+in some different set of videos.
+And
+let's have a very happy learning life.
+Thank you.

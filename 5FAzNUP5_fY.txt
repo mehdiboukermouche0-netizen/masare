@@ -1,0 +1,665 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagi from
+VI Kapur who is taking this course and
+we are in week seven and we are
+discussing recommendation engine so till
+now we have talked about item to item
+collaborative filtering in this
+particular video I will also talk about
+user to user collaborative filtering so
+how can I find out whether the two users
+are similar or not and how can we can
+deal with that so we will use the same
+data set but there is something called
+userbase cf. R file so I'm just opening
+that
+file uh using the same data set and we
+will here we will create uh uh uh how
+how two users are uh similar to each
+other and based on that we will probably
+try to find out that whether certain
+movies or in this case certain uh uh I
+would say songs can be reccommended to a
+particular customer or not so the data
+set if you see the data set is same so
+session set working directory to source
+file location that is the first job that
+we want to do and then I will read the
+data data set which is same sample. CSV
+file it is a smaller version of the
+bigger data set which has 19
+observations and 13
+variables so 19 observations are various
+users and 13 variables are actually 13
+columns out of that the First Column is
+the user column
+itself and from then the this column
+till the last column this all these
+columns are actually whether uh a
+particular uh movie or a particular in
+this case a song has been consumed has
+been listened by a user or not so that
+is something that we are trying to do
+here so now uh these zeros and ones
+means zero means that he has not seen
+the uh video and one means that he has
+seen the uh video or or this in this
+case probably the he has listened to the
+song and we are going ahead with that so
+the first things first is we will check
+only for such kind of cases for the row
+sums you will see that row sum of data
+Germany 2 to13 has to be greater than
+zero so what is row sum row sum means
+that by chance if there is a data set
+where row sum means the summation of
+these rows okay so rowwise summation
+each row you take each row one at a time
+and take a summation of the values now
+if all the values are zero then this guy
+has not seen any of the uh movies in
+this particular list if one user has not
+listened to or not uh any any songs or
+not listen to any movies in a particular
+list then you even if you get similarity
+Matrix and blah blah blah whatever you
+do not have any historical data for that
+person and if you do not have historical
+data and in this context we do not also
+have the demographic data of the person
+so if I have no data about a person I
+cannot recommend him
+anything so the first small job that we
+are doing here which was not the case in
+the previous previous thing where we are
+doing column wise so we have to check
+probably that column wise if the sum is
+zero then that particular movie is not
+seen by anybody so similarity of that
+movie with any movie is zero so we could
+have dropped that movie so that is one
+way so that is the problem of
+collaborative filtering as we discussed
+in the first uh video in this week that
+collaborative filtering will not work
+when the data is new when the either
+user is new or the movie or or whichever
+the product ID is new If the product is
+new and the or the or the user is new
+you will not get historical data of that
+person and user based collaborative
+filtering or item based collaborative
+filtering actually relies on your
+historical data if historical data is
+absent for you then you cannot use that
+in the collaborative filtering so now
+here we are saying that row sums greater
+than zero for whom so if I just copy
+that part the part that I've highlighted
+and then paste it here and press see
+there are some guys who are false so for
+example for the first row or the uh 13
+14 15 16th row or these guys so say some
+people in this data set who has not seen
+any movie or not listen to any music in
+this particular case so that means that
+I have to drop
+them before I go ahead with doing any
+kind of modeling so that's why I'm
+saying that if by chance they are true
+then only you take those do so see I'm
+doing a subsetting here if you see that
+data. Germany what did I write here
+data. Germany this is what I have
+written there data Germany and then the
+third bracket that is what I have
+written there this is the third bracket
+and in the third bracket means that
+subset of data. Germany then I have
+written a comma comma means some rows
+some columns nothing written after that
+means all the columns right and what is
+written before the row in the rows this
+is what it is written in the rows so
+whatever this value the highlighted
+value is coming true you are getting
+your result whever it is false that
+particular guy is being dropped so given
+that if I just run
+this now I get 15 observations from 19
+observations it got dropped to 15
+observations so that's fine so after
+that I can do my
+mathematics so then what I am doing is
+I'm trying to find out correlation you
+can also find out cosine or whatever uh
+measurement that you want to take uh for
+for correlation is the easiest one and
+we understand that in marketing but in
+the real world cosine is the most
+prominently used uh metric for finding
+out the similarity between two uh groups
+or in this case two vectors so
+correlation of T of ji transpose why I
+have taken transpose because now I'm
+taking row y so if you
+remember if I have this is my data set
+and if I have n number of users and M
+number of
+products so these are 0 1 0 1 01 rows
+earlier I was doing column wise I there
+I was doing like this column wise now
+now it is 0 one rows so 0 0 1 1 0 0 1
+then 0 1 1 0 1 1 0 or so on something
+like that so this guy and this guy the
+user one and user two are similar if
+user
+on and user two are
+similar
+if
+their purchase
+behavior is similar now you can measure
+check this is a 01 column right row
+means Vector 01 Vector so the similarity
+can be measured by various ways it can
+be measured by
+correlation it can be measured by cosine
+it can be also measured by let's say
+standardized ukian
+distance UK u e u
+Cadian distance so all this is appable
+so whichever you want to do you can do
+it so here what I'm doing is I'm doing
+correlation so I am doing transposition
+transpose of data. Germany comma minus
+one means First Column you drop First
+Column gets dropped that means this
+particular column gets dropped then
+whatever this guy had I am creating a
+transpose of that so that looks
+like that look looks like if I just copy
+this paste it here that looks like this
+so the column the the movie names came
+here and this is the customer guys and
+these are his purchase Behavior his
+purchase Behavior third guys purchase
+beavor and so on so this and this if I
+take 00 1 1 00001 1 0 and so on and then
+0 0 000000 0 and so on for the third
+person that means the second guy in this
+case if I take a correlation between
+that that will give me the similarity
+between this people so if I just try to
+find out correlation using the function
+called Cor CO which is available in the
+base package so cor will be the
+correlation function the uh syntax is
+co and it is saying that okay if you
+give the whole data set in s you can
+give X which where X is what x is a
+numeric Vector Matrix or data frame if
+you if it is a numeric Matrix or data
+frame it will find out each column and
+take the correlation of those columns if
+it is a vector then you have to VI
+another Vector so you can do that and I
+am running this and saving the result in
+a so if I run this a looks like this so
+this is basically the values that you
+are seeing here are basically
+correlation values two and two the
+correlation between 2 and two is 1 3 and
+3 is 1 4 and four is 1 5 and five is 1
+and so on and all the off diagonal
+elements are basically miror image over
+the diagonal that means if this is 1.13
+487 this is also 18 1 1 Point uh- 18348
+3997 actually this is also 39 and7 and
+if it is4 this is also point4 and so on
+so those kind of values you will
+get now I am converting this a to a data
+frame because that helps me in uh doing
+further uh some some some amount of
+analysis and and some extra Advantage M
+data frame has over matrices we have
+discussed about that in a in a different
+class so that is something that we are
+doing we're changing it to a data
+frame now after changing it to a data
+frame what I'm doing is I'm actually
+putting the column names off so see here
+the usern names are not coming properly
+it is two three these are not exactly
+the user IDs these are actually the
+serial numbers of that particular column
+so second column third column First
+Column got dropped then second column
+third column Etc that 2 3 4 has come so
+I'm saying cols of a is data dollar.
+Germany dollar user data. Germany dollar
+user is actual user IDs of those people
+user ID number 33 42 51 62 and Etc so
+that should come into the column name
+and also in the row name so if I run
+these two lines first it the column
+names gets changed then when I write row
+names is equal to column names then the
+r names also get changed so that is what
+we'll get here so now you see it is 33
+42 53 62 and so on and here also 33 42
+53 62 and so on so that is what what we
+I'm getting here uh in this particular
+case so whatever it's just to make make
+sure that I can visualize it properly I
+can see it properly and I can understand
+that what so what did I get till now I
+got instead of previous one where we are
+doing item to item collaborative
+filtering and I was getting a similarity
+Matrix for one item over another item
+here I'm am getting similarity Matrix
+for the user one user towards other user
+and then I will have to find out who are
+the top five users so I'm maximizing I'm
+I'm I'm putting a a normalization if you
+remember the normalization that we do
+before is normalized
+X is xus minimum of
+X by maximum of x minus minimum of X
+what does it do it actually binds the
+normalized X into zero and one so the
+minimum value comes to be zero and the
+maximum value comes to be one so that is
+what is also happening here this is
+something that we are trying to
+do so if you check here I'm doing a is
+equal to a minus minimum of a and now it
+is a matrix so it will find out the
+minimum of a in the whole matrix by
+maximum of a minus minimum of a so the
+maximum entry in this currently in this
+a is is zero and minimum entry is zero
+and maximum entry is one and that's how
+it has changed the whole a column so if
+you see this you will see that all the
+values have changed there is no negative
+value anymore so no negative value means
+that we have to track that in a similar
+way fair enough so now the next step is
+to create the uh I would say the the the
+movies uh importance value or something
+like that so I we I am creating a
+recommendation Matrix called r r is
+equal to data Germany y because then the
+dimensions remain same and then R is
+equal to R minus one means whatever
+entry there was in R you actually remove
+them all of them and then R dollar user
+is equal to data Germany dollar user
+that means basically it looks like this
+so all these values are zero the column
+names are similar to data. Germany the
+first Colum is absolutely same to data
+Germany which is user now what I will do
+is I will find out how much is the for
+each user let's see user number 33 how
+much his his probability or propensity
+or or or attracted towards A Perfect
+Circle then what how much is for Abba
+how much is for ac. DC and so on I will
+populate all those and then I will sort
+them up each row at a time so I will
+first populate so if I if you think that
+okay 33 is should see 10 movies these
+are the various 10 movies at various
+levels of attractiveness these movies
+are something that user number 33 should
+see then those are the movies where some
+values will come in this particular
+metrix and then when I pick up only the
+row of 33 and then sort from highest to
+lowest I get which movie is the highest
+one which movie is the lowest one is
+this part is similar to the previous one
+but remember there are small tweaks in
+the uh in the in the presentation so
+what I'm doing is carefully you
+see for I is equal to 1 to 15 why 1 to
+15 because there are 15 users at this
+moment and for J is equal to 1 to 12 by
+12 because there are 12 movies at this
+moment so for and and and in this R also
+you will see that there if I if I remove
+the First Column there this is actually
+15 into 12 Matrix so I will populate
+that so for I isal to 1 to 15 and for J
+isal to 1 to
+12 if the same thing if data. Germany
+within bracket I comma j+1 data. Germany
+I comma plus1 means his historical
+purchase data so whether ith customer
+has seen J movie why j+ one because
+First Column in data Germany is the user
+column so j+ one column is actually
+talking about the jth movie so I comma J
++1 that means I Row j+ one column what
+is the value there in Germany if that
+value is one that means I person has
+already seen j+ one movie then I will
+not recommend
+then corresponding value will remain
+zero in my R Matrix or in this called R
+data frame it will not change exactly
+what happened in the previous video but
+by chance if data. Germany I comma J +1
+if it is not equal to
+1 if it is not equal to one then the
+rest of the part comes into the picture
+what do I do I find out
+that what is the historical purchase
+data of this person of ith
+person and then I see
+that okay so carefully see no so we
+don't do that why we see that what is
+the purchase data of a means the person
+who is closest to the ith person so
+carefully see let's say I is equal to 1
+and J is equal to 1 I'm just just
+assuming so then data Germany if it is
+one
+of zero I will say so this is true so
+then that will not work so let's say J
+is equal to two
+then not equal to one okay it's not
+equal to one sorry so J equal to 1 is
+what we'll try sorry so so so this is
+what so it is true that means it comes
+into the loop I equal to 1 J is equal to
+1 currently if I is equal to 1 J is
+equal to 1 what is a comma
+I that means a is ith column this is the
+correlation values I is equal to 1
+that's why his correlation with himself
+is the highest no issues in that and
+then these are the other correlations
+that this person
+has fair enough now if I sort this in
+decreasing order that means from highest
+to lowest I get this
+I get this one comes at the top and then
+other values now I will not take one
+because this is corresponding to himself
+I will take 2 comma 6 the next five
+bested so these are the top five
+similarities
+scodes for
+I customer with its neighbors that means
+with his most similar customers so the
+these are my similarity score with me
+and my most similar customers let's say
+there are five professors who are most
+similar to me in terms of publishing
+certain papers in certain journals
+whatever I publish they also publish so
+there are five such professors who find
+who are matching my interest level my
+journal publication history blah blah
+blah so they are most closest and these
+scores are those closes closeness
+score now what
+next I will
+actually find out their order also so I
+will find out who they are so these are
+the persons this is the basically a
+comma I 2 comma C that means this is
+actually their corresponding column
+numbers so the closest is 10th see here
+it is written here is 8th
+9th this is the 10th this is original
+original Matrix of AI original Matrix of
+AI if I just check this First Column the
+10th column is 78 2779 which is the
+highest that value is coming here and
+corresponding I would say position is
+coming here similarly the second best is
+fifth column 7549 that value is coming
+here and correspondingly the position is
+coming here so that that these are the
+positions and these are the similarity
+matrixes so L is the position and then
+what is h now this is something which
+you have to understand what is h h is
+the historical purchase data of this ill
+person ill persons so I will say what is
+h if I just copy
+this this part and paste it here a is
+basically which are the movies that
+these people have seen so these five
+people L comma J + one L comma J + one
+means that whether these guys have seen
+this j+ mon movie or not so understand
+carefully what I'm trying to do I am
+finding out the first
+step who are
+closer to me that is my first
+question that gives comes in the a a
+data frame fair
+enough
+then I check that I
+customer J
+movie whether he has already seen if he
+has already seen no
+recommendation if he has not seen then
+further
+analysis what is the further
+analysis
+check
+customers close to
+I
+have seen the movie or
+not movie J or not so whether customers
+close to I have seen movie J or not so
+that is my next question so whether
+customers who are close to me have seen
+this particular movie or not so if they
+have seen this movie then I will see
+this movie if none of them has seen the
+movie then I will not show the movie so
+let's say who are so this question if I
+if I have to answer this question then
+first have to find out who are the
+customers close to me let's say customer
+uh I i-1
+i-2 I Das
+3 I-4 or I-5 these are the customers who
+are closest to him so in the case of
+customer number one in the case of
+customer number one the closest customer
+if you remember are customer number 10
+then customer number five then customer
+number uh 105 324 so these are if I'm
+checking for customer number one 10 5 3
+2 4 these are the customers who are
+closest to me now I have to check
+whether they have seen the jth movie or
+not J movie means the first movie if
+they have seen the J movie then I will
+do something if they have none of them
+seen the movie then there is no
+recommendation so let's say that is what
+I find out that 10th person has not
+seen this person has not seen this
+person has not seen this person has seen
+this person has not seen this person has
+not seen how will I get this data I will
+get this data from my data. Germany see
+data.
+Germany l l is the IDS customer IDs L
+row number and J + one column number why
+J + one because First Column was the
+user IDs so L comma J + 1 that is giving
+me the sale values where the column
+number is J + one and the row number is
+L now L has five entries so all those
+five cell values will be given and I am
+changing into numeric value so what is
+the numeric value that numeric value is
+0 0 1 0 0 that means that 10th guy has
+seen it fifth guy has seen it not seen
+it uh third guy has seen it second
+fourth 10 fifth nobody else have seen
+and
+then what I'm trying to calculate I'm
+trying to calculate the recommendation
+Matrix how strong should be how strongly
+I should recommend I should strongly
+recommend if see 78
+75 6 this is 78 this is 75 this is
+6 and then
+come point 2 4.24 okay
+2424 so basically I'm trying to say that
+whether I should be recommended this
+particular movie or not will depend on
+the multiplication of this historical
+data and the the the C which is
+the weightages so this is my actual
+observation this is the weightages so
+create a weighted average so this into
+this
+this into this divided by summation of
+all of these things so what I'm getting
+basically I'm getting 1 into. 6 at the
+top and then summation of all this thing
+in the numerator by chance think think
+about a situation by chance if instead
+of instead of this one person let's say
+two persons have seen the movie by
+chance two persons have seen the movie
+how will you deal with that kind of a
+situation
+wait a minute let me just delete
+this okay so my chance let's say instead
+of this particular
+person by chance if this person was
+one that means the your closest friend
+your closest user has seen the movie
+obviously that should increase on the
+other hand let's say instead of this
+person seeing the movie it is 1 into 78
+what would have been the case if this is
+this was
+Zero but let's say this was one this was
+one this was one then more people
+probably your closest person has not
+seen but more number of people who are
+similar to you have seen so that's why
+the the numerator would have been 6 plus
+24 plus 24 so that numerator is
+basically the measurement of the how
+strongly you should recommend and that
+is coming up from this particular thing
+r i comma J +1 is basically sum of H
+into k h stands for the historical
+purchase history of users who are close
+to you K is basically the uh K is
+basically the similarity score by sum of
+ke so this is what I run for the whole
+thing it's quick it has given me some
+scores zeros mean either nobody who is
+close to me has seen these movies
+remember in the item to item whether I
+have seen saruk Khan's others movies
+let's say you are trying to recommend me
+you are deciding whether you should
+recommend mahuna to me and you are
+checking that whether I've seen myuna if
+I've seen myuna no recommendation if I
+have not seen myuna then whether I have
+seen other movies which are close to my
+Huna
+here story is different here if I have
+not seen myuna then you will see that
+whether other users who are close to me
+have seen my
+Huna so that is what you are saying all
+the zeros means no other users which are
+close to me in who are similar to me
+have seen myuna that's why it is coming
+zero or I have already seen that
+particular movie that is coming zero
+otherwise there is some score coming and
+those scores what will I do simple those
+score is something
+is as usual I will find out the row
+names column names and so I'm creating a
+REO uh uh Matrix which is all my
+usernames and Recco oneco 2co 3co four 5
+just five uh column names and here I
+will populate what will I populate I
+will populate the column names I will
+pick up one particular so from this R
+column if I'm doing it for the First
+Column let's say so r
+R comma 1 sorry one comma this is what
+it looks like f enough now if I sort it
+up this is how it looks like the lower
+is zero the higher is this number if I
+sort it
+up not everything but let's say R has 13
+variables so 2 to 13
+then the user this one is vanished okay
+this user one is vanished last column so
+I get these are the basically the
+recommendation score so which one I will
+recommend this five basically I will
+recommend the last five so what I have
+done I am doing an order instead of
+sorting up I'm doing a
+order and order is giving me the
+basically the position of this this
+lowest to highest and ex ET and I using
+that position to find out the column
+names so order of this is giving me the
+position here when uh when let's say I
+is equal to 1 when I is equal to 1 the
+order is basically giving me the
+position and I'm taking the top five
+because I will recommend only five so I
+am taking the top five of
+them and then with that top five let me
+come back so I am taking up the column
+names of data R Germany so you give me
+the column names of data Germany for
+those specific positions so these are
+the basically for first customer these
+are the suggestions but I will take the
+top five that's why one to five so this
+is the suggestion for I equal to 1
+similarly IAL 2 it will change IAL three
+it will change so I'm just running that
+in a loop so if I just run this
+the recommendation table is populated
+now the first one is the top five based
+on the r v r Matrix the second one is
+the top five Bas on the second row of R
+Matrix and so on and that's how you are
+creating recommendation engine which is
+user base so what is the difference
+basically once more it's item to item
+similarity that we are checking in item
+scoll filtering this user to user uh
+similarity that we are checking in user
+Bas s Matrix we'll do some more examples
+in the next videos uh thank you for
+being with me I I will strongly suggest
+that you should go ahead and and and
+check and run this codes once more with
+the bigger data set it might take some
+time but you will find out more nuances
+Sometimes some errors also let me know
+whether you are getting stuck somewhere
+and we'll try to solve that thank you
+very much for listening to this video I
+will see you in the next video

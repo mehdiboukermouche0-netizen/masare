@@ -1,0 +1,370 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course I'm Dr shag Chi from V
+kakur who is taking this course for you
+we are in uh week 10 session five and I
+will discuss about how to use art
+programming to uh
+apply the nbase algorithm in a data set
+the data set is given to you it is the
+SMS spam data so we will first uh put
+the set working directory and then I
+will read the data the data set looks
+like this
+uh where if you see it carefully there
+are the type whether is Spam or have and
+the text is written for example
+complimentary Force vis a holiday blah
+blah blah this is Spam but uh are you
+this much busy or please ask Mommy to
+call Father this is ham so we will be
+playing with that to see that
+weather so I read the data first and
+then I put the names properly the
+structure of the data looks like this
+there are three columns serial number
+the type which is Factor variable spam
+and ham the two factors and then the
+text
+and then what we do is if I just check
+the table that there are 4,812 spams so
+to to to get an idea there are 4
+812 ided by
+5559 that means around 86% ham and then
+14% spam or
+86.5% uh SP ham and 13.5% ham is there
+fair enough so now as usual Library TM
+we are calling it changing it to Corpus
+we have done this before and then I will
+print the Corpus at least uh the pr the
+Corpus says that it has a corpus
+specific one document level zero and
+their documents are 5559 and if I
+inspect the first end documents it looks
+like this which is basically the first
+end uh first end
+observations now with this what I do is
+I transform it to are
+lower I change remove the
+numbers I remove the stop
+wordss I remove punctuation we have done
+this before right in in in session two
+if you are not wrong s two or three I
+have done this so strip f
+space so we are removing this and now
+with this thing I'm creating a
+documentar
+matrix so SMS DTM is a large LGE
+Matrix now next what I'm doing here is
+there are some purpose of doing this so
+there are three things you check there's
+a raw
+data from there we created the Corpus we
+cleaned the Corpus and created data
+document of Matrix now I will break this
+raw data into training raw and testing
+raw training Corpus the same EX exactly
+same row numbers training Corpus and
+testing
+Corpus and training
+DTM and testing DTM this is something
+that I'm going to create why because
+some of this raw one will be used to
+create what cloud uh C pass might be
+used to create something else DTM might
+be used to create something else so
+there are certain purpose but there
+should be some matching so that you see
+these three guys should be related to
+each other and these three guys should
+be related to each other so I'm using
+the same column numbers row numbers 1 to
+4169 and 4170 to 5599 so I'm just so if
+I just do it
+4169 ided 5559 that means around 75%
+goes to my train and 25% goes to my test
+so I'm breaking this thing so the first
+one is the raw data next is d M and
+third is Corpus fair enough I've broken
+them why I broken them so after breaking
+them I to just see that whether I have
+not done Randomness see so I'm just
+checking that whether even the training
+and testing data the uh the the the uh I
+would say distribution of spams and hams
+are similar or not if you remember
+earlier it was
+86.5% ham in the training data it is
+86.4 7 similar here it is 86.8 eight
+more or less similar so I can deal with
+this thing so now with this data set
+what I do is next is I call the library
+the library is what
+cloud I'm calling the library and with
+the Corpus I am trying
+to draw
+a so you see this is the Corpus of my
+training data this is how a what cloud
+looks like this is a what cloud this is
+how exactly it looks
+like so what cloud I want let's say the
+the these guys the bigger one the bigger
+the W wordss are in the what cloud the
+more frequency of that word is there now
+if I just random water is equal to false
+if I do that that what that what that
+will do so before you plot the next plot
+it is better to clean this plotting area
+so what it will do is it will put the
+important ones at the B middle so you
+see call now just will can these are the
+Now what is my purpose my purpose is
+using words to analyze whether it is
+Spam or ham so by that logic
+exploratorily or visually if I see that
+The Words which are coming common in
+spam and The Words which are coming
+common in ham if that words are
+different in other words the what cloud
+of a Spam message and what cloud of all
+the message if the prominent words are
+different then only I can say that words
+are a important variable to predict
+whether it is Spam or ham understand
+carefully what I'm saying once more I am
+saying that I can use wordss as my
+predicting variable for spam or ham only
+when the what cloud is giving me
+different sets of words for spam or H
+that is the only case so what I do next
+is I divide the data set into spam and
+ham okay so subset the raw data into
+spam and ham and now with once I will
+draw it with Spam and then I will draw
+it with ham so I have drawn it with Spam
+okay so let me draw it once more it
+didn't come properly so I will draw it
+with
+Spam and spam me if you see carefully
+the words that are coming up call free
+now mobile so some some some words just
+remember
+claim just remember this
+words and for H the words that are
+coming
+up adjust will don't can so call and now
+are same but claim or let's say mobile
+these words are going away so there are
+some difference between the words that
+are common so that suggest that words
+can be one variable to use that I have
+also shown how to create very beautiful
+uh uh W clouds which can be used for
+your reporting
+purpose now imagine how many words are
+there so if I just find out find
+frequent
+wordss and then put it one here it will
+find out all those words which has a
+frequency of at least one and there are
+5,738 words are there unique wordss are
+there so sorry not 6,000 thousands are
+printed and omited are 573 38 so total
+6,738 wordss are there there's no point
+on playing with so many words if they're
+occurring only once why will I have an
+importance on them so what I do is I
+find out only those words which have up
+to five frequency and those words are 1
+1216 1,216 words so what I do next is
+put these words in a dictionary and then
+again create this document from Matrix
+training and testing whichever I I have
+created here this document from Matrix
+DTM training and testing I am recreating
+them but now with the dictionary of this
+data not the whole set of words so I'm
+creating a document ter Matrix if you
+remember document Matrix was the terms
+in one side the document numbers and
+their corresponding counts counts okay
+not whether it occurred or not it how
+many times it Ed was
+there now remember in my name based
+algorithm when I taught n Alor it was
+just telling vagra was there or not yes
+or no grocery was there or not yes or no
+answer subscribed word was there or not
+yes or no it was not talking about
+whether that word is occurring five
+times in a particular row or two times
+in a particular Row the frequency was
+not there the only thing that was a
+variable was the occurrence whether it
+occurred or not so I have to also do
+something to change this document ter
+patrix which is frequency oriented to a
+occurrence Orient so I'm creating a
+function called convert counts which
+takes a value of x if if the X's value
+is greater than zero any positive value
+it will make it one otherwise zero and
+then 0er and one it is leveling at as no
+and yes so that is how I'm I'm writing a
+function and then I will use this
+function on my training and testing DTM
+document Matrix to convert them to this
+kind of a thing so if I just run
+this I will take little bit
+time if I just run this one and convert
+them to es no basically instead of the
+counts the training one has been done
+the testing one has also been done the
+summary of the trading one looks like
+this so these are the word first five
+words first five randomly choosen no
+it's not like the first five were based
+on uh the frequency or something so this
+word is occurring not occurring for 162
+times occurring seven times good is
+occurring 163 times and not occurring 4
+67 times and so on so that is how I have
+created the
+summary now what will I do I will run an
+a base now the library is
+e1071 there is no such package so I have
+to install the package so
+e1071 is the package name I'm installing
+it okay it has been installed I am
+calling the library now it has been
+called there's a warning sign will don't
+care the warning sign probably and the
+function is name base where the DTM is
+my X variable and the Y variable is the
+SMS raw train the raw data Raw training
+data uh type variable is my basically
+the uh y variable so now if I just run
+this thing KN base it will take some
+time to train it is training right now
+it will take some time okay it has
+trained and if I just want to see the
+tables so the first two tables it will
+create if there are four words if you
+remember there were four tables for
+vagra word there was one table when
+there was vagra unsubscribe Grocery and
+so money there were four tables here I
+have taken one to one six wordss top
+wordss which has at least five frequency
+so there will be one to one six these
+things and I have taken only first two
+you can you can choose which one you
+want to choose so if you see carefully
+that when there is ham given it is ham
+the probability of checking occurring is
+99 and checking occurring is 02 and
+checking not occurring is
+998 and given it is Spam it's always it
+is zero and it is one similarly given it
+is
+Spam the probability of it is a
+numerator so P of M given is remember so
+given it is Spam the probability of this
+occurring is 0.1 and 98 so there is some
+distance here 01 and 04 four some
+distance here but there is probably very
+low distance here the 0 and
+02 so we have to check for different
+kind so if you remember there was a word
+called uh there was a word called uh
+mobile or there was a w called claim so
+let's find out where the what this thing
+is okay so I will just quickly find out
+the position of the what called claim so
+how will I find out that so find
+frequent
+terms or SMS dict SMS
+dict so
+claim wait
+GP uh gr function is written like this
+G so the help will tell me that how
+pattern and then X okay so g r e
+P then the pattern is claim and what I'm
+searching what I'm searching SMS undor
+dict so if it is
+187 okay so 187 and
+566 so if I just check 566 what
+566 is
+claim to claim so that is not so
+important word but
+187 187 is the word called claim so I
+will just check this particular table
+whatever I created for 187 word number
+187 let's see and then you will
+understand why I'm saying this so if I
+just write 187 this is the claim word uh
+summary
+of SMS strin
+C
+1887 oh no soor not sorry no no sorry
+sorry not summary not summary this
+one not summary this one and if I just
+write 187 here you see that for claim
+when it is Spam the probability is5 that
+the claim word will be there ham is84
+and when it is ham the probability is z
+and one so there's a huge distance 0
+and55 15% distance is a very high
+distance so that is something that we
+are trying to find out here so now based
+on this I will predict with my SMS test
+as my testing data I will
+predict and then in the testing data
+we'll try to see that whether prediction
+is working well or not
+so let it predict a little bit it might
+take uh probably another 1 minute
+time so we are handling pretty large
+data set 5,000 data set even if it is
+taking 30 second 40 second that is okay
+good enough to deal with so
+let it
+predict so right now it is predicting
+for the testing data only and SMS test
+is around 1390 observations but there
+are 1 2 1 six variables that are there
+so based on that it is
+predicting yes the predictions has been
+done and now if I just plot
+them okay so G models package is not
+there I will quickly do G
+models install the
+package now if I run this you see out of
+1390 observations I correct 1 120 three
+times and 15 1 times so 1 1203 + 151
+comes up to be how much
+13 uh 54 so
+1354 divided by 1390 I'm correct almost
+97% times on this data set okay and then
+if I just think about spam detection
+there was this is actual this is
+predicted so actually there was spam 183
+and I'm correctly predicting 151 out of
+them so 151 divided by 183 I'm also
+correct 82% times in the spam detection
+part so more correct in the ham
+detection part less correct in the spam
+detection part but still it is giving
+pretty good result so that is how we can
+use na based algorithm in spam detection
+so that's all for this particular video
+in the next video or probably in the
+next week we will use all whatever we
+have learned in further more advanced
+application like sentiment Mining and
+emotion mining uh to to to find out
+newer insights so thank you very much
+for being with me in this particular
+video and I will see you in the next
+week thank you

@@ -1,0 +1,589 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chatari
+from V Kapur who is taking this course
+for you and we are today in week and we
+are discussing marketing mix model so in
+the last class I discussed about the the
+the uh equ part of of uh if there are
+multiple uh channels where you can give
+ads and there are multiple other things
+like price you can change or margin you
+can change for the retailer and Etc how
+that impact sales so that objective
+function finding out that objective
+function is important and we have a data
+set and I will open R file which will
+actually deal with this kind of a
+problem so data set I have already
+talked about it's a quarterly data from
+200 6 to 2009 to 2016 if I'm not wrong
+and then we will be dealing with that
+data set so to start with I will first
+clean my console clean my environment
+everything is clean so that everybody
+are in the same page and this weeky
+session w6s 3. R is the file that we
+will deal with so the first things first
+session set working director to source
+file location and then read the
+data the data looks like this we have
+already discussed about what this data
+is I have shown you in Excel so this is
+my data the year the quarter number and
+this is first quarter second quarter
+third quarter fourth quarter like that
+there there then there are four channels
+where you can invest for promotion for
+product you can invest on R&D your price
+your competitors price your margin
+competitors margin and then the sales so
+this is the data set that we have so now
+the first thing is this coding is
+difficult first of all we'll do step by
+step the first thing is I will check the
+structure of the data the structure of
+data data looks fine everything is
+integer so I can play with them and then
+I create a qtr RN variable from 1 to 32
+which is nothing but the quarter number
+so the time stamp basically so if I see
+I have created this column right now
+which starts from one and goes up to 32
+the serial number column this will be
+used in the train analysis later now if
+I try to plot my sales data data dollar
+sales I plot it using the plot function
+and type is equal to l means it will
+give me a linear line plot it looks like
+this so you will see that there are some
+amount of seasonal component existing
+and and then the trend is more or less
+going up so it is a positive trend some
+amount of seasonal component is there
+and then we'll see that what other
+variables can explain it now if you
+remember in the Excel file we started
+with some initial stock so let's say
+that I have initiating digital in print
+in TV in outdoor in and R&D in in means
+initial the values I have given as 80 50
+30 44 and 20 some random values to start
+with and the digital stock this is where
+the variable I'm creating some variable
+I'm creating where the digital stock
+will ultimately get calculated so
+digital stock print stock TV stock is
+the ad stock for that particular channel
+so digital stock print stock TV stock
+outdoor stock and R&D stock is initially
+zero for everybody so I
+am so did you understand I have for five
+channels are there four channels and one
+R&D I told that each of them will work
+as that decay effect it will first go up
+when you invest and then it will Decay
+again you invest something it will again
+go up again Decay again you invest
+something it will again go up again DEC
+so that kind of a model is applicable
+for uh for the for the advertisement
+channels and for the R&D so the initial
+stocks I have given by random and the
+uh the the initial stock is zero and
+initial expenditures are
+random so I create this and these values
+are getting saved here just like that no
+no other purpose
+now each of them will have if you
+remember the formula for what is the
+formula for uh digital stock DS DS
+is initially it is
+digital.
+I so Lambda into digital. I plus so
+digital expenditure at T so this is
+digital stock at T right why when T is
+equal to 1 and when T is greater than 1
+it is DS of T is basically Lambda into
+DS of t
+minus1 plus DT now this
+Lambda the DK effect for a digital ad
+and the DK effect for a print ad might
+be different so if I have five different
+kinds of this DK effect then five
+different lambdas has to be created so I
+am saying that initially all the lambdas
+are same Lambda is equal to repeat five
+five times so all the lambdas are. 5555
+and5
+okay now the trend component is 05 I'm
+taking it positive because it's slowly
+increasing and the
+a is my the constant the constant at the
+very fast so these are all initial
+values now in the next part what I will
+do is I will
+calculate I will calculate the the
+digital stock so carefully see what I
+have written in this code so this
+particular one line starts from here and
+goes up to here means from from here to
+here it is one single code and writing
+this is not easy you will
+stumble and I often times if you are
+finding it hard I would not even ask
+that you write it but in your mind it
+should be clear crystal clear what I'm
+doing I am starting from I isal to 1 to
+32 so I am starting from 1 going up to
+32 I the indicator starts from first
+value goes up to 32 value now if I is =
+to 1 I dou is equal to 1 means I'm doing
+a comparison if I is equal to 1 all the
+calculations will happen based on the
+digital in in that means initials
+expenditure the values that I've written
+at the top so when at the first time
+period these values will be used 80 50
+30 44 20 these values will be used when
+the time period is one but for all other
+case that will not be used so that's
+that's why the calculation will be
+different so here the stocks will be
+calculated using initial values here the
+stocks will be calculated using last
+stock value fair enough so at tth time
+period the stock will be calculated
+based on the stock value at T minus one
+provided T is greater than one if T is 1
+in the very first time period it will be
+calculated based on the initial value
+initial stock value this is something
+that we are doing so digital stock if I
+equal to one digital stock at I is is
+equal to Lambda 1 Lambda 1 means what
+this
+Lambda vectors first entry that means
+the Lambda for digital stock second
+entry is the Lambda for TV stock third
+entry is the Lamb sorry second entry is
+the Lambda for print stock third entry
+is the Lambda for TV stock fourth entry
+is the Lambda for outdoor stock fifth
+entry is the Lambda for R&D stock so
+here Lambda one means the Lambda for
+digital stock so Lambda 1 into digital I
+in okay Lambda 1 into digital ion Plus
+data of data dollar digital that means
+in this data in this data dollar digital
+this column the first entry the ith
+entry means I is equal to 1 that means
+the first entry so the first entry is
+basically Lambda means 0.5 into
+805 into 80 comes up to be 40 plus this
+first entry first entry is 90 so 40 + 90
+is 130 that is the
+first now if by chance I is greater than
+one if I is greater than one means else
+if I is greater than one then this
+particular part will not work then I
+will come to this part then what let's
+say I equal to two then what then
+digital stock at second time period i
+equal to 2 means second time period is
+Lambda 1 into digital stock at first
+time period IUS one that means 2 - 1
+that means first time period so Lambda
+in Lambda 1 into digital stock at first
+time period plus the expenditure and
+that you do in the second time period
+when I is equal to 2 when I is equal to
+3 that means digital stock at three
+which is Lambda 1 plus digital stock at
+2 plus the expenditure at
+three digital stock at four that is
+Lambda 1 into digital stock at three
+plus expenditure in four so that is how
+I go on calculating the digital stock
+from time period 1 to time period 30 2
+and I do not do only for digital stock I
+do it for print stock using the same
+formula for TV stock for outdoor stock
+and for R&D stock the exactly same
+formula so if I just run this if you
+understood that if I just run this based
+on the values that I have given 05 80 44
+blah blah blah I get certain I have run
+it and I get certain digital stock so
+now if I write digit
+stock see these are the values 130 I
+calculated so next one is 130 into. 5
+plus 13.5 is 65 plus 98 65 + 98 is
+163 next one is 163 into .5 + 104 comes
+up to be 185.5 and so on so that's how
+the calculations are done for like
+digital stock I got for all the five
+things now these are the stocks will
+impact on my sales fair enough now if I
+have calculated the stock values then if
+you remember we have written the formula
+like this so this was the
+formula the formula was if you remember
+the sales formula
+was sales is equal to a
+into qtr RN coton number into the trend
+so in this case
+t
+plus beta 0 into D beta DS into digital
+stock plus beta TV into TV stock so for
+plus dot dot dot for all the stocks five
+stocks into price to the power minus
+elasticity into price of competitor to
+the elasticity into margin to the power
+elasticity 1 2 3
+into margin of computer to the power
+minus elasticity into the seasonal
+component so this was the more or less
+the formula and that is what we are
+doing it so carefully see what are the
+parameters T I have already done a I
+have already done so the here there will
+be five betas so those five betas we
+call it add effects the five betas is
+I'm again writing it the starting value
+as 0.5 later we'll find out the optimal
+value right now I'm assuming that they
+are 0.5 okay then elasticity there are
+four elasticity the first elasticity is
+0.5 then this is positive so .5 -.5 -.5
+and then 0.5 so for each of the case so
+this is I running and seasonality is
+repeat 1 comma 4 currently I'm saying
+that for all the seasons the value is 11
+one1 so there is no seasonality later
+we'll see that what it
+comes so so then what is the predicted
+CS predicted CS is a
+into a multiplied by this whole things
+comes in one this one particular and you
+carefully see the first is data dollar
+Cotter number into T So qtr RN into T
+whatever I told here that thing comes up
+to be here data dollar qu number into T
+Plus ad Effect one means ad effect I
+have five beta parameters each are .5
+the first one is for again digital the
+second one is for print the third one is
+for TV the fourth one is for uh outdoor
+the fifth one is for R&D that's how TV
+effect into digital stock ad Effect 2
+into print stock ad Effect 3 into TV
+stock ad effect four into outdoor stock
+and AD effect 5 into R&D stock if you
+want to bring in the interaction effects
+you have to create more ad effects and
+then more interaction terms we are
+leaving it right now and we are assuming
+that it to be linear if you want to be
+nonlinear effect you have to bring in
+nonlinearity here so some some some uh
+logarithmic fun not logarithmic some
+exponential function or or I logistic
+function you can say aarf logistic
+function you can use now this part is
+done this then what then I'm writing
+price to the power minus elasticity
+price of mine this is my price to the
+power minus elasticity fair enough
+multiplied by price of competitor to the
+power minus elasticity because I have
+taken competitors elasticity as
+minus5 so the competitors so I can just
+change it I can make it 0.5 and this is
+price to the power elasticity fair
+enough then margin to the power
+elasticity so my margin goes up my sales
+will go up so margin to the power
+elasticity and then for margin of
+competitor to the power basically minus
+elasticity so this
+is negative that means the margin of my
+competitor goes up my margin drops my
+sales drops okay multiplied by the
+seasonal component seasonal within
+bracket data dollar qtr not qtr in so
+qtr variable of data changes 1 2 3 4
+then it repeats again 1 2 3 4 again
+repeats 1 2 3 4 so if the value is one
+corresponding seasonal components first
+value will be taken if the value is two
+then the second value is taken now
+currently all are one but when we do the
+optimization it will change so that's
+how I will get the so this is the
+predicted cells I will run this
+I got some predicted cells the error is
+nothing but the root mean square error
+so mean of this is my square
+error I'm taking the mean of that and
+then I'm taking a square root of that so
+mean square root root means square error
+rmsc is what I'm calculating So based on
+my current calculation my error is
+around
+53,486
+rsing root means squ error is something
+like that so now what I what kind of
+problem I have I have to change all the
+initial values that I have decided the
+44
+80.5 etc etc so that I can minimize this
+error this is my objective so first I
+did what I did is I wrote this all these
+codes properly now for optimization in R
+what you have to write is you have to
+write a function
+FN which will let's say function let's
+say the name of the function is f f is
+equal to function of
+X where X is the input and there lots of
+stuff is done and ultimately the return
+will be the
+error now optim is a function which is a
+inbuilt where you have to give the
+parameter PR the starting values and the
+function name if what it will do it it
+will minimize F by starting from this
+parameter values and give you the final
+result which will actually give you the
+lowest possible parameter uh error value
+okay so I will write a function now if I
+can write a function which does the all
+the stuff that I've done till now and
+gives me the return the error then I am
+done I can use that function in this
+optim function and I will be done so
+first what I do is that's why whatever I
+wrote there before I write as my
+starting value my starting is if you
+remember there were five initial stocks
+digital
+stock print stock TV stock outdo stock
+and R&D stock so these are my first five
+values that is what you have to remember
+that the first five values are the
+initial stock values then if you
+remember there are if there are five
+stocks than five lambdas also those five
+lambdas are this okay so starting value
+has right now up to this point starting
+value has 10 values and these 10 values
+are first five are initial stocks the
+next five are the Lambda values then
+come the a this is the a the constant
+big constant this is the trend component
+five this repeat point5 comma 5 is the
+beta zeros beta TVs beta digital s beta
+etc etc so five
+betas then these are
+my these are my elasticity
+values and then these are my seasonal
+values repeat 1 2 4 so if I run this and
+starting is basically then this 15
+values and you have to know which one is
+f because
+the result will also come the final
+optimized result will also come in a
+form of a 25 value string 25 values
+vector and if it is coming as a vector
+of 25 values you have to know which
+value is actually corresponding to which
+parameter there are lots of 25
+parameters that we are estimating which
+parameter which value is corresponding
+to which parameter you have to know that
+now what are the lower limit the lower
+limit for these four guys Five Guys
+these are initial stocks lower limit is
+zero I'm assuming that this guys the
+lower limit is zero upper limit is 100
+and for this guys these are Lambda
+values Lambda value if you remember
+between 0 to one so lower limit is zero
+upper limit is one so that's why repeat
+0 to 10 because all of these 10 guys
+have zero as their lowest value all
+these 10 guys so repeat 0 to 10 and the
+upper value is repeat 100 five times and
+repeat one five times fair enough now
+what is the lowest value of this
+constant the constant has to be positive
+so I have taken the lowest value is one
+the highest value is
+th000 then what is the train component
+five the lowest value is zero the
+highest value is 100 this is something
+that I have
+taken then what is the beta parameters
+beta parameters has to be positive so
+the lowest value is repeat 05 and the
+highest value is 105 so 0 to 100 I am
+assuming the beta parameters what is the
+uh elasticity elasticity can be anything
+between minus infinite to plus infinite
+so repeat infinite four times and then
+what is the last one these are seasonal
+component again they have to be positive
+so 1A 4 repeat let's say 1A 4 to repeat
+100 comma 4 so 1 to 100 in between
+something like that so this is something
+that I have taken as lower upper value I
+have set
+up then I wrote Whatever I wrote before
+I just copied and pasted here so
+whatever I wrote from in all these
+things from line number seven to line
+number 41 whatever I wrote I copied in
+my function the only thing is now I have
+written C is a function of X what is
+this x this x is the value of the
+parameters there are 25 values starting
+value is at the starting the X's value
+is that starting column whatever column
+that you have created named starting
+that is the starting value of this
+function when you try to optimize and
+then that changes so whatever be the
+case however whatever changes happens
+this x is actually a string of 25 values
+so when I run write the rest of the code
+I have to put those values in light
+places so I'm writing function of X
+where digital in initial stock is the
+first entry of X print is second entry
+of X TV initial is third entry of X
+outdoor entry is four entry of X R&D
+entry is fifth entry of X so right now
+previously say I have hardcoded I
+hardcoded it to be 80 50 30 44 20 now
+I'm saying that whatever is the value of
+x X whatever is the value of x the first
+entty of that is digital second entty of
+that is print and so on so if the it is
+the starting value then the first end is
+80 50 44 so on but if it changes then
+whatever change happens that effects
+here as well so X1 to X5 similarly
+Lambda is X6 to X10 the a constant is
+11th value the trend components is 12th
+value the add effect component is 13 14
+15 16 17 5 values elasticity component
+is 18 to 21 four values and 22 254
+values is seasonal component Now using
+this initi these values from X the rest
+of the thing is just copy paste so I
+again calculate the JL
+stock I again calculate the predicted
+sales and I find out the return find out
+the error and I return the error now
+this is something that you have to be
+careful that previous calculations were
+happening outside the function these
+calculations will H are happening inside
+the function so in the local environment
+of the function so it will not affect
+the outside
+Val so I have to select the whole
+function from line number 50 to line
+number 90 I have to select them and
+press
+run now I have if you see there's a
+sales force function here okay now what
+I do optim sales error sorry not sales
+force sales error sales error is a
+function name and what is the starting
+value my starting value is this starting
+this particular starting Vector using
+that I optimize the moment I
+optimize it it has run and it has find
+out that this is the optimal set of
+values this is my optimal digital stock
+initial optimal print stock optimal TV
+stock and so on these values are my
+basically the beta values Lambda values
+next five was the Lambda this is my a
+this is my
+Trend this five values this this this
+this and this are my ad effect values
+carefully see this is negative this
+coming negative which should not be the
+case then these five Val four values are
+what these four values are the
+elasticity values and then so I am less
+elastic to my price but very highly
+elastic the cross elasticity for my
+competitors price 1.34 is very high
+and same applies for margin so with this
+data set and there is some seasonal
+component so in the second and in the
+third season it goes up in the first and
+fourth season it goes down now in this
+case we didn't have an upper limit and
+lower limit to check put the upper limit
+and lower limit we have to write method
+is equal to l BF GSB there is a
+optimization method which is bounded
+method and lower is equal to the low
+lower column and upper is is equal to
+the upper column that we have created
+using that if I
+optimize it is still giving me result
+see previous one was 3404 now I have
+converged to a better result
+251 and some other results are
+coming Still Still Here C4 now in the
+previous one these two are same 2.18
+2.28 the seasonal component was almost
+same here I'm saying that the third
+season is much higher than the second
+season and more or less and then these
+are the values for again the parameters
+of uh Lambda and then these are my uh a
+and t these are my Beta
+parameters and here all the beta
+parameters are coming positive because I
+have forced fit I've said that it cannot
+be negative it has to be positive and so
+on and the value has further reduced so
+so using this method I'm getting a
+little bit of better result which is
+fine so all I'm trying to say is now
+using this values I can write down the
+function that I have written before so
+if I if I want to write down the
+function whatever I wrote before uh this
+function I can actually write down that
+function and if I can write down the
+function then I can optimize my sales by
+changing the values of my investment or
+my TV investment on my ad reducing the
+price and etc etc so that I maximize my
+sales or maximize my profit at a later
+point of time so that is how marketing
+mix models work we'll stop here we have
+done quite a few of hard work and I
+would want you to soak let it soak in
+this part this particular video while
+probably is difficult and that is what
+we generally do in the uh in the in the
+market as well this part is difficult
+let it so in and then based on that try
+to play with some of the data that is
+available in various
+sources uh and and and try to play and
+create marketing mix models using this
+kind of a uh modeling approach so in the
+next slide we'll talk about media data
+thank you for being with me and I will
+meet you in the next video

@@ -1,0 +1,235 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagi from V
+kakur who's taking this course for you
+we are still in week five and we are
+discussing about pricing so in this
+particular session it will still be a
+small session uh where we will discuss
+about markdown pricing and dynamic
+pricing markdown pricing is basically
+where you decide at a certain period of
+time you will give lower price and you
+find out that on those period of time
+there are people uh who are more price
+sensitive will come and there are
+certain other period of time when people
+who are high not so much price sensitive
+will come for example let's
+say uh for a particular time period in a
+particular week in a month uh
+for particular particular week in a
+month or particular day in a week uh
+certain certain uh retail companies give
+certain kind of discounts for example
+big bazer has W day uh offs so that is
+one in uh one one I would say example of
+sales where they are actually trying to
+say that okay those who are price
+sensitive and those I will try to
+attract them at a certain day and those
+who are not so much price sensitive we
+will try to attract in some other day
+for example people it can be assumed
+that people who are working and people
+who are uh who are who are very busy on
+on week days might be less price
+sensitive so I will attract them in a
+certain other day and then some other
+days I will attract people who are not
+working or L price sensitive look for
+opportunities and Etc there can be
+monthly variations as well for example
+in a certain month which is let's say
+before puah uh before uh Diwali Puja
+holidays or festive season or after f
+season people who buy before PR season
+are generally uh I would say Price Less
+cons people who are buying after uh
+Diwali Seasons might it be price conser
+and Etc so depending on situations uh I
+will do that so for example let's say we
+are talking about selling of 400
+swimsuits in a and we have to sell it in
+3 months we have decided now in one
+month which is summer uh and or let's
+say you can even think about not even
+month you can think about probably
+quarter quarter 1 2 3 and if the data is
+permitted quarter four also now in in
+the summer quarter uh the price will be
+uh people will be less price sensitive
+people will actually buy swim s because
+they would like to swim and then there
+are certain other typ so probably in the
+winter the the the the I I would say
+this uh swimming pools will be closed in
+certain for example in some institutes
+in the whole winter the swimming pools
+Dem remains closed or in certain other
+places also and they do not have problem
+with the heater in that case there is a
+problem that uh if you if you try to and
+people also do not like to swim in uh
+many people do not like to swim in
+Winter or people will try to prefer swim
+more in summer than winter now if I have
+to sell this 400
+swimsuits and uh these are the three
+months or three quarters and this is the
+intercept and this is the slope that
+means uh the demand uh the p demand is
+equal to that intercept into slope into
+price so D is equal to a plus BP that a
+is 400 and B is whatever is given here
+so these three values are random values
+written fast and these are the three
+time periods when there are three
+different type of people of different uh
+I would say of different uh price
+sensitivity will come so these guys are
+more price sensitive minus 1.8 and these
+guys are less price sensitive minus 1.2
+so people who are or less price
+sensitive will come during the during
+the summer season and of summer season
+these people will come now this are then
+is the demand and this is the revenue
+the same formula and the total revenue
+is summation of this now I am selling by
+this by doing this pricing 300 200 and
+200 I'm selling 180 180 my available is
+400 so what do I do I go to data solver
+I say that maximize this total revenue
+by changing the three price
+here which is E8 to G8 where I8 should
+be equal to 400 exactly equal to 400 so
+I want to sell everything I do not want
+to keep anything back so I8 is exactly
+equal to 400 and I try to solve this so
+when I solve this it gives me some
+solution now this is also not possible
+practically situation practical
+situation is that this three things are
+also not possible so I will again change
+it a little bit 300 200
+let's say uh 200 and 180 and I will put
+up another this thing that this three
+values has to be integer otherwise it is
+not
+possible so
+okay so integer constant s okay so the
+to make this value integer these three
+values can be integer that is okay so
+okay so now if I try to solve
+it is taking some
+time I will stop it once and I will go
+to solver once more and I will use
+evolutionary method and it is saying
+evolutionary method means I have to give
+the upper limit and lower limit so the
+lower limit of these guys will be
+zero and upper limit of these guys is
+let's say around how much
+$400 okay four or
+500 okay
+solve so now it is running pretty fast
+and it is giving me certain 73,000 see
+I've already got more than 40,000 which
+is
+73,000 and I can stop it in between as
+usual I can stop it here I can say that
+okay this is what I'm getting slightly
+higher than 400 so I will continue a
+little bit
+more to see that if the prices are
+coming down and and that is how I will
+do so 214 I can change it to 213 or
+something like that which is closest to
+the value that is there and and I can I
+can find out the results so this is
+something is a possibility this is also
+a possibility which we try to do now
+price is actually okay so this is the
+solution that I got this is 402 which is
+also not possible possible this one is
+also not possible so I have to do
+something to make sure that these guys
+are integers so I have to make so these
+guys are not integers in the current
+form uh we have to take care of that
+when we done the regression so when we
+done the optimization so all I'm trying
+to say here is this is one type of
+pricing one thing that you notice
+clearly is that the slope goes up 1.2
+1.5 1.8 the prices is also coming down
+2. 213 178 and 15 before so I know that
+the last guy is more price sensitive and
+that's why I'm charging it much lesser
+than this but I'm trying to take care of
+all the so initially we start with the
+higher price and slowly we go to the
+lower price it is always like that in
+the previous case when there was
+scheming we give the same uh result uh
+when when it was for let's say uh for
+for uh for Mark markdown pricing we are
+also getting the same result so
+initially you will charge high and then
+slowly you come to low now next thing is
+how many so this particular question is
+talking about that it is not only so
+this constraint is not there let's say
+this 400 constant is not there I'm
+trying to solve this so the everything
+remains same let's say this 400 and 1.2
+1.5 1.8 everything remains same but this
+constraint is not there so I want to try
+to solve by maximizing this by changing
+E8 to G8 I will try to solve it and it
+is giving me a result which is
+33,000 uh okay so there is a cost
+involved here which has not been taken
+here the cost is $100 part part per uh
+production so now I'm getting around
+33,000 so this is something which is
+also important then the what is the
+total revenue if by chance the cost was
+Zero then what would have been the total
+revenue in this particular case then the
+total revenue would would have been
+82,000 so here it was 73,000 it was
+82,000 so I have taken Tak care of the
+cost part also in this particular
+problem so often times we call it
+Dynamic pricing because you are changing
+the price based on the demand based on
+the cost based on the demand slope how
+the slope of the cup the price
+sensitivity of the curve is also
+changing your prices are also changing
+but still one thing which is important
+to focus on is that the price is still
+dropping so 166 to 133 to 111 and
+another important thing that is uh worth
+mentioning is see the price is much
+higher here 213 where when you have by
+chance if you do not have uh any kind of
+I would say price uh in capacity
+constraint you can charge much lower
+because you can actually sell 600
+instead of 400 total and still achieve
+your success so that is also one type of
+pricing where we call it as Dynamic
+pricing the previous one is markdown
+pricing the second one is dynamic
+pricing which is is also heavily used in
+the in the context of products rather
+than services and we use that in the
+market so we'll talk about other type of
+pricing like bundling and sales
+promotions in the next video and thank
+you for being with me see you in the
+next video

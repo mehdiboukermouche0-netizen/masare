@@ -1,0 +1,291 @@
+[Music]
+[Music]
+Everybody
+welcome to marketing analytics course.
+Uh this is Dr. Shot Jad from Visay
+Karakpur who is taking this course. So
+this video might look a little bit
+different from the normal NPT videos
+because of this corona virus that is
+coming up. I could not go to the studio
+and I have uh recorded this particular
+video from my house.
+So we are in week 12 the last week and
+we have been discussing about uh
+social network analysis and in this
+particular class I will give you a very
+nice example of social network analysis
+how that can be applied in a real life
+situation.
+So I don't know whether you have heard
+about something called bull whip effect
+in logistics or not. So if you if I
+discuss about what a bullwick effect is
+bullwick effect is basically a uh a
+effect that can be seen in a in a supply
+chain context where let's say
+I by chance have uh
+so some misprediction so there is
+basically
+uh
+the supplier the retailer the retailer
+and then comes the let's say the
+supplier and then comes the let's say
+the warehouse guy then comes the
+manufacturer.
+So if this was a small
+whip here which is basically an error in
+estimation of the demand and his
+information gets passed to this guy who
+is the who is a supplier then this
+becomes more further higher and here it
+becomes further higher. So it is it
+looks like a bull wave. See you you're
+giving a small whip in this portion and
+it becomes a big huge whip in this
+portion.
+So that is what we generally
+try to find out. Now there was a
+training program that I was taking uh
+with an organization on oil and gas and
+they there I was taking this particular
+program and there I have demonstrated a
+supply chain game in that particular
+thing that there is a supplier there is
+let's say in the supply chain of this
+particular company there are retailers
+and then the wholesalers and then the
+manufacturers manufacturer is the
+organization that but This organization
+also takes into account the retailing
+part and in the whole chain there are
+many various people who can take a call
+that how much has to be produced how
+much has to be delivered and etc.
+So what I found by taking this
+particular
+uh particular test was that we did that
+we made two groups and these two groups
+played and our major goal to these
+particular groups was to tell that okay
+you have to reduce the costs of of this
+misproduct mis uh I would say estimation
+or misprediction. The higher you do
+misprediction, the higher will be your
+costs. And obviously one group did lower
+misprediction than another group and
+that group home. Now till now the each
+group had four members or four groups.
+Each group has actually four subgroups
+in them. One subgroup is the retailer.
+One subgroup is the wholesalers and and
+manufacturers and warehouse persons.
+But I did not let them talk with each
+other. Means the groups subgroups will
+talk within themselves but retailer will
+not talk with the wholesaler. Wholesaler
+will not talk with the manufacturer and
+etc. They will give the they will give
+the uh
+give this orders based on or make their
+predictions based on their idea of
+whatever is order coming up and
+that created a full week effect. Now
+generally this bundle effect will come
+down when we allow some sort of uh data
+sharing between them because the more
+information sharing happens the uh the I
+would say
+the
+uncertainty reduces and when the
+uncertainty reduces people make better
+decisions.
+So what we found from this kind of an
+analysis is that
+after
+uh after we broke this particular thing
+after we after we allowed them to talk
+with each other the group which was bad
+in the first round did pretty well and
+actually they could reduce their cost in
+the second round. But the group that did
+good in first round it was very
+astonishing that they even after data
+sharing information sharing they did
+worse than the first round. Not only
+that they fail in the second round they
+did worse than the first round. So then
+we try to analyze that what happened why
+they fail and we could probably find out
+that in the these are see these are all
+the guys are coming from the same
+company. Now in the same company though
+they are in various roles they have
+hierarchy they know that okay this
+person is general manager whatever he is
+saying I have to follow that. If he is
+saying that
+order 10 bottles or 15 bottles, I have
+to order 10 15 bottles because even
+outside this training program, he is my
+boss. So that kind of a social pressure,
+social connection comes into this kind
+of games as well.
+Now we try to see that whether things
+are there in in terms of the so this is
+the so what we collected at the early
+mean even before the games started we
+started we collected this data and we
+did a survey with them actually before
+the games before anything started. So
+some name of the officers I will mask I
+must hit and please let us know the top
+five persons in this group with whom you
+communicated the most also let let us
+know in a one to five point scale how
+much was that communication one means
+few communication and five means high
+communication so this will be creating
+something like
+this kind of a matrix where there will
+be around I don't know 24 people here in
+the row 24 people there in the column
+and a matrix will get created let it
+open
+and the matrix will okay 20 the matrix
+will get created zero means no
+connection see diagonal elements is
+still zero and then four means high
+connection then five then three and so
+on and we took an average closest or the
+highest probably we took the highest if
+one is saying that I top three times
+with four and two is saying I'm top four
+times with one then
+we took the highest of them
+this is our choice you can take anything
+else and then with our our programming
+we tried to create this
+uh
+uh this kind of charts or graphs. I'll
+let us see that what these graphs are.
+Let the program open. Yeah, it is
+opening.
+Okay. So it has opened
+and if you see here
+SNA patch
+the first thing that I do is I
+set working directory
+to source file location.
+Then I read this data
+as well into the first row
+and
+read the badge details as well.
+Now the library that I will call is sign
+graph
+and then
+I will make the graph simplify the graph
+and then I will put the level lengths
+and then I will
+plot it.
+So once I plot it, the plot has come up
+here. Let's just zoom the plot and you
+can see carefully that there are V2 and
+V_sub_1. These are one of the most
+important ones and these three guys have
+not talked with anybody.
+Now if I want to plot it in a better way
+and let's say this one which we were
+playing with in the last class
+it will create a popup the pop-up comma.
+Yeah.
+So, and now if I just zoom it and then
+select all vertices and then make the
+color white.
+Okay. And the layout is let's say
+this one.
+I can see that V_sub_1 is the middle
+one. Not even V14. V14 is not that
+connected. There are only four
+connections. But V1 is the most
+important person
+who is probably the head of the all of
+these guys. And then probably V14
+has some connections. V_sub_2 also have
+quite a few connections.
+And here probably not. So V14, V_sub_1
+and V_sub_2 were the major corrections
+that we have got out of this kind of a
+analysis. And then if I just plot it in
+a better way to plot the I would say the
+[Music]
+parts also according to the weightages
+if I try to do and then I am putting the
+shapes as rectangle, circle, square and
+pi based on their position
+and then based on the position I have
+done that and then I try to plot this.
+So see shapes are like this the four
+shapes and based on the details
+distribution
+and this thing I'm drawing it.
+So if you just try to see this one
+you will know that this V_sub_1
+is a big circle and then V_sub_2 and V3.
+So V_sub_2 and V14 were also measured
+and then V13. So most important is
+V_sub_1. Then come V2, V14 and V13 were
+similar and these guys are not connected
+with anybody.
+So that gives me an idea that who is
+connected and these positions which are
+like different shape star shape are
+basically peripheral they are not
+central in any of these things. So who
+are this raster shape so we have to
+check that what are these raster shape
+this basically it will come from
+details.
+So you see that this is a raster. The
+raster is a senior managers basically.
+And then V1 who is the most important
+one is a circle. So chief manager is a
+circle. Senior manager are raers.
+And then senior depot is pi who is not
+even there. And then then probably
+rectangles are assistant managers.
+What does uh who if you check it here
+where the last guys were the outside
+guys this guy this kind this guy they
+have
+V19 V20 is still central but V19 V15 and
+V16 nobody knows them but they are
+basically uh DGM and uh and assistant
+management. So based on the designations
+we have given this uh this particular so
+obviously the chief managers are central
+if you want to see that carefully the
+v_sub_1 chief manager is central and not
+the v2 which is also a important thing
+that you have to understand that v_sub1
+is more central actually v_sub2 is also
+central but v_sub2 is relatively less
+connected than v_sub_1 and actually when
+we when we saw the the bad performing
+But because of this V1 this guy was
+talking taking too much in too much uh
+effort or too much I would not say
+effort he was influencing too much to
+this group which was a wrong influence
+unluckily and that's why his influence
+actually worked a lot so people didn't
+take decision based on the data people
+take decision based on whatever V1 is
+saying and that impacted the results
+ultimately so this is how even in
+organization culture the
+social network analysis comes into the
+picture. This is a nice case study that
+I wanted to present. So, thank you very
+much. I'll see you in the next video
+with an absolutely new topic. Thank you.

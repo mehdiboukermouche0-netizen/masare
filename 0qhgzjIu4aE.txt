@@ -1,0 +1,747 @@
+Hello everybody, welcome to marketing
+analytics course. This is Dr. Shagatu
+Chhatarji from Vijumi Karakpur who is
+taking this course. We are in week 12
+and in this week we will discuss social
+network analysis for marketing
+management. So we again as I discussed
+in the last uh video that we have uh
+came a long path. We have understood
+what customers want, what customer uh
+ask for, what is the demand, how pricing
+can be done uh and in the retail
+context, how recommendation engines can
+be created, how RFM analysis can be
+done, how customer lifetime value can be
+calculated and in the last two weeks
+thoroughly we discussed about text
+mining as a technique and its
+applications. In this particular class,
+we will be using social network
+analysis. This is not uh exactly social
+media uh marketing that there is a
+difference between that. So social
+network analysis for marketing
+management.
+So the first thing that you should not
+when you start this particular week the
+last week you should not keep in mind
+that I am going to talk about anything
+like how to give advertisements on
+Facebook or how to give it's not social
+media or social uh digital marketing
+that it is not related to that I'm not
+teaching that in that in this part of
+this uh sessions
+what we are more concerned about is that
+how the connections between the people
+that are there how that can help in
+various kinds of business decision
+making for example how I am connected
+for my professional purposes some people
+I am connected with let's say some
+professors in India some some uh some
+people from the industry a few guys from
+uh my some some students I am connected
+with and then in the personal font I am
+connected with some other people it's my
+family members my uh friends of my
+friends and let's say some other
+acquaintances my neighbors and etc. So
+they every person has certain kind of
+social connection and you I have social
+connection you might have social
+connection some of those connections can
+be common between us some of the
+connections can be very specific to my
+network or very specific to your
+network. So there can be and some
+connections we have very strong
+relationship with them. Uh for example
+my relationship with my wife or my
+relationship with my kid or my family
+members are very strong. On the other
+hand, my relationship with one of my
+student, let's say, who did any class in
+my course might not be that much strong.
+So the the the strength of relationship
+also varies. And then there are
+relationships which are birectional or
+unidirectional. For example, let's say
+there are relationships which are
+unidirectional.
+Uh for example, I give something to
+always to uh somebody. So let's say uh
+there is a t a banking manager who is
+who is a bank stealer and I whenever I
+go to him I go to bank I actually
+go to that guy so that any con any kind
+of transaction and etc happens so I for
+me my the direction of the strength of
+the relationship with me and with the
+bank is always through that particular
+person now but you have to imagine that
+that particular person who is banker
+He I am not his only customer. There can
+be another 100 such people who prefers
+him and whose who is basically the
+single point connection with the bank
+for this 100 customers. So for this all
+these 100 customers he bank means this
+person but that this person does not
+think that customer means this customer.
+He might think customer means all this
+customer. So
+my strength of relationship with that
+person and his strength of relationship
+with me might be different.
+My strength of relationship with that
+person will be very strong.
+His strength of relationship with me
+might be very weak or non-existent. He
+might not even know me. He he smiles to
+everybody. I go to him. He smiles.
+Probably he smiles to everybody. He
+gives good service to everybody. So he
+might not know me by face or know might
+not know me by my name and etc. But I
+know him by his name by his face and
+etc. It happens quite few times in the
+first few days in my college college
+let's say a new batch has come up and I
+teach uh in Karatpur I teach these
+people let's say around uh 60 guys and
+then I meet them in the market in the
+evening there's a small campus it's a
+campus not small it's pretty big campus
+so in this campus there is a market
+called take market so we go to that
+market and often times there are some
+people who say s hi
+and I am All means I am at a loss that I
+don't even so I'm at a loss. I don't
+even know his his or her face and I try
+to remember that who is this person. So
+his connection towards me is strong and
+my connection towards him or her is very
+weak because there are other 60 students
+and they are all new. So they they have
+they are new guys coming in the compass.
+there are let's say 10 subjects in the
+uh that is giving in the first semester.
+So 10 subjects they need need remember
+10 professors and by chance I teach two
+of those subjects. So basically out of
+nine there is one professor and whose
+con connectivity with the batch is twice
+than the other professor because other
+professor takes one one courses in the
+first semester I take two courses. So
+basically the connection with me for
+these guys will be very strong. they
+will know my face and etc. But I don't
+know them because there are 60 students
+in the class. So there can be
+unidirectional or there can be different
+kind of relationship strengths between
+two persons also depending on the
+direction of the relationship. A's
+relationship with B and B's relationship
+with A might have different kind of
+weightages. So all of these nuances, all
+of these small small details comes into
+the picture when we try to discuss about
+social network analysis. So I will go
+ahead.
+So social network analysis the term was
+coined by J. A bar in 1954. It was a
+quite old concept that is coming up in
+the in the business of sociology or or
+even computer science. This is there for
+quite some time and it is majorly used
+in so sociometrics
+and it was first used by Harvard school
+of business and Harvard school of
+sociometrics and etc and later the other
+schools like Manchester school uh has
+also adopted this kind this particular
+analysis technique. So this is nothing
+new. This is pretty old in terms of the
+usage.
+Uh but in the context of marketing this
+is coming up to be new.
+What are the common uses? The common
+uses are in diffusion of ideas and
+diseases. So we are in a very difficult
+situation right now. We are going
+through uh something called corona
+virus. And we have to understand that
+this thing whatever I'm I'm going to
+talk is also uh related to something
+called diseases. So diseases also often
+times uh spread based on the
+connectivity of the pupil. For example
+you would know that you have probably
+seen this videos lots of videos are
+coming up. So there is one person from
+one person there will be three persons
+who gets and from each of them will
+again give another three three persons
+and after some time this becomes a huge
+number. Now the question is that if
+there is these three persons
+let's say this is his family member this
+is his friend and this is his colleague.
+Okay. So, who has the highest chance of
+getting this disease from the first
+infected person?
+Probably that person will have a higher
+chances of getting this disease who will
+also have the probably the chances of uh
+who is more connected with this person
+who is whose relationship strength is
+most. So probably not his colleague but
+most probably his family member will be
+most connected and that's why you will
+see that often times people whoever is
+the family member of that particular guy
+who is who has corona virus gets
+isolated so or or often times kept in a
+kept in a quarantine facility also and
+maybe his friends also if he has
+connected with those friends. So that is
+how the ep any any any any uh kind of uh
+I would say epidemics and etc spreads.
+Now you have to also understand that if
+the social network is very cohesive in
+nature very let's say there is one
+social network but there is one person
+he has three connections okay connection
+this is a connection this is a
+connection this is a connection this guy
+has two again four connections this guy
+has five connections this guy has seven
+connections so that kind of and these
+connections are also connected with the
+original person and these two
+connections are related to each
+this connections and this connection is
+related to each other. People are
+cohesive. They all talk with each other
+versus another network where this guy is
+connected with three persons and they
+are connected with three persons just
+like that.
+But these three persons do not know each
+other.
+Now tell me that why the chances of
+spreading will be higher. I mean it is
+more or less a common sense that here it
+will be higher because they are more
+connected. This guy this person can get
+infected by this person this person this
+person this person there are five
+persons who can infect him and each of
+these persons are also connected with
+multiple other people. So this network
+structure how the network is structured
+can impact the diffusion of ideas or
+diseases.
+Similarly, let's say who has the highest
+chance of getting infected in this
+thing? Let's say I this guy gets
+infected because he is in the peripheral
+side. So, do you think that a person who
+uh who who is the first person who gets
+infected of corona virus in any country?
+The first person who gets infected in
+coronairus is somebody who is staying
+abroad because it is coming from abroad.
+In most of the cases the guy who gets
+affected for the first time is somebody
+who is staying abroad. But then the
+person who is after the first person
+gets affected the person who has the
+highest chance of getting affected is
+the person who meets this kind of people
+most probably the doctors or the nurses
+because all the person who gets affected
+from the peripheral regions which is
+like the abroad
+people will come back get uh get bad get
+worse in their health condition and etc
+and will come to hospital. So the
+hospital guy is directly connected with
+all of these persons all of these
+patients and he has the highest chance
+of getting infected after after the
+peripheral guy. So he might not be the
+first person the doctors and etc. He or
+she might not be the first person to get
+affected but they might be the the most
+important most vulnerable persons when
+the actual epidemic starts. So similar
+things can be applied in the context of
+marketing also. Now think about how
+these kind of things can be used in
+marketing. Let's say government now is
+trying to say that stay home stay safe
+kind of a news government is trying to
+pass. So government wants this news to
+be passed to as many people and you
+think that I will deliver a message from
+government or anybody only when multiple
+people tells me right. So I so it is not
+often a person it's not only the
+reaching that person is matters often
+times multiple exposure of this
+particular information in front of a
+person is important and that's why
+government is trying through
+mobile radio TV print media local
+connect health workers this that
+government is trying in whatever way
+possible
+so we have to understand that a message
+only goes within my mind when two three
+impressions happens more impression
+happens means what kind of message I I
+would want I I probably want such a
+network where there are lots of
+connections between each other the
+network is cohesive such that if I can
+inject the information within that lots
+of people will actually follow that
+thing because people will come to know
+from multiple sources
+on the other hand you have to also
+understand this that a cohesive networks
+are often it It has been seen that
+cohesive network the network which only
+talks with each other certain sometimes
+some religious people certain religion
+who tries to stop other other kinds of
+viewpoint there can be certainly certain
+people who do do not allow other kind of
+viewpoint they think that whatever I
+believe is the utmost thing or there can
+be let's say even even
+anybody who follows a very ideology very
+strongly they believe that whatever I
+think I believe whatever I have in my
+life that is the utmost thing. So in
+this kind of networks or groups of
+people who have similar kind of belief
+system it can be religious belief it can
+be political ideology it can be anything
+when the belief system is very strong
+and they only talk with each other and
+don't talk with others penetrating those
+particular network becomes very
+difficult. So if a network is very like
+this very or everybody is connected with
+everybody then getting into is very
+difficult but once you get into it will
+spread very easily. So that is something
+that we have to this kind now now how
+that will apply in a in a real life
+situation if I am I am having this kind
+of a problem I should know that whether
+I will be using
+what kind of network I'm facing what
+kind of problems I will face in
+penetrating that uh network and etc that
+kind of information I should have so
+diffusion of diseases as I told and then
+comes uh probably
+Social influence, how to influence
+people, social support system, how to
+make sure that the support reaches the
+right persons,
+overt and covert organizational
+structure, marketing management, social
+movement. So it has use in many many
+places this particular thing, this
+social network analysis has its usage.
+Now in any social network analysis, we
+have basically some node. Node are
+basically the connections the points in
+this case the human beings and the path
+path means connections and path can be
+unidirectional ties where either A to B
+or B to A or can be multi-directional
+ties. So these are the basic basic uh I
+would say aspects or uh without these
+things a network cannot be built.
+Now a simple network looks like this.
+Let's say there are 1 2 3 4 five nodes
+and all of these things unidirection
+this is multi-directional this is only
+unidirectional. So this is basically one
+simple thing. Now we can also bring in
+lot of more information. So one thing is
+direction. We can also make this
+particular uh links that they they have
+the the the paths the path width can be
+changed and path width can be a
+measurement of how strong or how weak
+the relationship is. So I can say here
+that if I name them A, B, C, D and E
+then I can say that C are E and most
+connected because they are
+multi-directional connections then
+probably D to C that connection is there
+but C2D that connection is not there
+AC and A these are loose connections.
+So if I have to now pass a message to
+these people whom will I put now see if
+I give it to C uh this guy gets affected
+in the very first day but these two guys
+gets affected in the second day and
+third day fair enough but if I give it
+to the D does not get affected because
+there is no this direction on the other
+hand if I give it to let's say uh let's
+say if I give it to D then this guy
+affects is in first day this guy gets
+affected in second day and this guy is
+affected in uh let's say third day and
+then in fifth day so I am saying the fat
+ones is one day transmission
+and the this is two-day transmission so
+we can find out that in which kind of
+thing whom should I put the who gets
+infected that will impact the whole
+network quickly. Now these are also
+networks. So these are some examples of
+networks that has been given. Now if we
+try to put this particular network let's
+say I am trying to put this particular
+network number two in a graphical way.
+What can I do? I can say a b c d e and
+there will be again a b c d e. Fair
+enough.
+Now tell me whether A is connected with
+B? Yes. Whether A is connected with C?
+Yes.
+Whether A is connected with D and E. No.
+Now whether B is connected B is only
+connected with
+uh sorry this is wrong.
+B is only connected with A.
+So the diagonal elements will be zero.
+So I'm just writing it down.
+B is only connected with A and not
+connected with any other guy. On the
+other hand, C is connected with A and E.
+Both C is connected with A and E and not
+connected with D. D is connected with C
+and nobody else. and E is connected with
+only C again
+and
+nobody else basically nobody else. So
+this is the matrix that I have created
+which actually talks about this picture.
+So either this matrix or that picture is
+enough to tell me the structure. Now I
+can say instead of 1 0 1 0 I can say
+that all the fat ones are double as the
+uh not fat ones thin ones the path I'm
+saying. So then C and E this connection
+is fat. So C and E this is two and E and
+C is also two
+and then D to C is also two. So now if I
+write this then I know that okay what is
+the path
+strength also. So this kind of a matrix
+is what we create to make sure that
+whether there is a network or not we
+call it that basically a connection
+matrix.
+Now a social network data matrix that's
+why looks like this. See there are
+basically 16 people here in this
+particular one and each row is 16
+numbers and this 3 6 5 1 2 1 any non-
+negative non-zero number or non-zero or
+non- negative basically positive number
+is talking about that whether a
+relationship exists or not and the
+higher the uh value of that particular
+relationship the higher will be the
+strength. So this kind of network will
+be given to you. you can make this these
+kind of pictures out of that and then
+make sense out of it whether it is
+giving any kind of insight or not. So
+social networkic analysis as a starting
+point that's why is often a uh often a
+observational study and then there are
+certain other things that comes into the
+picture also we will not uh we'll see
+that how much we can cover about that
+for example
+there is a university class network that
+has been created so the green ones are
+graduate students the the the
+uh pink ones are professors you will see
+that professors are more it is a
+unidirectional relationship. Sometimes
+it is birectional relationship and XY Z
+is 1 to 3 years in the university 4 to 6
+years and zed is 7 plus years in the
+university. Now in this network we have
+to find out that who are the people who
+are most connected who has more
+centrality. Central it means they are
+they have most connections most central
+position in the network and what is the
+cohesiveness of this particular network.
+So there are various measures of that. I
+will not go into these details but this
+kind of a picture telling me that
+not all professors practically talk with
+each other. For example, you will see
+that why does not this professor Y
+does not talk with professor Zed.
+This person
+sorry
+does not talk with Professor Zed.
+Professor Zed has a connection with this
+professor has a connection with this
+professor but this professor has a
+connection with this professor but the
+opposite is not true.
+On the other hand, you can also find out
+that
+this professor has no connection with
+this professor. So that means that not
+all professors talk with each other.
+probably
+probably the pro and on the other hand
+if you just check the which professor is
+most popular you will know that this
+professor is most popular and this prof
+professor is actually least popular
+professor though he is here for more
+than seven years he is not so popular
+and this professor is the most popular
+also he is there for seven plus years
+out of the students who are the most
+popular students
+most popular student is this person
+obviously and this person I could have
+told this person also but see the
+connection strengths are not so much. So
+how high connection strength here is
+much higher. So connection strength here
+is much higher and this is not not only
+connection strength is higher the number
+of connections is also higher. So this
+gives me an idea that the optimal number
+for Y is 4 to 6 years. So as exp as age
+increases in the network your popularity
+increases obviously but not always
+because there are certain professors
+which who are of high age but still are
+not so popular. So that kind of an
+insight we have to bring in when we talk
+about this.
+Then there is something called ties.
+So path or ties the same thing actors
+are network to each other through ties.
+The range and type of ties are broad in
+nature. Example are evaluation of person
+by another. It can be friendship, it can
+be liking, it can be respect, who
+respects whom. So whatever way you try
+to define a like a a network transform
+of material sources. It can be business
+transactions. Who pays whom? Who is the
+employer? Who is the employee? Who is uh
+teaching whom? That kind of lending,
+borrowing. It can be association of
+affiliations also. So who is a
+affiliated to which guy jointly
+attending belonging to the same social
+club. It can be bal interaction also
+like talking to each other or sending
+message. It can be movement between
+places or statues biological
+relationships formal relationships. So
+there are various ways you can define a
+tie. When I say that there is a
+connection between one person and
+another person that connection the
+definition of these connections can be
+many thing. It can be your social
+connection, personal connection,
+professional connection. It can be a
+payment. It can be a message being sent.
+It can be a gift uh being given uh it
+can be anything. So all so you have to
+decide that what you define as ties. Now
+there is something called diets. Tie
+connects two actors but the tie is the
+property of the pair and not to any
+single individual. Some analysis take a
+pair of individuals and their
+connections as a unit of analysis. So if
+I take this this and this a relationship
+basically a relationship relationship
+has two relationship any relationship
+has two persons
+and one connection. These three things
+together create a relationship. So that
+it's called a diad. Different kind of
+diodes are sometimes diets are also an
+important aspect of analyzing. One can
+observe the possibilities of ties
+unirected or directed which will bring
+in reciprocity. So that kind of things
+when comes up then the diode is there.
+Triad the same thing but now there are
+three persons. So when there are two
+persons only one connections are there.
+When there are three nodes then there
+will be three connections. Now these
+connections triad can be all positive or
+two positive one negative or one
+positive two negative that kind of
+triads are possible. So there are
+different kinds of triad possible. Now
+how will I define this? But it will be
+applicable for example diet. If I try to
+find out that how uh
+the diodes in a family relationship
+let's say you are there your kid is
+there your wife is there the family
+members are there
+how the strength the diet strength let's
+say the diet strength whether that will
+have or the number of diets at least
+whether that will have a positive impact
+on consumption or not. So we used to say
+at one point of time that a family who
+eats together stays together. So stays
+together is that that means the number
+of diets are high in a in a network. So
+if the number of diets are high in a
+network whether that family has higher
+chances of consumption because they
+stays together that means the celebrates
+their being together togetherness and
+one way of celebrating is having food
+together. So may have higher amount of
+consumption. So we have to check that
+that can that kind of hypothesis can be
+checked with diet as a concept. Tried
+has similar kind of applications. Let's
+say try and the more is the number of
+triad and if the relationships are
+sometimes positive and negative both
+side the more is the chances of
+conflict. So if I if you want to see
+that whether there are conflicts
+available the in the in a social network
+how many conflicts are happening that
+can be predicted by the number of priors
+that that particular network have. So
+these are hypothesis which can be
+checked using the network structure.
+Then there is something called
+centrality as I was telling that how
+central one person is how he is more
+close towards the middle point. So one
+of the earliest ideas that the social
+network analyst pursued is that of
+centrality of individuals and
+organizations in the social network. The
+origins of this is the concept of a
+star. That person who is most popular
+will be always in the center. So that
+kind of a things can also be measured.
+There are various types of social
+networks. For example, this is a c. This
+guy is central. There is no centrality
+here. This guy is also central. So we
+can find out that what is the centrality
+depending on the network structure and
+these are various possible network
+structures that you can see. These are
+classic network structures. For example,
+this is an organizational network
+structure in a uh in a in a very
+bureaucratic organization. You can see
+this kind of a structure. This is a open
+organization structure probably and this
+is probably a structure of a
+multinational company. So that kind of a
+things you can be able to see. And then
+comes structural hole.
+The structural hole is basically that if
+the the the hole which is actually
+saying that there are two sets of
+networks which are not connected with
+each other because of these two nodes
+are not connected. If these two nodes
+are connected then this the this network
+and this network will get connected. So
+that is called absence of that kind of a
+network is called structural hole.
+Structural hole actually reduces the
+number of information passing. You you
+it reduces the chances of information
+passing. It is like the uh like the
+barriers that is uh ably being created
+between two networks. So that is
+something that even this uh if you uh
+this quarantine facilities or or this
+lockdowns that are happening because of
+corona virus in the network of people
+they're trying to create this kind of
+structural holes if you if I stop you
+from going to aos going to a office
+today then there will be uh let's say 20
+people in the office who is the office
+network if you are infected and go to
+office then this office network will be
+also infected. I'm creating a structural
+hole between you your personal network
+and your office network and your office
+gets saved from the getting the
+infection. So that kind of structural
+whole concepts are also there
+uh advantages
+uh are greater trust between the more
+structural people holes are there the
+more cohesive these guys are. So the
+trust will be higher and there can be so
+many different kind of people in this in
+this in the network. There can be
+connectors, there can be mavens, there
+can be salespersons and we have to
+identify who these persons are. For
+example, these are example of a of a
+organizational culture kind of a thing
+and they're saying that these are the
+red ones are let's say the uh red ones
+are the marketing the blue one yellow
+ones are the manufacturing and the green
+funds are finance and probably Paul is
+the person who connects everybody the
+marketing guy talks with each other the
+marketing guy does not talk with finance
+guy manufacturing guy manufacturing guy
+connects with finance because they have
+to connect with finance and this guys
+talk with also. So by chance if this
+person is not there these two networks
+will be absolutely different from each
+other. So so basically Paul acts as a
+structural hole. So we'll stop here for
+this particular video and I will give
+you a case study in the next video to
+discuss that how these particular
+concepts can be applied in a real life
+situation. Thank you very much.

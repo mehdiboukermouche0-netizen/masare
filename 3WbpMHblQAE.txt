@@ -1,0 +1,772 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chat
+from Vitti kakur who is taking this
+course we are in week eight and in this
+week we will be discussing about recency
+frequency monitary and Market Basket
+analysis so we are actually continuing
+our discussion on retail analytics and
+that is why these two things are mostly
+used uh these are two different concepts
+probably a little bit older Concepts but
+still heavily used in in today's world
+also at least in the when when we do
+simple analytics we when we do not focus
+on a lot on predictive and Etc when we
+keep our try to keep our life simple but
+still meaningful or
+fast uh in those kind of situations we
+generally use rfm and Market Basket
+analysis so initially on this particular
+week first we will discuss about rfm
+recency frequency monetary analysis and
+the later part of this week that means
+in the later videos we will talk about
+the Market Basket analysis so first the
+recen frequency monitor analysis now
+this is a analysis technique which is
+used generally to uh as as a tool to
+segment customer so before uh we discuss
+this I have in a previous video I have
+discussed that there are various types
+of segmentation that you can do for a
+customer that those can be like uh
+demographic Geographic attitudinal or
+psychographic and then Behavior so
+behavioral uh segmentation is majorly
+focused on person's Behavior how they
+are expressing themselves how in the in
+the behavior that they are doing or
+other places so now here in marketing
+analytics what we will be doing is in
+the context of retail meanly or in the
+context of many other service business
+we will focus on these behavioral
+analytics and uh behavioral segmentation
+and we will actually focus on a specific
+part of vaval segmentation where people
+are giving their purchase Behavior as
+the variable and that is the variable
+that we are using for further analysis
+and segmentation of the customers now
+why that is needed why do we have to
+segmented segment of customers based on
+uh their purchase Behavior because
+purchase behavior is the most I would
+say uh a behavior which consumers cannot
+specifically hide that is the most most
+crude raw version of their behavior that
+you can see you might not be able to see
+uh from the data that you have that
+whether the consumer has uh seen your
+advertisement or what is the preference
+pattern of the consumers or which kind
+of movies he watch which kind of uh uh
+probably which kind of uh websites he
+visit and from where the traffic is
+coming a little bit of vag idea you can
+get about the customer from the data
+that you generate collect but very
+concrete very strong behavior that is
+available with you is from the scanner
+data scanner data means uh the data that
+you can collect based on the customer
+purchases for example in a retail store
+uh when you check out let's say you have
+bought four or five products and you are
+planning to checking out right now so
+you going to the billing counter and the
+billing counter guys can see your
+products one by one so whatever data has
+been created from that kind of a scanner
+is called scanner data so that is
+basically one individual's purchase data
+I you do not have anything else about
+that individual probably while he
+registered for the card the loyalty card
+you might have a little bit of more idea
+his name his email ID his phone number
+his address his family members name
+family members number at Max some basic
+details you have but that purchase data
+is actually the data that you you can
+use further to create an idea a 360°
+view about the customer from the
+purchase point of view and that is why
+that that behavioral the purchase
+Behavior becomes very important factor
+now next decision point that comes into
+this picture that what in this purchase
+Behavior will I focus on so if I if I
+have customers purchase history what
+exactly will I focus on will I focus on
+how much grosseries he bought how much
+he bought how much fmcg products he
+bought or whether I will focus on how
+much is the total monetary value of
+their basket or will I focus on how many
+units how many different types of sqs he
+bought what exactly will I focus on so
+researchers went ahead and and did lot
+of research and found out that that
+there are certain aspects of their
+purchase Behavior there lots of
+characteristics that can be created from
+the purchase Behavior but there are
+certain aspects which better predict the
+profitability of the customer than other
+aspects so those are the aspects that
+primarily they found out and put them
+these aspects are called recency R
+stands for recency f stands for
+frequency and m stands for monitary
+these three things and I will explain
+what these things are so my presentation
+will have an introduction what's rfm rfm
+analysis how it is is done procedure and
+then rfm for measuring performance of
+sales person so we will actually show
+that for two sales person how you can
+use rfm to know what is the performance
+of that particular person and there are
+certain insights of rfm we will talk
+about how why in the industry rfn is
+important and Etc and at the last we'll
+talk about the alternative rfm measures
+so these are some of the details that we
+will be covering in this current
+particular
+presentation now
+introduction so suppose you are a maths
+teacher of Class 10 and you want to
+evaluate performance of the students in
+the semester test which was taken
+recently to evaluate whether they are
+ready for final exam or not so you want
+to know that whether your students are
+ready for the final exam or not so you
+have taken a test so this is something
+that we all probably have given at
+various points of time now the question
+is the next thing is why are they weak
+this is something that we also want to
+know that in which aspects they are weak
+and which aspects they are strong and
+you also want to know how you can
+improve their performance so these are
+the major goals that you have so why
+they are weak why they strong who is
+weak who is strong and how you can
+improve their performance so keeping
+that as the goal you are trying to do
+something so what will you do so while
+selecting the good students if you try
+to select the good students whom you
+will send it to some Olympiad exam let's
+say and the bad students whom you should
+focus on a mode for their educational
+purpose and Etc some of the things that
+you come that comes to in your mind is
+probably if you are a professor or or a
+teacher then where the students has
+attended the classes recently so how
+recently they have attended your classes
+if they very recently they have attended
+your classes then they are more more
+accustomed to you or probably they are
+more attracted to you or they are you
+means your teaching and then they are uh
+they are probably more uh receptive of
+your whatever teaching uh ideas or
+whatever this thing you will give they
+will be more deceptive so that is
+something which is recency recency
+stands for recent it comes from recent
+how recent it is so students have
+attended the classes recently then the
+second aspect that becomes important is
+whether students have solve problems of
+homework so the homework that we have
+given in what frequency not weather
+actually in what frequency they have
+solved how many of your class tests how
+many of your quizzes how many of your
+problems that you have given to them
+they have worked on that so that stands
+for frequency and the last last one is
+monetary where students put enough
+efforts to learn about the subject so
+whether they are spending enough amount
+of time so that is also related to
+monetary so there are three aspects
+that's why one is recency one is
+frequency and one is monetary which can
+be which can be told in the context of a
+student giving giving exam and Etc like
+this but we will actually focus on
+extend this kind of an idea in a in in a
+better form as we go ahead so to
+evaluate this problem you will simply do
+a segmentation of students and then by
+using data as well as intuition you will
+evaluate good as well as bad students so
+this is something that you are going to
+do now this is the same method that that
+a marketing manager will use for the
+customer similarly to strive in the
+present customer driven economy so now
+the economy is driven by customers
+proper customer insights are necessary
+to gain so you have to know who your
+customer is what kind of things they
+like they there in you have to gain
+insights about the customer then only by
+improving user experience establishing a
+long-term relationship between customer
+and Company is possible so the only way
+is to create a very good user experience
+very good product experience and Etc so
+in order to survice with tough
+competition development of innovative
+marketing plans for a customer and serve
+them to the highest uh the height of
+desired satisfaction is must so to do
+all of these thing rfm is required so
+that is the basic premise where rfm is
+defined so you have to make your
+customers happy
+you have to know your customers and all
+of these things you cannot do for all
+your customers so you should focus on
+those customers who are more profitable
+as simple as that so rfm is a simple and
+intuitive technique for segmentation of
+customers and has been used by by by by
+marketing managers for decades so let's
+see what is rfm so this is the
+segmentation technique because you
+cannot handle everybody you are actually
+creating a segmentation Techni where you
+are breaking the customers into multiple
+groups and you are saying that okay I
+will only focus on the on on the groups
+which are more uh I would say profit
+making and I will not focus on those
+groups which are less profit making and
+this is how you are making sure that the
+more profit making guys you are making
+them more happy they are having
+long-term relationship with you and by
+keeping that long-term relationship with
+you you're making more profit so as
+simple as that but basically rfm is used
+for segmentation
+what is rfm rfm is a marketing technique
+used to analyze customer value and there
+are three things rfm stands for as I
+told recency frequency and monetary
+recency stands for when did customers
+make their last purchase frequency is
+how often customers make their purchase
+that means a customer who buys quite
+frequently even if small small amounts
+but if you buys quite frequently then
+that is something that is very important
+for example remember so you you get get
+push notifications in Ola Uber and Etc
+when will you get this push
+notifications you remember all the
+coupons and offers and push
+notifications comes to you when there
+are two cases when it comes to you let's
+say if you're a new customer and you
+have just used now for the next further
+usage they will put so that is a recency
+so you have recently used they are
+putting some offers so that you further
+use now let's say when will the theyve
+send offers irrespective of your recency
+that means even if you have bought quite
+lot of time back let's say one year back
+you have used still they will send you
+an offer when when your monetary
+component or frequency component were
+high so let's say in the last year let's
+say in 2018 or 2019 early you were
+spending quite a lot of money on Ola so
+you are you are actually uh commuting
+over on Ola and then then you stopped
+commuting now this guy in December 2019
+or January
+2020 or or early 2020 this guy will
+actually identify that okay this guy
+last year he was one year back he was
+using now he was not using and how will
+he identify he will identify based on
+frequency and monetary so how much money
+you has spend on Ola how much money does
+the customer spend on Ola in in and how
+many how often does customer make the
+purchase which is frequency so when all
+these three things happen that is the
+Swit spot where the highest value of
+customer so the more recent more
+frequent and more monetary spending
+monetary expenditure is high that is The
+Sweet Spot that every company is trying
+to get so that is something that is
+there now what's rfm analysis so I
+understood this is rfm the meaning of
+recens frequency and monitary but what
+is the analysis rfm
+analysis helps companies to take
+decisions on promotions and offers for
+selected customer base so you do not
+send a email which is you send targeted
+emails you do not spend send emails to
+everybody you do not do mass
+communication to everybody because if
+you do mass communication the cost is
+much much higher and the probably
+conversion ratio is much smaller than
+when you do very targeted marketing but
+targeted marketing is not so easy you
+have to gain lots of data so that you
+know whom to Target and then you have to
+have an analysis technique to find out
+some insights from that data rfm
+analysis is one such uh inside
+generation technique it is a method
+which helps companies to find ways to
+improve customer spending so you know so
+you have to increase your Roi of
+customer spending and rfm will help you
+it's a useful technique to track lost
+customer base so whoever is lost whoever
+is lower in rfm score you can also track
+them and give them incentives to
+purchase Company products just like I
+told that last year you were using Ola
+last year many people were using Ola who
+have stopped using now now let's say 1
+million customers 1 million is a very
+big number let's say 50,000 customers or
+one lakh customers were using Ola last
+year who have stopped this year now they
+cannot send the offers to all these one
+lakh people whom do will they send
+everybody has bad recency so they will
+focus on frequency and monitary so at
+the end of the day rfm is used to not
+only create a good Roi of your
+advertisement expenditure but it also
+helps to find out that whom to Target
+out of those customers who have gone
+away rfm analysis helps companies to
+track the customer base and build a
+relationship that can increase sales and
+productivity so ultimately you have to
+create a relationship which will lead to
+sales and productivity and it also you
+also useful to identify and track
+minimum losses so these are basic rfm
+needs what is the procedure there are
+multiple procedures given by many people
+the most common one is something
+that we'll discuss here and we will run
+that also in our R code in the next
+video but I will also give you an idea
+about the other ones other types of rfm
+analysis that is there in the market but
+here we'll use the easiest one so it is
+saying that divide the customer base
+into 10 equal customer groups so if I
+break my customer base into 10 equal
+customer groups basically I will get 10
+Diles now now based on what based on
+what will I break so give recency
+frequency and monitary scores on the
+scale of 0 to 9 so remember so what I
+will do first I will take the data and
+sort it based on let's say recency the
+first thing then top 10% of recency will
+be getting a score of let's say nine
+then 10% will get 8 then 10% will seven
+6 5 4 as I come down 9 to Z each 10
+person will get that kind of a score so
+I will just write down N9 then 8 then
+seven I will create another column and I
+will write down the top 10 person guys
+if you have 1,000 people then top 100
+guys are nine then another 100 is eight
+another 107 and so
+on now with this new data set you again
+sort Now sort based on frequency and do
+the same job 9 8 7 6 5 up to zero again
+s based on monetary so three times
+sorting last sorting based on monetary
+and again give 9 8 7 6 5 up to zero so
+score zero means least favored and
+whereas nine means most favored so this
+is something that you have to understand
+now there is nothing called recency we
+do not measure recency we measure
+basically the date of the purchase and
+current date what is the
+distance now the distance the smaller
+the better
+so here that distance variable when we
+create we will create a increasing order
+sorting on the other hand for frequency
+and monitor the higher the better so I
+will create a decreasing order sorting
+so remember this is some basic Nu senses
+that you have to keep in your mind that
+zero means least favored what is least
+faved High distance High purchase time
+distance from today that is least PR low
+frequency is least preferred low
+monetary is least preferred similarly
+what is most preferred those are the
+stuff that you give the score of
+nine so most recent customer will come
+into rcore
+zero second most recent customer will
+get get the rcore one and so on actually
+uh most recent customer will get a nine
+so this is wrong actually this one I
+have written wrong this one will be nine
+and this one will be
+uh will be zero so 9 87 that's how and
+then continuous scoring alting all
+groups receive the score and prioritize
+with the levels of so now this here is
+something now I have given the score you
+got a recency score you got a frequency
+score you got a monitary score so how
+will I get your ultimate score there are
+different ways one is if by chance if
+you so so that will uh talk about that
+later where how to put weights but for
+example now I'm putting 100 weight to
+decency 10 weight to frequency and one
+weight to monetary why 10 one I will
+show you why so if I give 100 to so
+let's say this is recency so recency
+these are the scores the same there are
+six people who got some scores on
+recency then some scores on frequency
+and some scores on monitary not
+necessarily a guy who has high recency
+will also have high frequency sometimes
+it might not happen for example this guy
+his recency is 2 and one but his
+frequency is very high monetary is also
+very high now what I do is I multiply
+the First Column this column with 100
+the second column with 10 the third
+column with 1 so 900 + 70 + 9 gets 979
+why because I have given it 11 10 and 1
+because now I know 979 means actually
+nine nine score for recency seven score
+for frequency and nine score for
+monitary that particular information is
+stored here by giving 100 weightage and
+10 weightage you might say that I'm
+giving very high weightage to recency
+actually this guy is not giving any
+weightage we'll later see that how some
+weightages which are meaningful can be
+given right now I'm just writing
+979 for this guy it is 899 so 89 9 299
+so
+299 194 so 194 and similarly the score
+is getting
+created now once this score has been
+created I will create the preference
+based on uh the I will rank them so
+whoever has the highest score he will
+get a rank of one Whoever has the lowest
+score he will get a lank rank of uh
+whatever number of customers that I have
+so here you will see that the most
+preferred guy is customer number one and
+then customer number two then customer
+number three then the fourth preference
+is customer number
+five and uh fifth preference is customer
+number four and sixth preference is
+customer number six so this is how I am
+actually adding these guys based on the
+preferences now if I focus on customer
+number four and customer number five
+just check 194 and
+221 now the guy who has 1 194 has much
+higher frequency and monetary than
+customer number five 94 and 21 just
+check this two is much higher than this
+two but still this guy will get lower
+preference and this guy will get higher
+preference because this guy is more
+recent according to the technique that I
+were I am using right now so we are
+using right now this 221 guy will get
+more reference than 194 so here we are
+saying that decency is the topmost story
+it has huge importance but in real life
+many people may want to argue with that
+and we'll talk about that later as we
+come
+up rfm for measuring of performance of
+sales person this is also another
+application of rfm rfm analysis of sales
+persons gives clear idea to managers
+about how well they are performing
+analysis by comparing total generated
+Revenue that is the monetary part and
+sales person performance is possible by
+finding weakness possible decision
+making regarding training promotion or
+employment termination is possible so
+you can rank like you rank the customers
+you can also rank the sales person based
+on how recently he got an order how many
+order he has got and what is the total
+volume of his order so RF is not useful
+for companies who provide unique pro
+products which are not purchased in
+large quantities that is something is
+another important
+factor now if I compare this technique
+with some other predictive model what
+are the various various places where it
+is advantageous so rfm is easy for
+managers where predictive models are
+blackbox
+basically can build it yourself so you
+can build it yourself as as a manager
+here you have to hire a stat ician or a
+train data Miner can build it yourself
+obviously and then again requires a
+building process which analysis and
+validat data set in rfm you can have uh
+portable across industri the same thing
+can be applied the same technique can be
+applied across Industries which cannot
+be done in case of predictive model so
+one particular model that we develop is
+very contextual you cannot use in
+another specific context and then uh
+somewhat if effective at mitigating the
+uh confounding effect of seasonality
+here the seasonality has an issue rfm
+definition is stable and does not need
+to rebuild or redefine on the other hand
+other hand here for predictive models
+typically would need to be rebuilt every
+two years so you have to re recal uh uh
+I would say rebuild your model you have
+to find out the parameter estimates once
+more uh recalibrate the model
+basically applies to all the customers
+and support sortation of all customers
+in the database and this one doesn't
+always apply to all customers because
+the customer uh segments might be
+different and rfm can use you can use
+rfm across the organization for
+reactivation or cross- selling on the
+other hand additional models would be
+required for reactive and cross sale
+segment programs in case of PR model so
+there are certain ease ease of fuse
+related implementation related
+generalizability related advantages that
+rfm has over predictor
+models when we talk about recency I have
+till now discussed the time the time
+distance measure now that recency
+variable has major major I would say
+usage for example when last purchase
+date you you combine with with frequency
+and monitary you can do rfm analysis on
+the other hand last web data web date so
+last time you have somebody has seen in
+your web and if you can compact with the
+last store visit of that particular
+person then you know that each channels
+recency in what combination will
+describe a customer segment so how
+customers are Channel specific you can
+segment them and if you can find out the
+corporate lency means when he has
+purchased then then if it is identical
+that web dat and corporate lency is very
+close then he has purchased based on
+that web visit but if that purchase has
+some difference between them or you
+didn't see the purchase then probably he
+has searched in your in your uh platform
+and bought from somewhere else so that
+is a that is basically a lost sales and
+you have to reactivate those kind of
+customers so division one recency and
+division two recency if the if two
+products have different decency then
+there's a chances of cross- selling
+the individual lency versus household
+lency then men male one per household so
+let's say if individual Len and
+household Len are close that means any
+purchase from one household and any
+purchase from one individual that L is
+close that means that is the person who
+is making a decision so you focus on
+that person you send one mail rather
+than sending males to everybody in the
+household similarly individual lency
+with site lency uh that is not something
+that we'll discuss now your company's
+recency versus your co co competitors or
+Co corporate recency then that is also
+reactivation and then there are lots of
+such kind of things that deeny can lead
+to you can read them up and if you do
+not understand any one combination for
+example it's say recency and products
+purchased people who bought X also
+bought y so this can this kind of
+recommendation system can be created so
+last time you bought uh uh X and then
+bought y you can combine these two data
+set and create a recommendation engine
+so all of these kind of combinations can
+create some kind of managerial Insight
+which we can also focus
+on it has been seen actually empirically
+why recen frequency monitary came in it
+has been seen that people whose last
+purchase is very close see if you see
+that their purchase Revenue their margin
+Etc is much much higher when when the
+purchase is recent puras the purchase is
+very far away so from base to WS if you
+come down that is basically from recent
+to past and that can be seen in case of
+the revenue generated so this is
+basically sales per piece that means how
+much money you generate per piece that
+is also High when it is lower and the
+overall margin is also High when you buy
+when your purchase distance is lower
+that means time distance is lower that
+means you have bought something very
+recently then the margin is high sales
+per piece is high means the revenue per
+piece is also high and overall revenue
+is also high so generally that's why we
+focus so much on
+recency and generally when we create rfm
+if you see the best rfm guys are here
+they are sales per piece is much much
+higher than probably almost in an
+average probably 20 30 times higher than
+the worst guys so if you can find out
+that who are the best guys in case of
+rfm analysis you are actually targeting
+the good customers and you can use that
+in the later period of
+time now I told that there are
+alternative models the same thing but
+the calculation the ultimate calculation
+after finding out the rcore F score and
+M score I have given 110 and one
+weightage somebody might say that how
+can you give that 100 10 and one
+weightage you should give some
+weightages which are more meaningful so
+one Professor uh
+uh which is Kuni El bo uh in journ of
+direct Marketing in 1988 so that's why
+I'm saying it's old concept but it's
+still very used so he has written a
+paper on a direct mail customer purchase
+model and he told that rfm score should
+be 1X R into F into root over of M but
+now still if you just do calculate
+R has the highest effect from rfm score
+Delta R Delta rfm by Delta R might be
+much higher than other ones but
+still I am giving opposite so here R is
+vency that means that the distance
+between so 1 by R means the higher the
+distance the lower will be the rfm score
+so R has been defined differently here
+and then f is the numbers of purchase
+and M is the monetary value and R is in
+months not in days so that is something
+that we have to remember so 1 by R into
+F into root over of M and then you get
+the rfm scod and again you just probably
+create a sort from in a decreasing order
+so higher the rfm score the better is
+the customer in terms of the
+profitability alternative method you can
+also use regation technique so you can
+use rfm and ultimate profitability as
+your y variable do a regression and find
+out what is the weightage that is coming
+for recency what is the weightage that
+is coming for frequency what is the
+weightage that is coming for monitary
+and use that weightage for the ultimate
+rfm score analysis so this is what they
+have given so 20 is within past two
+months they have given points 10 is
+within four months and five if within 6
+months 3 points if within 9 months and
+one point if within 12 months so that is
+how the scoring has been done and the
+Rel weightage for recency score has been
+given five so that gives the weighted
+points so one you will see that the
+recency months and corresponding points
+assigned has been written as points
+assigned into five gives me the weighted
+points similar thing the did for
+frequency here the weight is two and the
+scores are for three points for uh each
+purchase within 12 months and maximum up
+to 15 points so that is how they have
+done the frequency and the monetary is
+monetary value is 10% of the dollar
+volume of purchase within 12 months
+maximum 25 they give have a cut off and
+the relative weightage is three so
+that's how they have calculated the weed
+points for monetary also so ultimately
+when I find out the weighted point for
+deive frequency monitary I just add them
+up and then the cumulative Point whoever
+is higher uh uh so whoever is higher
+comes at the top most most uh I would
+say a preferred customer and whoever is
+lower comes as the least preferred
+customer and the cumulative points will
+actually talk about who is more
+preferred who is less preferred so John
+seems to be a good Prospect but mailing
+to Smith might be a misdirect uh effort
+because Smith has very low weighted
+total weighted points also and
+cumulative points also so that is how we
+do rfm analysis and these are some of
+the reference from which I have used
+certain contents and certain and ideas
+as well and thank you in the next video
+we'll talk about how to do rfm analysis
+in a in a in R actually with a real data
+set thank you very much see you in the
+next video
