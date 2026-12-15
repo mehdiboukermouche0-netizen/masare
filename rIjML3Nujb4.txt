@@ -1,0 +1,631 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagat
+chatarji from vinod Gupta School of
+Management I Kapur who is taking this
+course we are in week four and we are
+discussing demand forecasting and
+pricing so till now we have talked about
+a little bit of pricing and we have
+talked about demand functions and now in
+this particular class I will discuss
+about how to you how to uh use analytics
+to forecast a demand so in your data set
+you will have uh a a file called
+computer uh I would say sales. excl file
+so sales. Exel file will have a data set
+which looks like this uh which has if
+you carefully see that it has ear comp
+component and then the time stamp time
+stamp means whether uh it's not time
+stamp actually it's a time period
+component and the month and the sales so
+so for 2016 from 2016 till 2019 I have
+four years of data and I have monthly
+data of sales of something and uh the
+time step is nothing but the month year
+combination of that so uh as DS
+increases you go come closer to the
+current thing and now our job is to try
+to estimate what this particular thing
+is how I can focus the next demand so
+what happens is in real life situation
+what happens is that if you have XT XT
+is considered to have three components
+one is Trend which is TT plus one is
+seasonality St and then et so there are
+lots of ways of actually estimating uh
+time series but here we will be focusing
+on on the simplest way where we will
+break this particular thing into three
+uh Parts one is the trend component one
+is the seasonality component and one is
+the error component so train what is
+train component so let's say if I have a
+Time series which looks like
+this if this is the time series you can
+easily see that I can plot a middle
+value which goes like this the dotted
+one so this is the trend the overall the
+overall uh I would say function of this
+particular thing whether it is going up
+going down going up and then coming down
+or something like that that is
+train and then so one a little bit of uh
+less undulations are there and then
+seasonality is more related to certain
+patterns which come back after a certain
+period of time for example let's say uh
+the sales of uh of a cold beverage is
+going up why because population is going
+up and if population is going up and
+their purchasing power is going up then
+the sales of uh cold beverage will go up
+over years so that is something that is
+a positive trend but in the summer
+season the sales goes up much higher
+than the winter season so you will see
+that within that growing up within the
+sales going up like this there will be a
+jump in the summer season and a little
+bit deep in the winter season and again
+jump and de and jump de and so on so
+that part is called seasonality which
+where the pattern actually repeats
+itself over certain period of time so
+when this particular seasonality happens
+for a very large period of time we'll
+call it cycle which is which is
+generally we do not use to forecast
+because forecasting is generally done
+for a shorter period of time and then
+the trend is like this the rest of the
+part is error now this error part is
+something which your time series cannot
+explain what is time series cannot
+explain what does that mean that means
+that for example let's say if I ask you
+that uh how much will you score in a
+maths exam which will come in the next
+two months the best bit of your maths
+exam score that will happen in last two
+months in the next two months is
+whatever you scored in the in the last
+two months probably so what I'm trying
+to say is that your recent past
+performance of maths is the closest
+predictor of your recent future
+performance so
+similarly the for any time series there
+are some part of the time serieses past
+which explains what will happen in the
+future so that is the part where we do
+time series analysis that trend is how
+it actually talks about how the past of
+this particular observation how is going
+to affect the future and C it is also
+related to how the past not exactly past
+how the time will impact the the the
+changes in the X variable but other than
+my past other than my time Factor there
+can be so many other factors which might
+which are which are cross-sectional
+which is at that time period which might
+impact my my performance for example
+let's say in in in case of uh your score
+in maths uh probably your Health whether
+you are okay on that particular day or
+not will actually impact your
+performance so that is the component all
+those components are stored in ET so if
+there is no such component if absolutely
+there is no such component then this ET
+will have a mean value of zero and
+absolutely uh but if by chance that if
+there is certain things which might
+impact then you have to find out XT
+minus TT minus ST which is e and then
+you have to find out ET as a function of
+various stuff for example let's say in
+this context price so price at T time
+period price of the product and price of
+the competing product p-t so all of
+these things might impact and this is
+where the demand function actually comes
+in so you if you get a a trend and
+seasonality let's say from this data
+that we have is a sales data now this
+sales has happened because of multiple
+reasons something is actually related to
+its past CES so if I remove that past
+cell component the whatever effect of
+past Sals on present CES I remove that
+component and if I also remove the
+seasonality component that okay in
+certain Seasons the production goes up
+that's why the sales goes up I will
+actually uh remove those part and then I
+will keep the rest where the time factor
+is not anymore affecting I will get some
+error Now by chance if I also have some
+price data here for every time period
+price of the product and price of the
+competing product so price uh let's say
+uh something like this so if I have
+these data these two columns then what I
+will do I will try to find out how the
+error part whatever is remaining is
+related to this price so I will do a
+regression on the error with price and
+price Das as my dep independent
+variables and I will try to create a
+demand function out of it so but before
+I do that I have to do the find out how
+to remove the trend and seasonality
+component of a data set so that is
+something that is more important to
+do so what I'm going to do here is the
+first job is to try to plot it and the
+plot looks like this so I can easily see
+at least in this particular plot that
+you can see that okay so there is a
+pattern that okay it is eight let's say
+and this one is around 18 so 8 to 18 11
+is something that they are coming back
+now this is 18 I will expect if the this
+is 29 okay so then here also you will
+see that the jump is 11 and then if it
+is 29 then this one is
+40 okay 41 so I can say that 11 or 12 is
+something where the pattern is repeating
+itself now then you should not only see
+the uh the the the picture you should
+also focus on the common sense so okay
+it's month data so probably uh it's not
+11 it's 12 is the so it's only because
+of these three years I got 11 but
+probably it is a 12 number of months
+actually which creates the seasonality
+factor so what I will do is I will know
+that okay so this guy has a seasonality
+of 12 months something like that so one
+job one good job is to do that okay so I
+will create first thing is I'll will try
+to find out the the trend so the easy
+way to find out the trend is to do a SM
+more thaning now you can also see that
+seven here it is 8 and here it is I
+think 10 and then here it is 13 and then
+this one is probably 16 and this one is
+18 so 2 3 32 and then this one is let's
+say 18 to 22 4 and then this one is
+probably another uh 22 23 25 so average
+three in average three there is a small
+jump J and coming down small jump and
+coming down small jump and coming down
+so I can also think about that as my uh
+as my seasonality component or something
+like that so keeping that in mind I will
+be finding out the trend the easy way of
+finding out the trend is something
+called Simple moving average method what
+is simple moving average simple moving
+average is saying that okay some average
+of these three terms so average of one
+one point earlier now and 1 Point later
+something like that now here I have
+choosen the time period for the simple
+moving average is three you can choose
+as five or seven by chance if you do
+choose even number then you have to do
+double smoothing two times you have to
+do the smoothing so once with the even
+number and the second time with two as
+your uh time period but if you do odd
+smoothing then you are more or less safe
+then that it is it is centralized so I
+will go ahead with doing with odd number
+so three is the thing that we chose by
+seeing that curve so three so because
+there is no pass data for this
+particular cell this is remains blank
+and because there is no pass data for
+this particular cell this also remains
+blank so these are the two values that
+remains blank now if I just try to plot
+this table whatever I created the simple
+moving average table if I try to plot
+you will see that it is a little bit of
+smoo version the undulations has come
+down but this looks very very very
+beautiful that it goes up and comes down
+goes up and comes down goes over comes
+in the SMA itself in the in the I would
+say uh in the in the moving average
+itself there is a seasonality component
+that is there that is number one
+now if I find out the error so how much
+did I do mistake how much I could not
+explain there is nothing but this minus
+this something like this and then if I
+if I just drag it up it's like this now
+if I just try to plot this part which is
+the part which I could not explain it
+looks like this so this is very very
+very very I would say peculiar so if you
+see that this particular guy has uh it's
+more or less the average value is zero
+more or less it has come down to the
+average value the train value the train
+component the increasing or decreasing
+component is is not there but there is a
+seasonality component that is there and
+I think the seasonality size is almost
+three so every three time periods
+there's a jump and coming down so you
+will see that this peak uh this lower is
+uh 7 and this lower is .9 and this lower
+is uh 12 and then this lower is 15 and
+this one is 17 this one is
+19 so almost two or three something like
+that this one is 21 and then this one is
+probably 24 so two or three is something
+where things are repeating itself Zig
+Zig Zig Zig Zig so so I can take also
+two or three depending on the situation
+so let's go ahead because there are lots
+of so for example 24 this is 26 this is
+28 and this is 30 this one is 33 so I
+can take also two probably as by in in
+in the picking up so how much will be
+the every jump so let's do that now
+there are two jobs one is to find out
+the seasonality component and another
+thing is to find out the the the the SMA
+how I can estimate this SMA now
+carefully see if I do the first job
+first that if I try to create a function
+which will Define what this SMA is I
+will pick up this time series two time
+series components so I'm stamp or let's
+say I will pick up the whole thing here
+and I am pasting it as special then if I
+just zoom it up and I remove this
+because this is the part that I do not
+focus on this is the thing that I am
+interested in so I can do a regression
+on this one I have to find out a linear
+equation so so I can find out do a
+regression or I can easily just simply
+do a Time series component so let's do a
+regression and I say that okay TS is 1
+to uh uh 48 and ta time stamp is a is a
+numeric variable and one job of this
+thing is to do a uh let's say say let's
+say if there are 12 time periods so 1 2
+and then 10 12 so I will put a value of
+one here all of these values are one
+let's say okay and I will see that okay
+so if the predicted value here predicted
+value here is if this value is one so if
+this I will actually V look
+up this month value this small table and
+I will put F4 because I will drag later
+and then 2 comma false see take from the
+second column and I will drag it
+up so all once because they are
+now what is the error part the error
+part how much is error remaining after
+this thing error is nothing but
+basically or error square is this minus
+this
+square that is the error square that I
+got and what is
+rmsc RMS is equal to basically square
+root of mean of or average of square
+root of average of this
+particular
+column so I got the RMS now I have to
+find out such values here such that this
+minimizes so what I will do I will go to
+this data
+solver I will minimize
+I15 by changing what by changing these
+values and these values now can be
+negative as well so not positive and
+solve and the solution is giving me
+something and carefully see what is the
+solution giving so the solution is
+saying that that this is the thing that
+will repeat itself this is the thing
+that will repeat itself and how the
+reputation looks like so this particular
+table so 1 to 24 this will go on
+repeating itself and you will find out
+this things so if you remember the table
+was the actual SMA values were
+this the actual SML value so if I just
+draw a two lines this is the the the the
+actual series one is the red line which
+is the actual line and the red line is
+the the the one that I predicted and
+they are more or less same they are
+pretty good in terms of the predictions
+so I can say that okay so this
+particular thing can actually talk about
+the the the the the trend part so this
+is something that is done that I can
+find out I can also run if you want you
+can run a regression equation with time
+time stamp Min - 12 as your variable so
+this - 12 or this Square uh as your as
+your X variable and try to predict now
+this is how I am trying to predict the
+trend part how the trend will look like
+so if I if you ask me that okay what
+will be the trend component here I will
+find out okay so this value is 12
+whatever value is corresponding to 12
+put that okay so the value is 650 so I
+will just drag it up for the next
+probably 12 and then again 1 2 3 4
+5 6 7 8 9 10 11 12 so next one year's
+data I know that this one will be the
+trend component so this is something
+which I
+know now next component that now the
+problem with this model is that I am
+saying that the trend is same fixed
+there is no going up or going down so
+all sometimes we prefer that's why why
+I'm saying that you can also run a
+regression equation regression equation
+will give you a movement but it will be
+slightly going up so you can actually
+instead of doing this you can actually
+do this one as well so you can probably
+delete this and try to find out SMA as a
+function of this time series component
+so if you remember it went up and then
+came down and then again went up and
+then came came down and so on so I can
+use this this month one and then times
+stamp both as my X variable this two is
+my X variable and this is my y variable
+and try to predict that and that will
+also give me some kind of solution the
+problem is that here you have to treat
+these values the month values as
+categorical variables so you have to
+open it in a r file change this one to a
+factor variable and then run the
+regression this is your y variable this
+time stamp is your X variable which is
+continuous and month should be a
+categorical variable because month one
+month two month three is are actually
+January February Fe March this has to be
+treated as Factor variable you can find
+out a equation for your train component
+now what is to do about this one the
+error part which is now here what is
+this error part the previous Slide the
+previous Slide eror part is we have
+actually already considered the so we
+have considered as I told XT is equal to
+what r t + st+ ET so what then what is
+that XT minus 20t is actually seasonal
+and error part so this is the part that
+I will focus on the seasonality part and
+the error part and I saw that the
+seasonality is either two months or 3
+months or something like that so I can
+do the same thing that I did earlier I
+can say that okay this this is of three
+months and the values are one one and
+one you can try out with two months also
+I do not know which one will give better
+result the methodology is same so I say
+that okay V look
+up okay V look up basically I have to
+repeat this particular value every 3
+months so if I have to repeat this
+particular value every three months I
+have to divide it by three this month I
+have to divide it by three and try to
+find out okay so the time stamps for for
+example this time stamp I will actually
+divide it by three and I will find out
+what is the remainder so what was that
+so remainder is
+probably
+uh so I if I not wrong which
+is how to find out the remainder
+mod H Returns the remainder after number
+is divided mod of this by three
+okay okay so this comma 3 basically this
+comma 3 so that gives me the remainder
+so see 1 12 0 1 12 0 1 2 0 gets repeated
+so this is the
+season component and I am saying 1 2 0
+these are my three seasons and I am
+saying that we look
+up we look up of what we look up of this
+particular value is in
+value uh for this one it is this one is
+value and then why in this small table
+and I have to put I4 because I will
+actually uh drag it and then two comma
+false so that gives me the values and if
+I just drag everyone comes one the last
+value will be not there so this is my
+predicted seasonality predicted
+season and what B the error now the
+error now after seasonality so error uh
+error two
+error two is nothing but
+basically this this is what is this
+square root of no I have not squared it
+up so basically uh is equal
+to this error minus this predicted squar
+square of that and then how much is the
+rmsc the rmsc is nothing but the square
+root of average
+of this part
+particular column not the zero one not
+the last zero one okay so if I just do
+that and press and enter I get the so
+what is then I have to again optimize
+this rmsc how to optimize I will go to
+data click on
+solver okay and the solver saying that
+okay this is my reference sale and which
+one I will change I will change these
+three sales and
+unconstraint okay so solve and it gave
+me solution and it told me that this
+month should be the seasonality 59 and
+minus 27 and this is the predicted
+values and these are the actual values
+and now rmsc is coming as 65 you can
+also try out with two time periods and
+see that whether the RMS is coming up
+further lower and if I just try to
+predict plot this to and see that how
+good it is I will see that okay not so
+good probably I should have have a
+better option for than this one so I
+have to find out whether whether some
+other variables is predicting better or
+not so probably two time period or three
+time period two time period is something
+probably might work better you have to
+check that for example how to do that
+two time period the simple thing is if I
+just change it to two then this one will
+be uh one and zero so I remove this and
+then I put this as here one and zero and
+then what is the V look up of C3 in K3
+to to L3 two Falls so this part remains
+same okay and then the error also
+remains same RMC remains same and then I
+will run the solver once more 65 if you
+remember the previous one was 65 or
+something like that solver solve it so
+l22 L3 solve and now it went up actually
+it didn't work well so I will go with
+the three time period only and if I just
+see the picture here the picture is
+coming up to be something like this
+which is Ws the previous one was better
+so something like this you can do to
+find out the the the
+undulations now there can be other
+things these undulations the one that we
+could not predict which is still
+remaining here the square of that is
+still remaining here can be actually
+predicted by many other factors not
+everything is actually coming from your
+past so you do not have to worry if
+there is something which is still left
+after removing out the seasonality
+component and Trend component that
+remaining part is something that you try
+to regress on uh uh on price or or let's
+say something else so what we do is in
+that case that we we we try to find out
+this that okay so now I have found the
+seasonality component so I say that XT
+minus TT minus St is equal to e this
+should be uh uh this would be a
+something like it should look like this
+why it's no Trend component is there and
+some so absolutely this is a zero thing
+and it it is it is actually distributed
+over zero now what are these particular
+spikes why these spikes are coming I
+will what I will do is I write ET is
+probably Alpha plus beta 1 into PT my
+price and then beta 2 into p-t someone
+else's price and so on and then if I
+have let's say advertisement expenditure
+if I have price if I have uh probably
+some other kind of promotions going on
+all those variables will now come in
+after the time series component has been
+taken care of all those components will
+now come in to do the pro the
+predictions there can be other also some
+things where you can say that okay so
+there were cases where we see that the
+the sales actually is not only related
+to current uh pricing
+but also related to past pricing for
+example let say during the festival
+season be pre before the festival season
+or during the festival season during the
+festival season prices goes up before
+the pable season they give huge
+discounts 50% discount in pantalons and
+let's say big Bazar and here and there
+lots of huge huge discounts and people
+go and buy big billion day after big
+billion day will see for a very long
+period of time probably 1 month or two
+month there will be a deep so the sales
+is very high in big bil and day or Etc
+will actually impact the sales later
+because people has accumulated or stored
+lots of stuff and they have created
+their inventory and they will not buy so
+you can say that the pricing at T minus
+2 tus three time period is actually
+affecting your current sales also the
+sales at that time is Al actually
+affecting the current sales so those
+kind of factors are there that those are
+econometric issues that whether the
+price of two time periods back is
+dependent variable independent variable
+all the sales component is independent
+variable but in general if I actually
+remove the sales part if I remove the
+the the seasonality part then I
+generally do not have an issue there are
+other methods there are other methods
+where here if you see I am only
+considering the past effect of three
+time periods at Max but there can be a
+situation where the sales of the current
+time period is dependent on the sales of
+three time periods two temp years back
+so we can also use uh concepts of arima
+arimax is actually a classic example
+arima part is the part where you comp
+take care of the component which is the
+time series component you remove all of
+those stuff and then you also include
+the cross-sectional component in the X
+variables so that is also something can
+be used in in in in uh forecasting we
+are not actually focusing on that part
+because that is something which will be
+which itself is a course that the time
+series forecasting and exceptable itself
+is a is probably a 20 hours 30 hours
+course and it will actually overshoot
+our our uh our this particular courses
+purpose so that's why we are not going
+to that but this is something that is
+very basic anybody can use it and any
+context and good can get fairly good
+result so by saying that I will be
+meeting you in the next video and we'll
+talk about a little bit of a different
+kind of forecasting in different
+situation we call it Bast diffusion
+model I will see you in the next slide
+about that thank you very much for being
+with me

@@ -1,0 +1,810 @@
+Hello everybody.
+Welcome to Marketing Analytics course.
+This is Dr. Sourav Chatterjee from
+VGSoM, IIT Kharagpur, who is taking this
+course and
+uh we are in week eight and session
+three, uh video lecture number three
+also, and we will be discussing
+uh
+in this case market basket analysis. So,
+in the earlier videos of this week we
+have discussed about RFM analysis, that
+is one part of retail analytics, which
+is mainly used in retail but also used
+in other context.
+Uh on the other hand, market basket
+analysis is something that is used only
+in retail. So, majorly used in uh
+e-commerce but also uh used in
+brick-and-mortar retail stores.
+So,
+uh this is also generated this
+particular the data used in this
+particular analysis is also generated
+from the scanner data. What is scanner
+data? Uh the data that is generated when
+you scan some item in the billing
+counter, that is something called
+scanner data. So, uh we go with a
+basket, and the basket has multiple
+products, and people actually the people
+in the
+counter scans the uh products that are
+there in our basket. And that particular
+information along with your customer ID,
+probably the loyalty card number, etc.,
+the date, time, etc., the person's name
+who is there in the counter, etc., gets
+stored in the ERP. When we actually
+analyze the data after collecting it
+from ERP and to find out that what kind
+of products goes together well and what
+kind of
+uh offers I can make, what kind of
+product bundles I can make, these are
+something which we can find out from
+market basket analysis. So,
+the first question is what is a basket
+data?
+A very common type of data
+is basket data, which is often also
+called transaction data. So, the data
+that is
+that is coming from a transaction is
+called transaction data.
+Uh in the next slide, we will show
+how the transaction database looks like.
+But each record each particular uh row
+represents transactions between usually
+a customer and a shop.
+So, each record in a supermarket's
+transaction database, for example,
+corresponds to a basket specific item.
+So, it is uh a particular basket's item.
+What are the products that you have
+bought in one particular visit in a
+retail store is something that we find
+out in a transaction data. Now, often
+times e-commerce purchase, see the
+problem why do we buy lots of products
+together? Because I cannot go to a
+retail store multiple times. There is a
+If it is a brick-and-mortar retail
+store, then there is a cost in terms of
+going to that particular store. So, if I
+go multiple times, I will incur that
+cost multiple times. For kirana store,
+small mom-and-pop stores that is there
+uh close by to your home, you generally
+go multiple times and you probably visit
+multiple times in a week and then
+probably buy at max two items, three
+items, four items at a time. Probably
+sometimes less than that.
+But in a in a in a bigger retail store
+where which is a little bit away from
+your home, it's a supermarket or it's a
+hypermarket kind of store,
+there the
+cost of travel from your home to that
+place is high.
+And that's why you plan for that
+purchase visit. And when you plan for
+this purchase visit, you actually note
+it down what are the different kind of
+products that you are going to purchase
+in that purchase visit. And then you go
+there. Sometimes you purchase those
+items which are there in the list.
+Sometimes you do not purchase and
+purchase something else which are not
+there in the list. Which you purchase
+based on the impulse buying or based on
+then and there purchase decision moment
+of truth based purchase decision making,
+you buy those products. The market
+basket key becomes a basket only when
+you purchase multiple products and it is
+more prominent for supermarkets, less
+prominent for Kirana stores or
+mom-and-pop stores.
+On the other hand, in the case of
+e-commerce, at one point of time, if you
+remember, we used to purchase. So, there
+was a delivery fee and that's why
+because there was a delivery fee for
+each item
+uh sorry, for each
+purchase transaction. That's why what we
+used to do is that we used to buy lots
+of products together in a basket.
+Similar things we still do in, let's
+say, e-commerce firms which are
+food-based e-commerce firm. For example,
+let's say Zomato or Swiggy. When you
+order food, for each visit you have to
+pay each transaction you have to pay 15
+rupees, 20 rupees as delivery charges.
+So, that's why you tend to buy lots of
+products, food products from one
+restaurant because if you buy it from
+different restaurant, then different
+transactions happen in different
+delivery charges will be there. So,
+that's why for this kind of context, you
+will have see the basket kind of a data
+where multiple products are there in one
+transaction.
+But let's say for Amazon, if you have
+taken the Prime subscription of Amazon
+or let's say some other subscription for
+Flipkart or for various e-commerce firm
+where the
+delivery charges are minimal, in those
+kind of situations, people actually buy
+one item, two item, or
+often they buy one item at a go. So,
+there the basket is not created. So, if
+the basket is not created, then there is
+another way you have to deal with the
+recommendations or the market baskets.
+You cannot get a basket there because
+people do not buy multiple items in one
+transaction. You buy one book separately
+because the purchases are very not very
+planned. Sometimes it is very impulse or
+there and there you purchase. You you
+decide that, "Okay, I will purchase
+this." and you purchase. So, often times
+the the the level of
+motivation, level of engagement that you
+can see in a brick-and-mortar retail
+store is not so much visible in
+e-commerce form. And if that is the
+case, then this market basket analysis
+might not work in that way. So, this is
+something uh that was there in the
+initial days. E-commerce firm used to
+used to follow market basket analysis
+quite a bit, but slowly it is going
+down, but still it is an important topic
+and that's why
+we will discuss. So, what is basket
+data? A very common type of data which
+has transaction data basically. And this
+is how it looks like.
+So, let's say each row here is a
+transaction ID.
+Each row.
+And what are the columns? The first
+column is the transaction ID basically
+and the second column is
+apple, beer, cheese, dates, eggs, fish,
+glue, honey, ice cream. So, certain food
+items that are kept here. And blank
+means that that in that particular thing
+that is not been purchased and one means
+it has been purchased. So, now if I see
+the first row, that means the first row
+is
+ID number one where apple was bought,
+beer was bought, dates were bought, glue
+were
+glue was bought and honey was bought.
+So, these are the five items that was
+bought. The other items has not been
+bought. In the second case, cheese,
+dates, and eggs have been bought. In the
+third case, beer and cheese has been
+bought. Now,
+just imagine the situation that you have
+multiple products, thousands of products
+in a e-commerce firm or in a
+brick-and-mortar store, and you have
+millions of customers. Now, if you
+create this kind of a matrix for those
+kind of every transaction,
+then this data is a huge data. So,
+ideally, it is very difficult to do this
+analysis uh for the whole data set at a
+go. So, what we do is we generally club
+it. Uh for example, we do it for only
+uh dairy dairy products, only food
+products, or only apparel products. And
+then also, uh transactions which
+happened in this month only because
+sometimes month versus month the
+transaction pattern can change depending
+on what offers are going on, depending
+on what uh what kind of atmosphere, what
+kind of
+uh season it is. Various other things
+might impact. So, that's why we reduce
+the number of transaction based on
+segmenting by uh week or month and etc.
+And then we reduce the number of
+products also, the number of columns in
+that way, by reducing the number of
+categories. So, this is something that
+we do.
+Now, if we go ahead,
+what is market market basket analysis?
+Any analysis that is done with this
+market basket data is called market
+basket analysis. As simple as that. Now,
+if I want to
+think about it in a little bit detail
+way, it is the input is the list of
+purchases by purchasers, and we do not
+have names here, so we do not identify
+which customer it is. We just have the
+customer transaction ID, that's all.
+And identify purchase pattern. So, this
+the job of this market basket analysis
+is to identify mark purchasing pattern.
+What items tends to be purchased? So,
+these are the certain questions that we
+try to answer. What items tend to be
+purchased together? So, for example,
+steak and potatoes or beers and pretzels
+or in our case alcohol and and and uh
+snacks items which will have with
+alcohol or it's a bread and butter.
+These guys are bought together always.
+When you buy bread, you jam or butter or
+something you buy. So, these which items
+tend to be purchased together, sometimes
+these are obvious. Some of the things
+are not so obvious. So, now finding out
+that not so obvious things is the job of
+market basket analysis.
+What items are purchased sequentially?
+For example, let's say if you buy uh
+a house, then you will buy a furniture,
+obviously. There's a sequence. If you
+buy a car, you will later buy
+tires or buy probably petrol or buy buy
+lubricants. So, these are some of for
+example or or let's say if you buy a
+computer, later you will probably buy
+the spare parts or accessories or or
+internet connections. So, these are all
+Wi-Fi routers. These are all basically
+sequential purchases. So, sometimes we
+try to see that whether the same data
+set we can I can make based on whether
+some things has been bought and
+something has been bought within that
+that month. We generally club them in a
+one transaction ID. What items tend to
+be purchased by season? That is also
+something which can be answered by
+market basket analysis. So, in majorly
+we'll focus on the first question.
+So,
+what is the we categorize customer
+purchase behavior by doing this?
+And then identify actionable
+information. So, that is something which
+is very important that you have to
+identify actionable information. Some
+information based on which you can do
+something. You can work on it. So, we
+create purchase profiles. That is an
+actionable information. If I know that
+this is one purchase profile, that is
+another purchase profile. Segmenting the
+this rather than segmenting the
+customers, we are segmenting the
+transactions. That can be done.
+And we can find out the profitability of
+each purchase purchase profile. If I can
+break it in segments of transactions,
+which segment is more profitable, I can
+try find that out. And we can use for
+marketing this information. How? In
+layout or catalog. So, it's a classic
+example of I told you in my in one of my
+retail marketing class to my students
+that have we have we ever checked that
+why does people put the
+the product uh which are used for
+cleaning
+uh utensils, let's say Vim bar or some
+gels and etc.
+So, the gels are Vim bar and etc. which
+is cake-based
+uh products, cake-based uh dishwashing
+products, are not kept just beside
+crockery items, high-end crockery items.
+Beside high-end crockery items, you put
+gel-based thing. And then the cake-based
+thing you put it in in in in the place
+of where soaps and etc. or let's say for
+the detergents and etc. are kept.
+So, ideally this is a market basket
+analysis is result that you have uh
+analyzed that people who used to buy
+crockery which is high-end, they also
+buy something in a sequence. They buy
+something which they feel that is good
+for their hand, good for the product
+that the crockery that they have bought
+and etc. So, they buy a high-end, more
+pricey, more quality uh giving
+uh or more value giving
+product which is let's say the gel
+version of dish washing products. Now,
+on the other hand, those who do not buy
+crockery, who buy normal let's say
+utensils which is
+metallic utensils, they might want to
+they might be okay with buying
+a Vim bar kind of product as well. So,
+that's how you position the product
+because you know that these two guys
+combine with each other. These two guys
+two guys might go with each other. So,
+the layout or catalog of your It can be
+a brick and mortar store. It can be a uh
+e-commerce store also. So, e-commerce
+store it is very common that if you see
+in Amazon, you are seeing one particular
+product and there in the bottom it has a
+bundle is given that whoever purchase
+this also have purchased that. And these
+two products together is 100 rupees off,
+something like that. So, at the bottom
+you will come to know all of these thing
+details are given. So, that is also an
+example of layout or catalog building.
+Select products for promotion. Which
+products will be used for promotion?
+That can come up from market basket
+analysis. As I just told, product
+placement, space allocation, these
+things can also come out as a result of
+market basket analysis.
+So, Steve Smith, president of AC Nielsen
+US,
+has told that market basket benefits a
+selection of promotions, merchandising
+strategy, sensitivity to price like
+returning entrance, pizzas,
+pies, oriental entrees, and orange
+juice. These are also important. Then
+uncover customer spending patterns. This
+also can be done for
+and joint promotional opportunities like
+combining them, bundling them, etc. can
+be done using this analysis technique.
+Where it is used, it is used in retail
+outlets mainly as I told. It is also
+used in telecommunications.
+It's also used in banks.
+It is also used in TV bundles. Have you
+seen that? Okay,
+the there is a bundle that has been
+created by Tata Sky for sports lovers or
+for regional product lovers or Hindi
+movie lovers or English movie lovers.
+So, they create different kind of
+product bundles and different pricing
+for them. That is also one example of
+market basket analysis. You can find out
+that whoever watches these also watches
+that and that's why and they have chosen
+these kind of channels together when
+they have created their own combination.
+So, that's why I have I am also offering
+this kind of a combination. In banks, in
+insurance, in medical, this can be used.
+So,
+chain store
+executive in 1995,
+it has been used and then customers have
+been personal needs, not on product
+grouping. So, this is also that is a
+important factor.
+Initially, we associate products with
+category and then what percentage of
+each category was in each market basket,
+that is something that we analyze. But,
+that we have to keep in mind that
+customers shop based on their personal
+needs, not on product groupings.
+So, let's say these are my five customer
+six customers data. These are the
+basically transaction data, not customer
+data. And these are the products that
+has been bought together.
+Now, if I put it in this way, see that
+every time beer has been bought,
+out of them, there are beer and potato
+chips combination is two.
+Out of this six one, beer and potato
+chips happening together, there were two
+such cases.
+Beer and milk happening together, there
+were one such cases. Soda and milk
+happening together, there were two such
+cases and so on. And most common product
+is milk. See, milk and milk happening
+together is four means most common
+product is milk.
+So, you just see that beer and potato
+chips is making sense. But milk and soda
+happening together,
+probably there is no underlying meaning.
+Why milk and soda will come together? I
+don't know.
+So, that is something that you have to
+think about that why milk and
+soda is coming together. So, probably a
+noise. So, sometimes you have to
+identify the noises as well.
+What are the profiles that you get? Some
+of the very classic profiles are beauty
+conscious, health conscious, sport
+conscious,
+subconsciousness.
+Unconsciousness also are are are
+probably probably less aware or less
+carefree kind of likely smoker casual
+drinker can be.
+Then new family, illness over the
+counter means like like when you buy a
+paracetamol or when you buy a
+some some metronidazole or flagyl kind
+of products which is used for your uh
+stomach upset and etc. That is illness
+over the counter products people buy
+like uh anything. So, let's say you are
+going for a travel. You want to uh buys
+this over the counter products, stock it
+so that during the travel if you face
+something, so these kinds of products
+comes with together like some digestive
+items, some some products which is
+related to pain, some product which is
+related to basic first aid
+uh uh your uh
+fever. All of these products can come
+together. Then home handyman products or
+sentimental products. There can be
+certain purchase profiles which is
+focused on kids or pets, uh gardening,
+certain hobbies. Automotive is also a
+hobby. TV or stereo enthusiast also a
+hobby.
+Then seasonal or traditional kind of
+products. Homemakers, there are lots of
+purchase profiles. I will not read them
+up. There are lots of purchase profiles
+that can be created. And this is
+something that regularly customer uh the
+marketing managers do to find out the
+purchasing profiles.
+For example, in a beauty conscious
+purchasing profile, what are the
+products that can come together? One
+example can be you can see that cotton
+ball, hair dye,
+uh cologne, and nail polish. These are
+some of the products which can come very
+easily together in a beauty conscious
+fun.
+So,
+now we have to design that out of this
+purchase profile, if I can find out from
+market basket lots of purchase profile,
+which one will I push and which way will
+I not push? So, ideally, I will push
+that one which will give me better
+profit. For example, kids fashion is a
+high margin uh purchase profile. $15.24
+is something that I make a profit from
+each transaction, so I will push there.
+But, let's say smoke card, the purchase
+profile is $2.88, I will not push there.
+Student or home office, they're highly
+price sensitive. They take a lot of time
+before purchasing anything, so I will
+not
+push them. So, we generally actually
+create a from upper upper purchase
+profile to lower purchase profile, we
+sort them up based on the profitability
+of that purchase profile, the average
+margin or average profit that I generate
+from each purchase profile, and based on
+that we push some some people which we
+push do not push
+some other profile. So, that is
+something that is also an application of
+market basket analysis.
+Now, if other things that done affinity
+positioning like coffee and coffee
+makers is close proximity, then it can
+be put or cross-selling can be done. So,
+if you are buying cold medicine, I can
+also ask you to buy, okay, digestive
+medicine or orange juice or something
+like that. So, if you Monday night
+football kiosks on Monday p.m., that can
+also be shown. So, these kind of things
+can be done. Cross-selling can also be
+done.
+Now, I have talked about lots of good
+things about market basket analysis,
+but every good thing will have a bad
+thing as well. There are some cons as
+well. What are the limitations of market
+basket analysis? So, some of the
+limitations
+of market basket analysis can be handled
+by predictive analytics, recommendation
+engine, and etc. But, still it is very
+easy, that's why it is more used. It is
+more fast and easy than recommendation
+engine. So, it takes over 18 months to
+implement. That is one of the major. So,
+you have to create lots of data. If you
+have have lots of data from the past, no
+problem. But, you have to have the data.
+And market basket analysis only
+identifies hypotheses which need to be
+tested. For example, the one that I have
+just shown that soda and milk coming
+together, it's a hypothesis that they
+this is a noise. Or let's say beer and
+pretzels come together, beer and potato
+chips come together, it's a hypothesis
+that they should come together. You have
+to test that using various predictive
+analytics technique to further
+implement. But, this hypothesis
+generation is also important.
+Measurement of impact needed. That is
+also something is a limitation. You do
+not know
+how to measure them. Difficult to
+identify the product groupings. And
+complexity goes exponentially as the
+data goes up because it's again you have
+to deal with the whole matrix. If you
+have to deal with the whole matrix if
+the cost column numbers goes up with the
+row numbers goes up, you are in a
+dilemma. You are increasing the
+complexity exponentially there, and that
+is where the problem is.
+And the benefits is simple computation,
+can be undirected, that means don't have
+to have a hypothesis before analysis.
+You can create hypothesis after the
+analysis, and different data forms can
+be analyzed.
+Now, let's come to the numbers. Our
+example transaction The has 20 records
+of supermarket transactions from a
+supermarket that only sells nine things.
+One month in a large supermarket with
+five stores spread over a reasonably
+sized city might easily yield a database
+of
+20 million baskets each containing a set
+of products from a pool of around 1,000.
+So, do you understand what is what that
+means? That means that I am doing a
+small problem. Real life problems are
+not like that. So, we used to
+see a picture in Facebook and other
+social media websites that the data
+analysis that we show in the classroom
+are basically a puppy and the data
+analysis that you actually do in the
+corporate are basically dinosaurs
+or or very big monsters. And that is
+true actually. So, the one that I will
+show you in the class because I have
+limitation of time and etc. That will be
+20 records and nine products, but in
+real life situation you will have 20
+million records and 1,000 products and
+that will probably have to break your
+head on that. So, that's okay. That's a
+part of the story.
+So, how to discover the rules? I told
+till now I have
+spent a lot of time to say that there
+will be association rules. Two products
+should come together. So, how to create?
+A rule a common and useful application
+of data mining. It is a rule is
+something like this.
+This is how the rule will sound like.
+If a basket contains apple and cheese,
+then it also contains pear.
+So, the condition of the rule
+is the if part. We call it the
+confidence. Confidence is
+when how when the if part is true or how
+often is then be true. So, given that if
+is true
+how often that then is true. So,
+probability of the then part given that
+the if part.
+This is confidence. This is the same as
+accuracy.
+On the other hand, another nomenclature
+is coverage or support. That means how
+much of the database contains the if
+part. That means how What is the
+probability of the if part? So, in this
+particular rule that has been written
+here,
+probability of the apples and cheese,
+probability and
+apple and cheese occurring together is
+coverage or support.
+Given that that occurs, what is the
+probability that uh
+beer will occur is called confidence.
+For example, what is the confidence and
+coverage of if a basket contains beer
+and cheese,
+then it also contains honey.
+So, 2 by 20 records contain both beer
+and cheese in that data set that I have
+shown. So, so coverage is 10%. And only
+out of these two, only one contains
+honey. So, that's why confidence is 50%.
+So, this is the data set. You can check
+it out.
+Interesting and useful rules are what
+you have to focus on statistically.
+Anything that is interesting is
+something that happens significantly
+more than you would expect by chance.
+So, if a rule says that
+by chance if if there was no rule, it
+happens x amount of time. If there is a
+rule if there is a condition in which
+this particular thing suits up, then it
+is interesting. For example, let's say
+in general, nobody purchases uh
+let's say beer in India. Let's just
+assume that in a particular place,
+nobody purchases beer. But when it
+rains, lots of beer purchase happens.
+So, that that given that rain is
+happening, beer purchase goes up, that
+rule is interesting if only that that is
+more than what is expected commonly. So,
+basic statistical analysis of basket
+data may show that 10% of baskets
+contain bread and 4% of baskets contain
+washing powder.
+That is, if you choose a basket
+randomly, if you just choose a basket,
+the probability of having bread is .1
+and probability of washing powder is
+.04. Very low. That means you might have
+bread more commonly than washing powder.
+Now,
+what is the probability of the basket
+containing both bread and washing
+powder? Ideally, that should be further
+lower. .1 into .04 if they are
+independent to each other.
+So, .004.
+Now, what is we would expect .4% of
+baskets to contain both bread and
+washing powder in in case of
+independence.
+Now, indepen- interesting means
+surprising. Now, by chance, if it is not
+the case, we therefore have a prior
+expectation that just four in 1,000
+baskets should contain both bread and
+washing powder. Make sense? Because
+washing powder is 4%, bread is 10%. If
+both occurring together, if they have no
+relationship with each other is 4% into
+10% comes out 40 by
+10,000. That means four in 1,000.
+Now, if we investigate and discover that
+20 in 1,000 baskets
+are actually having bread and washing
+powder together, then that is a surprise
+element. It tells us something is going
+on in consumers' mind that bread and
+washing powder are connected in some
+way. So, that is a hypothesis that we
+have to build.
+There may be ways to exploit this
+discovery. Put the powder and bread at
+opposite ends of the supermarket. That
+means what? You
+if around, let's say, 2% people, if they
+there there are there is a combination
+that whoever buys this also might buy
+also that, if you put them in two
+opposite corners in the supermarket,
+then you making the person walk down the
+aisles of the supermarket. And while he
+he will travel more within the
+supermarket, the more he travels, the
+more he buys. So, that kind of strategy
+people take to
+to make sure that the revenue goes up.
+So, finding surprising rules, suppose we
+ask, what is the most surprising rule in
+the database?
+So, that would be presumably a rule
+whose accuracy is more different from
+his expected accuracy than any others.
+But, it also has to be have a suitable
+level of coverage. So, first of all,
+accuracy is important to be surprising,
+but coverage is also important. Or else,
+it may be just a statistical belief and
+not unexplainable.
+So, looking only at rules of the form,
+if basket contains X and Y, it also
+contains Z.
+Our realistic numbers tells us that
+there may be around 500 million distinct
+possible rules. If there are 2 million
+transactions, 20 million transactions of
+1,000 products, then around 500 million
+rules is of obvious.
+It can happen that many rules.
+For each of these, we need to work out
+his accuracy and coverage. And by
+trawling through the database of around,
+as I told, 20 million basket records.
+So, that's a huge operation to create
+all the the the a coverage and and the
+coverage and support for each of them
+and confidence for each of them. So, we
+need more efficient ways to find such
+rules. We cannot do it for all these
+combinations.
+So, what do we do? We use a a priori
+algorithm. What is a priori algorithm?
+There's nothing very special or clever
+about a priori, but it is simple, fast,
+and very good
+at finding interesting rules
+on a specific kind in baskets or other
+transaction data
+using operations that are efficient in
+standard database system.
+So, it is used a lot in R&D departments
+of retailers in industry, but note that
+we will now talk about item sets instead
+of rules. So, I'm not talking about
+rules, I'm talking about a combination
+of items. And also the coverage of a
+rule is same as the support of that item
+set. So, a coverage means how many times
+the if part happens that is also
+similar to the support of the item set.
+So, let's see. Don't get confused. Let's
+see what is the algorithm.
+So, actually we'll deal with this
+algorithm part in the next video. Let's
+take a break on this particular thing.
+So, all I discussed till now is what is
+the usage of
+uh of
+uh market basket analysis, what is the
+basic algorithm, and now we will use a
+data mining technique to make it easier,
+more doable. Let's discuss about that
+algorithm in the next video. Thank you
+very much for being with me. I will come
+back in the next video.

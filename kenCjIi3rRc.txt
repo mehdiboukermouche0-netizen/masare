@@ -1,0 +1,813 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Professor shag
+chatar from vome I kakur who is taking
+this course for you uh today's topic is
+what consumers want we are in week two
+and season uh s six and uh today we'll
+talk about Choice based conjoint so till
+now I have talked about uh talked about
+various other types of conjoint analysis
+like R ranking based and rating based
+but what happens is when you give lots
+of options to a consumer or in this case
+a sample it becomes difficult for a
+consumer or a sample that how he can
+rate all of this stuff so if he has
+around let's say 10 options or probably
+more 16 20 24 options in his hand it is
+very difficult to do a one toone
+analysis and find out that whether my
+option X is actually higher than option
+y or when the options are very close to
+each other how I can rank them and Etc
+that becomes difficult so when that is
+the problem when that is an issue then
+what we have to do is we have to reduce
+the number of options which we give so
+in Choice based conjoin which was gained
+popularity in early '90s we asked the
+respons respondents a set of options and
+ask them which one they want so let's
+say I give you four options and then I
+ask you to choose rather than rank
+ranking is difficult if I ask you to
+rank between let's say A B C D you have
+to do 2 by two analysis for a I you have
+to compare a to b a to c a to d then B B
+to C C to D and then B to D and so on so
+all of these things you have to do which
+becomes difficult sometimes rather than
+that if you just have to find out a b c
+d if if I know that okay I prefer a more
+than b and if I know I prefer B more
+than C then it is automatically a is
+preferred more than C so one comparison
+comes down similarly if you have four
+options then some more number of
+comparisons are coming down so that is
+something will reduce the cognitive load
+on the mind of the consumers that means
+that the results that you will be
+getting the uh the outcome that you will
+be getting is more close to the
+truth now after that you have to do the
+analysis which is a little bit difficult
+than the normal ones which is like
+ranking based system or or or probably
+the rating based system so we ask the
+respon respondents a set of options and
+ask them which one they want to choose
+and they so because you are giving set
+of options there can be a no choice
+option as well so I don't like any of
+this that means that the cut off utility
+after which I will actually buy buy
+below which I will not buy if my all the
+four options are below that particular
+utility that I have in my mind I can
+have the option that I will not choose
+also so that is something that is very
+important which you do not give in other
+cases you give 16 options or 20 options
+you do not know after what option people
+will actually think about purchasing
+there can be around probably 12 to 15
+options out of those 20 options which
+the consumers don't even think about
+purchasing and if they don't even think
+about purchasing then the information
+that they're providing about those
+aspects might not be right because they
+have not experienc this that is probably
+below their utility level they do not
+think a lot about those kind of products
+so given that has a background we also
+give in this case none of these as a
+choice and we can also have multiple H
+constant Alternatives so you can have
+certain altern which is held con
+constant and you can have multiple such
+things when you are giving the options
+so this is how it looks like so let's
+say it is written that if you are
+considering uh buying golf balls for
+your next outing and uh these were the
+only Alternatives available there are no
+other Alternatives available which one
+would you choose and in this particular
+case I have not given uh I have also
+given so you have you will check at the
+the last fourth one is n i wouldn't
+purchase any of these that means so no
+choice option is also there so this
+particular thing has been taken from a
+uh software called saw software who
+actually gives this kind of a view which
+is very common in the market and you
+give brand so brand changes like high
+Flyer Pro by Smith and Foster and then
+High fer Pro by F fer remains constant
+and long short by Performance Plus is
+the third option and then you can change
+the performance also and the price also
+and you want to see that what
+combination people are willing to
+choose there are certain strength and
+weakness of this particular method
+before I jump in so let's say I give I
+give you eight such choices to you and
+if if you give eight ratings that means
+I'm getting from one single person I'm
+getting eight results eight eight data
+points or probably more we'll see about
+that now when I get that how to do the
+analysis I will come to that part later
+but what is the problem if I give this
+kind of a thing one thing is that the
+strength is the it's mimic real word in
+the real word also if you remember I
+told in a previous uh video that in
+marketing uh we have something called
+part consumer decision making process
+where when consumer starts decision
+making they first has to fill the need
+and then when they think that okay I
+need uh in this case a soft ball uh in
+this case a golf ball so I need a golf
+ball he will look for options what what
+kind of golf balls are available in the
+market let's say it can be any sports
+equipment that you want to buy let's say
+a bat if it's a cricket match and then
+you go and search options that are
+available now certain things you have in
+your mind so like I will buy from XYZ
+brand or ABC brand some some of the
+brand names are always top of your mind
+some are probably not so much uh at the
+top of your mind you the moment you
+Google search you come to know about
+them so all of these things together is
+creates your awareness set awareness set
+means that you know okay you know about
+these Brands then you collect
+information and then you evaluate the
+Alternatives available and there are
+various ways of evaluation and you
+create a subset from that awareness set
+which is called consideration set now
+these are the guys whom I'm considering
+then I will further do further probing
+and Etc and from there I will create
+further subset of them which is Choice
+set so from the choice set the choice
+comes so not so sometimes from the
+choice set you decided that okay these
+are the four Brands out of which I will
+buy anyone of them sooes are sometimes
+much smaller and then you go to the
+market and at the last moment you see
+you had probably Choice a BCD you knew
+that okay Choice a was better than BCD
+so I might go and buy a but when you
+went to the market you found out that in
+the market you got a offer on B and then
+you bought B so not always whatever is
+the preference that you have before you
+purchase will actually have during the
+purchase so sometimes but whatever be
+the case the choice set will Define what
+kind of choices are you making so we are
+also giving that choice set here then
+then the post parchase uh satisfaction
+and Etc thing are there in the uh uh
+consumer purchase decision making
+process now here in this Choice based
+con we are giving you those Choice set
+some imaginary choice setes and asking
+you which one will you buy to see your
+preference between those choic sets
+choices in the choice set so that is
+something which Mim Mak the real world
+consumer Behavior that's why it is more
+I would say uh more more suitable for
+marketing research then it can
+investigate interactions now previous
+models were all almost linear it can
+investigate interactions and alternative
+specific effects so certain alternative
+have certain specific effects which you
+can capture it can be run both in paper
+and computer which is a so adaptiv one
+cannot be done in paper it has to be
+done on computer on the one on the other
+hand the the individual rating was one
+can be run in computer but it's better
+if you run it in paper because so that
+people can see all the options together
+at one time all the options together at
+one time in one screen becomes very
+difficult which you can give in a in a
+in a pin and paper kind of a format when
+it is a ranking or rating based now this
+one can be done in both ways both the
+channel paper channel that means uh
+paper pin and paper Channel or computer
+based data collection both can be done
+and none of this is Al an option which
+was not an option in previous cases none
+of this you can keep as an option and
+multiple head constant Alternatives also
+so these are some of the strengths that
+you actually can bring in in case of
+conjoint analysis which is Choice based
+on the other hand for weakness the first
+major weakness is you need a large
+sample size so remember there one guy
+was creating around 16 24 whatever was
+the full factorial design or half
+factorial design whatever that many data
+points here he is only creating the
+choice one choice so you need more data
+for that to create a bigger data set so
+that you can do analysis and the
+analysis method also asked for bigger
+data set uh less attribute is ideal the
+more attribute it becomes the more
+becomes People starts using euristic
+methods so less attributes is ideal but
+attribute levels can be
+strong and then it may lead to H estic
+based responses if it is very complex
+task you have given then somewh
+sometimes people do a htic Bas means
+they they they do not analyze it
+properly they take shortcuts so that can
+be one weakness and the analysis method
+is a little bit complex so when I say
+that hold your thought it will be a
+little bit complex than the previous
+analysis it's not straight cut uh
+logistic regression or linear regression
+it is a little bit more than that so
+hold your thone and we'll see how
+complex it is when they're saying it is
+complex uh okay so in this particular
+case what I have taken is so I will I
+will talk about a uh research paper that
+we were working on and it was on uh
+Healthcare decision making by
+Urban uh slum duellers many Urban bottom
+of pyramid customers so this was a
+special case which and and the data set
+is a subset of that of the work that I'm
+talking about so there what we did is we
+actually wanted to know that we have to
+design a service situation for bottom of
+pyramid uh C customers in a city called
+Bangalore uh mainly targeted towards the
+slum dwellers and we want to know that
+what kind of healthcare services they
+have and VC Services probably they want
+and so this was our sample size our
+there were 33 respondents uh out of the
+127 were female the average uh age was
+36.1 5 years average number of members
+in household in the family was
+3.64 uh average family income was
+$167 monthly which turns out to be
+around 10,000 rupees monthly probably
+and
+then uh for uh for average per capita
+income was
+$1.44 maximum per capita income part was
+$1.96 so these are all bottom of pyramid
+customers
+and percentage having healthy insurance
+is only 4% only 4% people out of this
+guy have certain kind of health
+insurance which is obvious they B bottom
+of pyramid customers and at that time
+the central government policies of
+health health insurance for uh poor has
+not been introduced when the data
+collection was done and the profession
+wise there were 33% was low paid service
+so some job 23% was business in
+unorganized sector 13% farmer 12% daily
+wage worker and 19% others so these are
+the so the data was collected from a I
+would say from government hospital where
+lots of uh lots of people who are uh I
+would say coming from weaker economic
+background generally go there and they
+sorted it out some doctors helped us in
+the data collection part now what we
+have given as the choice to these guys
+were decided based on these five levels
+so distance reputation delivery method
+payment and price of the hospital were
+the five aspects and distance was up to
+5 km or more than 5 km so we didn't
+write high or low now reputation is
+something which was not very constant in
+this particular case not very uh
+Concrete in this particular case it was
+abstract because I do not know how
+people perceive reputation so we just
+kept it a little bit uh Hy which is high
+or low if in in a in a in a case which
+is let's say for people who are uh uh
+not uh bottom of pyramid customers who
+are let's say middle class or upper
+class customer who have access of
+internet for them the reputation can be
+four star or three star or two star this
+kind of rating that you get in uh
+websites called prao let's say or some
+other Google reviews or something like
+that so that there that can be one
+aspect but here for bottom of pyramid
+customers we thought that they will not
+have access of those kind of information
+so for them high you low was the only
+thing and then delivery method is either
+tele medicine or so we are trying to
+create a new product so we thought that
+tele medicine can be one option so tele
+medicine or face to face which one they
+prefer so that because we are creating
+new product that's why we kept another
+option of pricing which is not upfront
+upfront means you pay and you take the
+service you go away non upfront means
+you can pay through Emi or something
+else small staggered payment
+services and price of the hospital was
+low or high low means up to 100 rupees
+per consultation and high means above so
+here this option is only for your OPD
+service not anything else not for uh
+surgery and Etc so out of that so there
+are five attributes and two levels is so
+2 to the power 5 that means uh 32 I'm I
+hope I'm right 32 options that can be
+created out of that every customer were
+giving uh eight choices if I'm not wrong
+eight choices four attributes at for uh
+these things at a time for uh choices at
+a time and they wanted to they were
+asked to choose any one of them options
+and uh we were trying to see that how
+people are reacting to
+this so I will come to this result the
+data set look like this if you have uh
+the files Choice based conjoin do CSV
+file so the data set looks like this we
+have collected the data then we have
+done the data input in such a way such
+that a certain uh library in R can
+handle the data set so the data set will
+look like this I I I will just put it on
+so the first one is serial number then
+gender age number of members and then
+profession of the person monthly income
+uh health insurance the choice that they
+are
+making now this is something that I will
+come to that and then distance of the
+of the case reputation delivery payment
+method and price something like this has
+been written here and then the level
+zero and level ones are here so level
+one and level zero accordingly you will
+understand which one is which level fair
+enough and now you see that this is 1 +
+1 1 + 1 means first customer First
+Choice set each choice set has four
+options that's why there are
+four observation ations where 1 + one is
+there each customer has four options and
+out of those four options they are
+choosing
+one they're not choosing the other three
+any one they are choosing see 1 + one
+there were four options out of them
+they're choosing the fourth one 1 + 2
+that means first customer second choice
+set there are again four options again
+he's choosing the last one 1 + three
+there are four options first customer
+third choice said there are four options
+now he is choosing the first one and how
+I can know which option the option can
+be known by this so this first CH set
+first customer First Choice set first
+option is nothing but this that means
+distance level one reputation level Z
+delivery level Z payment Matrix level Z
+and price level zero and you can go here
+and find out what that mean so if you
+spend a little bit of time you will
+understand what the data is again once
+Moree this 1 + 1 1 + 2 1 + 3 the first
+one means the customer number plus the
+choice set number each customer is
+getting eight Choice sets there are 32
+options in total eight Choice set each
+choice set has four options so we are
+covering all 32 options that has been
+given to the customers customers are
+seeing four options at a time and
+choosing one of them and again four
+options another time and choosing next
+one now what are those four options the
+First Option 1 + one this guy has chosen
+the fourth option because this one is C
+this one is one this one is one and then
+what did he choose he choose actually
+out of these four options he choose the
+last one so one one one one is something
+that he has chosen similarly we have
+collected data of if I'm not wrong
+around 100 the 3003
+customers okay now out of these 3003
+customers we are doing some
+analysis so for the first job is to set
+working
+directory through source file
+location and then read the
+data the data has
+9,696 observations which is nothing but
+303 into 32
+basically each guy has 32
+rows now I'm removing the first one
+serial number I don't need so I'm
+removing that then there's a library
+called survival I'm calling that
+library and if you see in my data if I
+just check my data somehow the monthly
+income was integer and four so that was
+a categorical variable we wanted to know
+10 to 15,000 or 15 to 20,000 and so on
+so that has to be a factor variable that
+we converted to a factor
+variable Now what is my job my job is to
+see that how people are reacting to this
+so what I'm doing is I'm writing C log C
+log output so here we are doing
+something called conditional logic what
+is conditional logic conditional logic
+says that
+the
+probability that somebody will
+choose uh the choice
+of let's say ath
+person from the K Choice
+seat is
+J where I is the
+person and K is the choice set
+and J is the J belongs to K so J belongs
+to K actually
+okay
+given the other choice set so given the
+choice set is
+K given the choice set is K is
+basically exponential
+of utility from
+J divided by summation of exponential of
+utility of M where M belongs to K for
+all M so you just multiply so what do
+you do you find out the utility of J
+option and utility of all other options
+and the formula is like this so
+exponential so exp means exponential
+actually exponential of U not or e to
+the power U Okay so
+that means that by chance if none of
+these is an option for none of this
+which is also one choice say
+one for that utility of no choice is
+equal to
+zero now this actually mimics the
+logistic regression normal logistic
+regation in case of normal logistic
+regression we have by or not bu so let's
+say byy option is U and not by option is
+zero then what will be probability of
+buying probability of buying will be e
+to the power U by e^ U plus e^ 0 comes
+up to
+be e^ U by 1 + e to the power U
+something like this so that is logistic
+regation it actually mimics logistic
+regression so we have done that this is
+called conditional logic why conditional
+so it is condition to the choice set if
+the K changes K changes to something
+else let's say k Dash that the formula
+the the expectations and Etc will change
+so that is something that we did in this
+particular case so I will run a c logit
+out which is equal to C logit it's
+exactly same I told you before that most
+of our models in R while you are doing a
+predictive model will follow this
+function so for example for LM
+regression you wrote LM y Tilla X1 + X2
++ X3 comma data is equal to data set
+name and this you WR feed is equal to
+this that's what you have done in case
+of normal regression linear regression
+the moment I converted it to let's say
+uh
+uh uh uh logistic regression it became
+glm that's the only difference that we
+had and along with that I wrote family
+is equal to
+binomial or something like that so we
+have I have wrote this so that is what I
+the extra I have wrote I have written
+when it is uh logistic regation here
+instead of this and instead of this
+probably this part is also not there I
+am writing C logit that is the only
+difference that I have over this things
+so C logit and then why tiller X1 + X2 +
+X3 I have written that so choice
+tiller distance plus reputation plus
+delivery plus payment method plus price
+the extra thing that I'm writing is tra
+is is equal to V1 straa V1 why what is
+straa the straa is this particular
+column where I will come to know and
+this has to be written in this format 1
+plus something 1 plus something this V1
+column has to be because this C Logic
+the survival uh library or the COGIC
+function follows this pattern that's why
+you have to write it in this way 1 + 1
+1+ 1 1+ 1 1+ one these are the four
+options so this gives you the straight
+up so I have done that and I will run
+this thing the result comes out to be
+this so let's see the result
+first so this is the result that comes
+up and I will explain the result now
+properly so just running that I am
+getting something like this so it is
+giving me this particular and the AIC is
+4 to 7 9 the it is giving me that see
+all my P values other than delivery
+probably I can still consider deliver to
+be significant all guys are P value is
+smaller than 0.05 so that means each of
+my coefficient is significantly
+different from zero so if you do not
+understand what I'm trying to say this
+in this part you have to go back and
+check linear regression what those P
+value T value coefficient the the the
+standard error etc mean so here I have
+done that and the coefficient is
+positive for all the cases that means
+that distance goes up if the distance
+increase then so not increase actually
+from distance level zero to level one
+because we have if you check the data
+set you all was coded as 0 one one means
+level one 0 means level zero so when I
+con change to level zero to level one My
+overall utility increases so e to the
+power UI that UI is actually summation
+of beta X that summation of beta X is
+something that I'm talking about here so
+what is the meaning of this thing the
+meaning of this thing is
+that that if that does the formula that
+I have given there
+then then
+UI UI is this whatever I've written here
+UI is some something into distance plus
+something into uh Price Plus something
+this something is let's say beta 1 beta
+2 Beta 3 and so on that is what I get
+here now if if I if my uh price
+level or distance level converts from
+Level 0 to level one my coefficient is
+1.07 one2 which is positive and
+significant that means my utility
+increases by that much what does that
+mean that means level Zer distance level
+Z is you see more than 5 km distance
+level one is up to 5 kilm that means as
+distance in decreases level zero to
+level one means distance is decreasing
+as distance
+decreases my preference my utility
+increases fair enough obvious can you
+interpret the next one reputation please
+pause it for 1 minute and go back this
+in the previous slide and check what
+does the reputation
+say so if you have done that you will
+understand that reputation 0 to one
+level 0 to level one preference
+increases that means reputation low to
+high preference increases and that is
+probably the most important jump so the
+part worth of 0 to one that distance is
+most so most important factor in that
+case is reputation so reputation matters
+for everybody because it's a cre product
+it's a healthcare so Healthcare is a
+Credence product if you do not
+understand what is Credence you can
+search probably there is something
+called search good there is something
+called experience good and there is
+something called tredence good search
+good are those kind of products where
+you can search about the product before
+the purchase and you will know that how
+much is the quality the quality
+perception happens before the purchase
+experience is that quality perception
+happens only when you experience it but
+Healthcare is such a service where if
+even after going to the host doctor and
+getting the consultation from the doctor
+you do not know whether the doctor has
+done the right job because you have
+little knowledge about that thing
+similar is lawyer service so this is not
+an experiential service this is not a
+search product you will not know about
+the quality of the service that you got
+even after happen the service happened
+this kind of services are called
+Credence service and their external
+source of information for example
+reputation matters a lot so that's why
+1.73 similarly delivery now delivery
+method I would say not up front to pH to
+face sorry not uh delivery method is pH
+to face to daily medicine the preference
+is slight preference 0.15 that is
+significant or not significant I do not
+know whether it is 05 higher than 05 but
+whatever be the case the distance is not
+much
+strong and then what about the payment
+method people actually is liking upfront
+payment so they were preferring from
+level Z to level one so this is
+something that is very important and
+then price obviously they are preferring
+low price from high high is level zero
+low is level one so they are preferring
+because 1.63 the most important factor
+is reputation and then price let makes
+sense till now then what we did is we
+have done a regression
+again now I have taken the moderating
+effect so moderating effect means
+interaction terms and interaction terms
+is written by multiplication ation so
+multiplication gender and Healthcare so
+I want to see that when gender incre
+changes from 0 to one or healthcare
+insurance availability of healthcare
+insurance changes whether this
+preference change or not so I run
+this it will take some time because okay
+so it did and I get
+actually so these are the some things
+that I already discussed when you are
+Direct effects is when you are happy
+when you are not happy now next one is
+the uh this part the the the now the
+distance if you see carefully the
+distance again so it is still
+significant and then reputation is most
+important now after controlling for all
+of this price has become most
+important now gender and Healthcare
+probably there was some correlation or
+something that's why they're coming in
+here but what is more important to see
+here is this one let's say
+0136 this one is significant and this is
+a negative that means means when this
+gender becomes 0 to one when for male
+gender the
+distances effect comes down minus. 3873
+initially it was 1.
+12752 but it comes down when your gender
+is male it comes down from 0 Z so what
+what does this mean this is a
+interaction effect so it is if I just
+write if I just write
+in the first model if the first model if
+I just write Delta utility by Delta
+distance so distance changes how much
+utility changes it was 1.07 or something
+now in the second model if you see
+carefully if you see carefully the
+second model is basically utility
+utility is equal
+to 1.27 into distance minus 3 39 so 1 27
+into
+distance - 3.9 or 39 sorry -. 39 into
+distance into
+gender keeping other things constant so
+then what is Delta U Delta
+dist this is
+1.27 minus 39 into gender so when gender
+is one that means gender is male Delta U
+Delta dist is low when gender is female
+Delta U Delta dist is high what does
+that mean that means male guys are less
+sensitive towards distance female people
+are more sensitive towards distance
+makes sense I hope so so which which
+should not be the case which I do not
+think is the is something that uh should
+happen in country like India but this is
+a
+reality
+similarly gender increases the price
+sensitivity drops gender not increases
+from 0 to one gender changes from Level
+Z to level one that means your gender is
+female versus male when you are mail
+your price sensitivity
+drops this one is also significant and
+the last one is when you have health
+insurance then also your price
+sensitivity drops and it drops like hell
+it drops like 1.7 see here prices pric
+is utility is 1.99 from Level zero to
+level one but that is very different
+when you have health insurance or not
+health insurance though we in our data
+set only 4% had health insurance so this
+data was this interaction effect is I do
+not know how much we can believe on this
+but still that is something that is we
+should focus 33 4% means 12 data points
+which is not significant enough we
+should Pro it in a little bit more in
+this area but it gives you some hint
+that health insurance matters for people
+who are bottom of pyramid for their
+Healthcare choices so this is what we
+found out main are less price sensitive
+uh if health insurance is available
+consumers are less price sensitive
+however they have Affinity towards tele
+medicine uh which was also seen here no
+which was not seen here so probably this
+was not so strong of a effect that's why
+double start I have WR there were some
+other variables that we took and we have
+actually I'm not shown in this result
+like consumers we who have bank accounts
+or not we took a one variable and we saw
+in the actual paper that less there are
+people who have bank accounts are less
+price and distance sensitive and prefers
+reputed doctors often times it happens
+that people who have bank accounts have
+some amount of financial Capital so they
+can actually handle all these things a
+little bit of more distance they can go
+for Doctor service or they can actually
+uh give a little bit of more price and
+Etc and when there is local ambulance
+facility available so this is a social
+capital that you can generate if you can
+generate a little bit of social
+Community kind of feeling where people
+can come together and have a local
+ambulance facility then also they have
+less price and distance sensitive and uh
+they prefer f2f that is f to face
+interactions and prefer Emi over upfront
+payments so here our major goal was that
+is it more necessary to create a new
+design of service in healthcare or was
+it more necessary to see that what kind
+of things will make people M price and a
+distance sensitive and they will prefer
+more reputed doctors and Etc
+even when they are in the bottom of
+pyramid so this is the case study and
+the method was like that where conjoin
+analysis helped so that's all for this
+particular uh video we'll continue with
+a new topic first new topic called
+customer segmentation in the next week
+thank you for being with me

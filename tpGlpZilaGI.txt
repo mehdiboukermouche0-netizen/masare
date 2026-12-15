@@ -1,0 +1,824 @@
+[Music]
+[Music]
+hello everybody uh welcome to marketing
+analytics course this is week two
+session five and this is Dr shagal
+chatarji vinod Gupta School of
+Management iur who will be taking this
+course so we are discussing about what
+consumers want and we will continue on
+that discussion in this particular video
+as well uh till the last uh session we
+have discussed about conjoint analysis a
+little bit and here in this particular
+uh particular uh video we will actually
+set up the premise for uh Choice based
+conjoint so before we do anything on
+Choice based conjoint we have to do a
+little bit of something called Choice
+modeling so what is Choice modeling
+Choice modeling is actually trying to
+empirically see or trying to create a
+econometric or I would say quantitative
+model to to actually find out how
+customers make choice and here in this
+particular video we focusing on Choice
+which is yes no kind of choice so
+whether you will buy something or we
+will not buy something so it's a
+binomial choice but there can be
+multinomial choices as well which we are
+keeping it aside right now uh so multi
+choices is something like that where you
+have multiple choices in your hand so
+Choice a versus Choice B versus Choice C
+Choice D and you try to choose that
+which one out of this
+win which one out of this four will you
+choose so here in this particular one we
+are focusing on binomial
+choice so I have a data set uh where we
+are majorly focusing on mobile number
+porting so the data set is about mobile
+number porting so we have to understand
+what is mobile number porting so this is
+something that has happened in India
+probably around uh 78 years back uh
+so when the mobile number porting
+facility was brought in that means you
+can keep your same mobile number but you
+can switch from one service provider to
+another service provider keeping the
+mobile number same so the generic
+procedure of this mobile number porting
+is like this that you send you send a
+request to your uh service provider
+about that you want to port and the
+service provider is mandatorily have to
+give you a porting code
+and with that pting code you have to go
+to the next new service provider keep
+that pting code and within some days
+that particular number gets transferred
+but there are certain problems in that
+there are certain uh certain issues that
+creates that that that probably
+sometimes hinders you from going from
+one service provider to another service
+provider so mobile number of service
+providers always what they do is the
+moment you actually uh try to do porting
+you have sented the request more
+specifically if you are a very
+profitable customer or you are probably
+a customer who is postp post pit
+customer so they think that post pit is
+more profitable and probably that is
+true as well so if you are a post pit
+customer they will call you and they
+will ask you okay uh what happened sir
+why are you why do you want to switch
+from service provider one to service
+provider somebody else and what kind of
+facilities I can give you is there a
+service problem because we can improve
+the service problem and so on and then
+he they they will also say that okay so
+there are new new offers that are coming
+up you can get some discounts in the
+next billing and Etc so they will give
+you lots of offerings to make sure that
+you stay back so that is something that
+they do but when you still say that okay
+I will not go into all these details and
+Etc they will send you a survey probably
+sometimes they send you a survey or
+sometimes through that uh vocal uh voice
+based uh conversation they take a survey
+to and ask you that what is the service
+cost quity perception price perception
+blah blah blah and you give ratings on
+that so now this is something is like
+exit interview in case of HR problem so
+it is like when somebody is leaving the
+service provider why is leaving so when
+you get this data you can analyze this
+data to find out that what are the
+things that customers who are switchers
+or customers who are non switchers think
+that is important so what customers
+value when they are
+switching in this context I want to talk
+talk about for switching barriers so
+this is marketing concept where we say
+that that that uh you can also set up
+certain kind of switching barriers to
+make sure that your customer does not go
+away from you so what are the various
+switching barriers
+possible one is economic switching
+barrier economic switching barrier is
+related to this for example in this same
+context if I talk about let's say mobile
+number porting the moment try to Port
+from one mobile uh service provider to
+another service provider all the balance
+that you have in your sim card goes
+actually gets nified and you do not get
+that facilities it is POS that the same
+thing is applicable for other cases also
+where let's say you have a let's say 6
+months or one year contract or something
+like that and you are getting some
+benefits because of those contracts and
+now you are leaving the service provider
+and going to to some other service
+provider all of your contracts benefit
+whatever you us to get will go off so
+that is a very basic problem that uh
+which will probably sometimes stop you
+from switching so which is called
+economic switching
+barrier now another is let's say social
+and psychological switching barrier this
+happens in Mobile mobile phones quite
+commonly that I have lot all my people
+in the same network which is let's say
+XY Z so then why will I switch from XYZ
+to somebody else so that becomes a very
+major problem and that is something
+called social and social and
+psychological so I am habituated with
+this mobile service provider I do not
+want to switch from here to somebody
+else and then comes procedural switching
+barrier procedural switching barrier is
+about uh how difficult is the procedure
+for example let's say if you have to
+take lots of uh I would say permissions
+from here and there to switch uh switch
+from one place to another place in terms
+of service provider if there were mobile
+number code then you go and give it to
+the new mobile number service provider
+and then they give some code and then
+you have to again go go back to the old
+one and give that uh number to that old
+one and there is lots of paperworks in
+between and blah blah blah then all of
+these things is a procedural problem and
+if there is a huge procedural switching
+barrier you might not want to switch so
+that is something sometimes you can
+create as a customer that there is a
+procedural problem so there are
+obviously agencies which will take into
+account that how I can reduce this
+procedural problems so that customers
+gets benefited but often times marketers
+do that and then the fourth one is
+option related so whether multiple
+options are available or not so if you
+want to switch options should be
+available if this guy is the only
+possible option or number of options are
+less then the that creates a switching
+barriers because people cannot
+switch so given that as a background I
+have a data set which is called
+switching. CSV file which looks like
+this and this is a switching data
+set where I have let's say the gender of
+the person I have the age of the person
+who wanted to switch these are all the
+people who actually wanted to switch
+they expressed their intention to switch
+and then their profession they whether
+they are Urban or rural what is the
+recipient so from when the switch they
+what what is so we also ask that which
+service provider you want to go to so
+what is the recipient service provider
+and then ultimately these are certain
+attribute wise rating so I will focus on
+this this s is actually switching
+intention and these are other things
+like service quality the first one is
+surf qual that means service
+quality next one is satisfaction and
+then three switching barriers PSB ESB
+and OSB PSB is procedural ESB is
+economic and OSB is operational so
+operational will include both uh both
+option related and social psychological
+so together this and this together we
+have created the OSB so that is there
+and then there is a price component
+price means price perception so if uh
+whether the price price is good or bad
+in comparison to the other service
+providers so we think that all of these
+values will impact your switching
+behavior and that might change over the
+effect of this from column number I to
+column number n on column number H might
+defer if you are a employee or rural
+or or a re based on the recipients and
+Etc so this is something that we will
+try to study that what matters whether
+the switching barriers matters whether
+the switching barriers matter then which
+switching barrier will matter and then
+with satisfaction matters or service
+quality matter or Price matter what is
+what people actually value so here you
+will see the difference between the
+previous examples and this example is
+your y variable which is the S swb
+switching behavior that means ultimately
+you switched or not is a one zero
+variable one means you switched and zero
+means you didn't switch or something
+like
+that actually one means you stayed back
+and uh Z or so we'll see that we'll see
+that so to do that what I will do is
+there is a switching behavior. R file I
+will open that as usual and then set
+working directory to source file
+location and then read the
+data so my data set is more or less F
+simplified so stdf will give me that
+okay my S swbh is a integer function so
+this is my y variable and soft coil to
+price is my X variable all are numeric
+so I do not have any problem right now
+and I will add certain covariates as
+well Coates means certain control
+variables the variables which I will
+include I'm not focusing on them I will
+not focus on their be so Coates is like
+this so let's say I am trying to find
+out the impact of uh X1 X2
+X3 on
+y some
+y but there is other guys so let's say
+X4 and X5 historically they were there
+they have impact people have said that
+these guys also have impact but I am not
+focusing on them my my my research is
+not focusing on them but they should
+also be there because historically they
+have been considered as a predictor of Y
+so X4 and X5 should also be there I just
+take them as Coates so I just put them
+in the regression so these are Coates I
+do not focus on them much I focus on
+these guys much but I also take the
+other two guys in the model so here you
+will see that Ive wrm glm stands for
+generalized linear model and here family
+is equal to binomial logic so I'm doing
+a logistic
+regression the only thing changes from
+linear regression to logistic regression
+is instead of LM you write glm and here
+one more parameter you add that's all
+the other things is same so whether you
+run logistic regression or linear
+regression it is LM y TAA X1 + X2 + X3
+comma data is equal to the data set name
+so in this case DF and then if there is
+it's a binomial regation then it this
+becomes G and then you add another thing
+here that's all so otherwise it's
+similar to linear regression the code is
+similar so I just run that and here age
+gender MF is for gender profession and
+urban Rural and recipient operator all
+of this things is my basically the
+predictor so here my objective is to
+find relationship so there are two
+different objectives when we deal with
+one zero variable I can do two different
+stuff and we have to focus on that as
+well so I can do uh I can do find
+relationships or I can do predic so
+there are two jobs that I can do so when
+I'm trying to find out relationship
+between X1 X2 X3 and Y I will include
+whole data and I will try to find out
+the relationship so that's what I'm
+doing I'm using the whole data dat is
+equal to DF and I run this and I get
+certain results so the result is given
+here so I will for uh I will once more I
+will just what the result the result is
+given here so the same result I just
+copied and pasted it here and I want to
+you want to understand what this mean so
+in this particular thing I'm seeing that
+see age is significant age is
+significant means that as and age is
+significant and positive that means as
+age increases your chances of uh staying
+back increases so one means staying back
+here I will just see first one
+minute so one means no one means
+actually here in this particular case
+that we can see that as age increases
+people are more prone towards leing and
+changing so which is uh which we have to
+uh explain theoretically we'll see how
+we can explain now what I can see in
+terms of satisfaction as satisfaction
+increases the switching probability
+decreases minus 77 obvious as service
+quality increases switching probability
+also decreases so this is also obvious
+but in comparison to satisfaction
+service quality has more impact and then
+another thing out of this procedural
+economic and OSB the most important
+thing that comes up is OSB that is
+operational if you remember operational
+is social psychological plus options so
+so operational switching barrier will
+reduce the switching probability so if
+there are lots of switching barrier you
+will not switch so that is something
+that is only significant the other 2 PSB
+and ESB is not coming significant so so
+I mean to that mean to say that if you
+want to make sure that the people are
+people should stay back in your uh in
+your uh this thing in your service
+providers case and remember the data set
+is only those people who have shown
+interest to switch so they have shown
+the interest they all have switching
+intention but ultimately they didn't
+switch or switch is something that we
+are focusing on so all of these guys has
+switching intention means that they have
+already thought about procedural
+problems they will already thought about
+economic problems after considering that
+assuming that they're informed customers
+after considering that they have shown
+interest or expressed their intention to
+switch by asking for the porting
+number now after that if you want to
+stop them you cannot give economic
+benefit because they already know that
+you have will give economic benefit and
+they will not create more procedural
+problems because it is something that is
+governed by uh an agency a government
+agency who will actually come and sue
+you in that case but the only thing that
+matters in this particular context for a
+customer for a company is then that you
+have to create operational switching
+barrier which is related to the
+psychology of the person the social
+psychology social and psychological
+issues and options so you have to make
+sure that your option is better than
+others or the availability of of options
+is something that you can create now
+sometimes availability of options is not
+also in your hand then what is in your
+hand you have to make sure that the
+network of that particular person is
+also in your in your network actually
+the the phys the human beings who are
+connected with this particular person is
+also in your network that means his
+families and friends and let's say
+business colleagues and Etc if they are
+also in your network then the chance
+that this guy will switch from your
+network to somebody else's Network some
+other service provider is very low so
+that is something that comes up here
+very strongly that wasb is what matters
+than procedural switching barrier or
+economic switching barrier now price is
+coming positive with this this is
+actually the higher the price so as the
+price perception increases that means
+you if I think that your price is much
+higher than others then I will switch
+now you see that is 2.38 which is much
+much higher than many other factors so
+that means one of the most important
+factor is price so obviously service
+quality satisfaction etc etc is related
+obviously but persons who are trying to
+switch who have shown interest in
+switching price is also a very important
+component so mobile number porting does
+not only happen at that at some point
+when used to happen it it is not only
+happen because of your quality of the
+service and Etc because we generally now
+know that most of the guys will have
+same level of service somewhere it is
+better somewhere it is worse and so on
+but price is something that is very
+important so you have to play the price
+now this might be a different situation
+in a different context probably in some
+other service situation price might not
+be an issue that much but in this case
+we we are finding that this is what we
+are trying to find out now you have to
+also understand that this equation that
+you are getting and all these guys which
+you are getting here which are
+insignificant you can consider all of
+them things is to zero so you can just
+drop profession from your model or
+probably the recipient operator Urban
+rural all of these things you can drop
+from your model but you have to also
+understand what they mean so for example
+here this recipient operator is coming
+uh video con is coming significant so
+that has some meaning you have to
+actually understand that so I will give
+you a little bit of theoretical
+understanding of what this result is
+saying to me
+so this result is actually trying to
+predict where p is probability of
+switching switching let's say then it is
+trying to
+predict basically Ln P by 1us
+P
+as beta 0 + beta 1 X1 plus beta 2x2 and
+so on so that is simple logistic
+regation if you have an idea about that
+so that is something that I'm trying to
+predict so that means that keeping
+everything else same if I increase let's
+say price by one unit then what will
+change the probability of Delta Ln P by
+1 minus P this will change by
+2.3 if I'm not not wrong
+2.38 or 39 into Delta
+price so if price increases by one unit
+this is the guy who increases by one
+unit and then the probability how much
+it increases you have to calculate that
+if this increases by one unit then P by
+1us P increases by E to ^ 1 that much
+unit then what is the formula for p how
+much P increases what was the P before
+and what was the P now is something that
+you have to understand so so this is
+this is not actually correct so this is
+like Delta of Ln P minus 1 by P is
+something that is e not exactly this so
+we have to check that so Delta of Ln P
+minus p means Ln so this is not correct
+actually sorry so Ln P by 1 minus P
+previous Min - Ln P into 1 - P now that
+is one and now you have to solve what is
+the value is coming up so this is
+something that you have to take into
+account so this is not a linear
+regression this is a logistic regression
+and the formula is like that the formula
+is in a logistic function so that we
+will have to consider now we have to
+also consider what is the dummy variable
+so what is what this categorical
+variable mean so by chance if let's say
+if arban Rural is coming in significant
+here by chance if that was significant
+what would have been the meaning the
+meaning is that that whatever is my y y
+is equal to let's say Ln P by 1 minus P
+whatever is that that is actually
+something beta 0 plus beta 1 X1 + beta 2
+X2
+plus basically
+- 71 into R1
+-71 into r b I am just assuming that all
+other things are
+remaining
+constant that means if all other things
+remains constant that means that let's
+say X1 X2 X3 everything is same and then
+there is a urban Guy versus X1 X2 X3
+everything same then there is a rural
+guy so for the first guy the y y will be
+some value a let's say a is the
+summation of all of these things a a
+minus 71 and the second guy y will be a
+because he is not arban this part will
+not happen so the difference between
+then urban and rural is 71 and rural
+urban guys here less proponent
+towards uh switching so their propensity
+towards switching is less than the rural
+guys so that is something that we are
+getting here if by chance that minus. 71
+was significant
+similarly if there are more than one
+categories here in this particular case
+there let's say there is urban semiurban
+and rural by chance let's say in the
+result I have got urban semi-urban and
+rural and
+urban so rural was the reference point
+which got REM removed and arban and
+semiurban both are significant and this
+value was 71 and this value was
+34 so the model would have come arban
+and semi arban so I would say then that
+Y is equal to basically a keeping
+everything else same a
+-71 into arban -34 into semi arban that
+is what you would have got in the in the
+in the uh regression equation so Y is
+actually what Ln of P by 1 minus
+p and what is a a is actually beta 0
+plus beta 1 X1 plus beta 2 X2 and so on
+now if I have three persons let's say
+one person number one person number two
+person number three person number one
+everything is same but it is arban Guy
+person number two is semi-urban Guy
+person number three is rural guy so y1
+will be a minus
+71 Y2 will be a minus.
+34 and Y3 will be just a because this
+guy is neither this is one nor this is
+one neither this is one nor this is one
+for Y3 so if that is the case then I can
+say that okay Y2 who is a semiurban guy
+is 34 less propensity of of going going
+for a switching so log of log odds are
+34 less and in first case log are 71
+less by chance if I have taken Su as the
+M as the factor Su as the reference
+point then the whole equation would have
+changed in a different way here in this
+particular
+equation rural was the factor which was
+the which was the reference point by
+chance in the regression if you have got
+or you want to know that how a guy is
+more has more propensity of switching in
+comparison to the semi Arbon guys so
+semi Arbon guys becomes your reference
+point in that case the function will be
+Y is equal to a minus now remember Y3 is
+34 less than Su so this will be just
+plus 34 into rudal and what is the
+difference between Su and U that mean
+semiurban and arban this guy is -71 this
+gun is -34 so another 37 less so
+-37 into arban so then if you just
+consider that then the difference
+between arban and semiurban and
+semiurban and Rural is still as it is as
+it was in this case so this is something
+that you have to understand that I can
+find out for any variable I can find out
+the
+corresponding uh I would say the corres
+corresponding levels how they are
+different
+now this is for explaining purpose now I
+can do predictions as well so prediction
+is something that we do uh also in this
+particular modeling prediction is
+something uh where I actually so it is
+like how you go and talk with a uh
+Fortune trer let's say any kind of
+Fortune trer if you go go to a fortune
+trer and you if you want to know that
+whether the fortune trer is good enough
+or not you try to say that okay why
+don't you actually so I will give you
+some information and why don't you
+actually U tell me about my few past
+which has already happened I will not
+disclose the past to you and you should
+tell me a little bit about of my past if
+you can explain it properly then I will
+say that okay you are good enough if you
+can cannot explain it properly then I
+would say that okay I I don't think you
+are good enough and I should go ahead
+and do something else so that is
+something that I would also want to do
+in this particular case so let's say so
+Fortune tellor what do you do so you
+have a pass
+data you from that pass data you break
+it you say that this part of the data is
+something that I will give to fortune
+teller so this is your and Fortune trer
+has his own model every Fortune trer
+will have his own model own way of
+creating a model so this is some part of
+the data and this is the data that you
+don't disclose so this is called
+training
+data and this is called test data this
+part is something that you do not
+disclose this you do not disclose and
+this you disclose and then based on this
+training data he creates the model some
+model now in that model then he comes up
+the model and applies in the testing
+data a little bit and create a
+prediction so let's say he asks your a
+date of birth age of birth Sometimes
+some people actually ask you to see in a
+cup or some people are ask you to pick
+up a card all of that is training data
+that is something based on which he will
+create the model and by based on that
+creating the model he gives some
+prediction so he sees you your behavior
+and Etc and he also creates a model
+together he gives a prediction so that
+prediction you actually go and check
+with the actual values and if the actual
+value and the prediction value are close
+to each other then you are happy if it
+is not so close to each other then you
+are unhappy so how close it is based on
+that you decide that which fortune
+teller is better which fortune teller is
+worse so here how he has created the
+model using what kind of methodology we
+generally do not know so that's why we
+generally do not focus in this
+particular case in in our case the only
+thing that is different from that
+fortune teller's case and our case is
+probably we have to say that how this
+model is created we have to actually
+talk about that also so I will do
+something like that here in my data set
+so I am creating objectiv is prediction
+so what I create is the first thing that
+I create is the training data testing
+data so I create a sample of so dim df1
+what is DM df1 just check DM of DF is
+actually dimension of DF dimension of my
+data set dim df1 is nothing but the
+number of rows because see there are 400
+rows and 15 observations so that is
+coming in the dimension of DF the first
+entry of that is just the number of rows
+so out of 400 rows so out of 1 to 4009
+so if I just write this this will come
+like this 1 to 4009 out of 1 to 49 I am
+choosing 120 guys randomly I'm choosing
+so I am choosing this run and I'm
+getting here 120 observations which are
+some numbers between 1 to 409 those
+numbers those 120 I am taking so I'm
+breaking it in 70% 30% 70% are my uh
+trading data 30% is my testing data 30%
+of 49 is around 120 so that's why I'm
+taking 120 this 120 guys creates my
+testing data so so randomly selected 120
+RS and anything other than this 120 RS
+select creates my training data so I
+just create
+that and then keeping everything same I
+create the model on my training
+data and as usual the model is coming
+there are various variables which are
+coming significant there are some more
+variables which are coming not
+significant to improve the model we use
+something called a step function step
+function is stepwise regression one one
+at a time it will go on dropping based
+on the uh based on the goodness of fit
+it will start dropping the insignificant
+variable and after doing that it will
+only show me the best model possible so
+this is the best model that is possible
+see recipient operator has not been
+dropped because some of the recipient
+operators are coming significant so you
+cannot draw so this is the best model
+based on this AIC value so goodness of
+feed value I am getting the best model
+currently so I will not see the model
+how the model looks like my job is not
+seeing that right now when I'm doing
+prediction when I'm doing explanation I
+will do all of this things but when I'm
+doing prediction my job is to do
+prediction only so now with this model I
+told you what in the this thing that
+with my
+model and with my
+test data I create predictions so the
+same thing I will do it here so predict
+R3 is the model name and new data is
+testing data and type is equal to
+response means I'm asking them that this
+is uh so treat y as response that means
+y as a probability you give me the
+probability rather than the exact value
+that means you give me the log of P by 1
+minus P solve that P and give me the
+value so that is the predictions so if
+you uh new data is equal to just one
+minute so error in model frame recipient
+operator has news levels okay so here by
+Chance the recipient operator had new
+levels so I will run this once more I
+will quickly run this part once
+more yeah so I got it so it is better to
+set seat to actually solve this problem
+anyway so I got it and then I want to
+predict so here I'm saying that that my
+cut off will be the switching behaviors
+mean how many people are switching so
+classically many people take 0. five so
+I will just change it to 0.5 for
+currently take 0.5 as the cut off so
+anything lower than 05 probability is
+zero anything higher than5 probability
+is one what I did previously was taking
+the mean propensity what is the mean
+propensity of switching or not always
+probability so let's say if the mean
+propensity is very low only 30% guys are
+switching then I will take that mean
+propensity as my cut off so that's what
+let's say that's what I do I take the
+mean propensity of switching as my cut
+off anything lower than that probability
+is zero anything higher than that
+probability is one and then actual is
+obviously the switching behavior and I
+create a table simply I create a table
+here I see that this is the confusion
+Matrix what is this confusion Matrix
+The Columns are 01 which is the actual
+zero and actual one and this is my
+predicted zero and predicted one and out
+of actual zeros I'm predicting 61 right
+out of 70 so 61 + 9 there were 70 actual
+cases where people didn't switch and 50
+actual cases so if you just do the
+column sum 50 actual case where there
+was switching and 70 actual case there
+was not switching out of those guys who
+are switching I am correct ly predicting
+everybody but out of those guys who are
+not switching I am correctly predicting
+61 and this is the error this is one
+error this is one error so overall
+overall how much I'm correct overall
+accuracy is 60 + 50 divided by 120 This
+Is My overall accuracy
+92.5% based on this particular data set
+so this is what how you can do
+prediction of uh switching Behavior or
+non- switching Behavior so I have shown
+you the basic Choice modeling of how
+people switch how people do not switch
+and we have used logistic regression for
+that there are lots of other methods
+that you can use to improve the model
+other machine learning methods that I
+will not go into that but this is
+whatever machine learning method you use
+the procedure will be same and to
+explain for explaining purpose when your
+job is to explain X1 X2 X3 is impact on
+Y where why is the switching Behavior
+you use the whole data set when your job
+is to predict you break it into testing
+and training testing 30% of data set
+training 70% of data set you can change
+it also you can uh do something called
+set. seed which will'll discuss in a
+different uh in a different class
+probably how to set it so that you can
+produce repr producible research so that
+the number of data set that you create
+the the random numbers that you generate
+when when you are doing sampling and
+andom numbers that I generate remains
+same so all of these things can be done
+and I get this result so we will
+continue on this in the next video and
+where we'll discuss about Choice based
+conj thank you very much

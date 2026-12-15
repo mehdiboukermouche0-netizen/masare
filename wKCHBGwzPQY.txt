@@ -1,0 +1,546 @@
+[Music]
+[Music]
+hello everybody welcome to marketing
+analytics course this is dr. Shailaja
+energy from Assam IIT Kharagpur who is
+taking this course
+and we are in week 8 session 2 we are
+discussing RFM analysis recency
+frequency monetary analysis and I told
+in the last video that this is an
+analysis technique which is used to do
+behavioral segmentation of customers
+based on their purchase data and R
+stands for recency which is how close
+how recently you have purchased and if
+transfer frequency which means that how
+many times they have purchased in a
+sudden period of time within a certain
+period of time and then monetary is how
+much money you have generated how much
+expenditure you have done within a
+certain period of time so based on that
+we will do segmentation parafilm score
+high Mills is a profitable customer and
+rmm score low means this is a customer
+which we you have to deactivate so here
+in week 8 s to dot our file if you open
+so you will find out so it is in their
+in your in your file link in the in the
+in the imperial portal that you have and
+there if you just download it we
+remember in this way if you just
+carefully see the code here we have not
+used any data set the data set is there
+in Internet and I will right now show
+you how to connect with Internet in
+terms of the data creation so you have
+to first check that the Internet is
+connected which is there for me and so I
+will just run this line so read dot
+table and then the text so that when you
+can go and check this particular link
+and see that if there will be a file
+there is nothing there one particular
+page where lots of data husband written
+which is like a notepad whatever you
+write into the notepad similar thing is
+there so when you read that kind of a
+date
+you use read.table and if by chance the
+header names is at the top you should
+write header is equal to true and that
+is what you get so I have got customer
+ID the date the date is given as this is
+what 9 9 97 0 1 0 1 means false January
+1997 number of purchases and dollar
+value so RFM beta has been given to me
+so the first job that I have to do is to
+find out that how we sell this data and
+eighties the last purchase date is this
+and how recent it is so I have to
+convert this particular column which is
+the date column to our right now if you
+just check the structure of my data set
+see that date is basically a integer see
+it's an integer so I have to somehow
+convert it to date so the first thing
+that I am doing here is changing it to
+character so if I just write as
+character of df2 what will I get just
+copy this and paste it here and press on
+Enter so each of them has been converted
+to a character from now only a character
+form written in a specific format can be
+changed to a date form using a function
+called as dot date so as dot date works
+like this let's say I am talking about
+this one 9 9 9 7 0 1 0 1 that is the
+thing that I am asking so as dot date
+how will it work a start date 1 9 9 7 0
+1 0 1 so you I am saying that this
+particular text you change it to a date
+form and how will you read the text
+exactly whatever is written so for 1 9 9
+7 when the full year is rooted you have
+to write percentage capital y so these
+are some of the details that I have
+probably discussed before I forgot so I
+will just write percentage capital y is
+for 1997 percentage small Y is for only
+97 so that kind of a so if it is why why
+why why then it is like that if it is
+only
+what is in small white percentage aim is
+for M M month percentage D is for date
+DD and percentage B and percentage small
+beef am not wrong just shake B is for
+full month let's Elsa January or let's
+say December when it is written in a
+full form you use this and what is
+written in small form so Jan dick you
+will use small B and the rest of the
+thing will be exactly the same format in
+which the text is written so I will
+follow that so here what is written
+percentage y then percentage m and
+percentage D so if I just write that now
+it is reading it as a date how will I
+know this is a date just do some data
+operations so I am saying this minus 1
+so that will give me C 31st December
+1996 so that's why is one dead before so
+now I know that this is how I have to
+write that so that's why I have written
+it like this that as corrected D F comma
+2 that means D F data sets second column
+this one you convert it to character and
+then change it to date using this format
+and then save it write this date again
+to DF second column so carefully
+understand much more so DF second column
+that means the date column DM dollar
+date you could have written DF dollar
+date you change it to character using as
+character then you change you use that
+character form as the input in the as
+date as dot date function and you also
+give the formatting which is Muslim
+teach capital M percentage by percentage
+D and when I run this the whole thing
+has converted to dates so these are
+dates so if I just write STR of DF now
+they'll find this is a date type of
+format fair enough
+so if I can find out the date format now
+how does my data set looked like let me
+address it looks like this and what is
+the dimension of the data the
+dimensional data looks like six nine six
+five nine comma four that means four
+columns and this many rows so this is
+something that we have now there might
+be certain duplicate data so I will
+remove the duplicate data first using
+the duplicated function and then I will
+again check that dimension now the
+dimension has dropped so there lots of
+duplicate data so that is something that
+was a problem in this data set so now I
+have 23,000 570 observations of four
+variables fair enough nothing so then
+what will I do I I have the date column
+I have to discourage date how would I do
+for the students current date so the
+today's current date can be found out by
+the system date now here when I am
+actually recording this today's date is
+basically say start date so this is
+today's date which is 28th January 2020
+on the date of recording so you might
+get different value when you run this
+when you see the values will be
+different obviously so you check yours
+long system whatever system date is
+coming that particular day should come
+now whatever it be that case a career
+certain lady of given and current
+today's date that date and two days the
+difference is you're basically a measure
+opposite of that is the measure of
+decency so I will say that you ID dollar
+time dist
+time distance for time distance in
+system date - you I did on a date
+so today's system did - that particular
+and you will get different distance also
+so now I am getting it for two seven
+eight four one six your values will be
+different obviously because you are
+running it in a different date now you
+can say that okay for a mine this thing
+I will fix it to a particular date and
+from that data I will find out a
+distance
+your days and my dates are same doesn't
+matter so this is something that you got
+as time distance now remember in this
+data set that time distance is higher is
+preferred or lower is preferred yes
+lower is preferred and then dollar value
+higher is preferred and lower is
+preferred hired is preferred very good
+and then number of c.d.s also higher is
+preferred very good so this is something
+that you have to understand so when I
+create the ranking between nine to zero
+or whatever I have to keep that in mind
+very well now what next next I am
+calling a library called tidy first so
+tidy verse invites us that package is
+not there you have to install this so
+tidy verse I will just call this library
+fast here okay now I am pretty sure that
+is not there in my system so I will
+install it so if you have not installed
+it you have to also install it so it
+will install all the supporting
+libraries as well and this kind of links
+will come in this come so it will
+download certain libraries one by one
+some are being some are small it might
+take some time for some of these things
+but otherwise it will be okay so you it
+will download lots of libraries this
+tidy verse will be used because the data
+set is big and sometimes you might want
+to do something kind of processing with
+this data which is required and sudden
+DPL via is a library that we have used
+if you remember at the early stage so
+here there is a library called Ida verse
+which has some some features which can
+be used in creating so if you check the
+dependencies it also has this deep al
+wire or DDP Elva
+Dibble why's that actually the function
+but deeper ly r or PL via this kind of
+libraries will be there they do
+basically processing of columns so in a
+huge jettison you sometimes and instead
+of doing no operations one by one you do
+column operation one column at a time
+you just change it to something or find
+out to mean or do certain operations
+analysis with them so for those kind of
+piping and etc kind of analysis this
+tidy virus or DPL wire or PL via our
+packages are helpful now I am installing
+it for the first time so that's why it
+is taking quite a bit of time but in
+your case you should first see that what
+kind of libraries is required for for
+your analysis and then you should
+install them and then you can go ahead
+for your analysis so it might take one
+more minute to analyze this to get get
+on the files ready once I am I got this
+ready what I will do is in the next step
+if you just bring this I will just bring
+this below and then scroll this down you
+check what did I do in next I use the
+mutate function the same old DPL various
+mutate function to change what the
+change to work on the data set called
+UID I will mutate mutate means it will
+change the data set and add certain
+columns on that what I am doing I am
+saying that this NC is equal to 10 minus
+n tile of time distance comma 10 so what
+is in tile in denise is the particularly
+the function for which we are using the
+sty Devers intel is a function which
+breaks a numeric column into decides or
+quartiles or in number of tiles
+basically so in tiles so what it will do
+it will actually sort it up from highest
+to lowest and then break it into ten
+group others either has to lowest or
+lowest wise basically and then it will
+highest to lowest in fact and it will
+break in into ten groups if I have
+written
+entire time distance come
+if I've written four then you have
+broken into four groups that is four
+percentiles
+now remember why did I write like ten -
+in tile time distance ten so that is
+something that we have to understand so
+if I just now it's I had a data set what
+I had time list I had recency and I had
+frequency this is the data that I had
+now I put in tile in it I put in tile in
+it so this one is okay this one the
+higher distances will get nine and the
+lower distances will get zero here the
+higher recons frequencies will get nine
+lower frequencies will get zero but here
+in time distance the lower frequencies
+will get nine and the higher frequencies
+will get zero so sorry time distance I
+will also get nine and lower will be
+zero
+so how to convert this thing this is
+zero now how to convert this thing this
+is frequency sorry and this is monetary
+I am very sorry
+so for frequency higher frequency will
+get nine-month no our frequency will get
+zero for monetary higher monetary we'll
+get nine lower monitor will get zero for
+time distance higher time distance will
+get line lower time distance will get
+zero now I have to convert it in some
+way recency column but these guys will
+be zero zero and these guys will be
+basically nine nine or something like
+that and then practically not nine and
+zero will not also work
+so zero to nine is ten so that is fine
+so zero or nine so how will I get here
+so I might want to put 9-0 acid like
+that so the moment I do nine - that will
+work for me so let's see how the result
+comes and based on that we will do
+something so here I have installed it I
+called the library okay sir library has
+been called and then you just see em
+tile if I just write in tile in tile
+let's say I write time list dollar so DF
+dollar time destroyed UID dollar time
+based comma four I will write four okay
+so four categories it is breaking so you
+say that the values that I am getting is
+one two three and four not actually zero
+two three
+so if I if I break it into time this
+dollar ten I will get zero to ten I said
+you want to ten not zero to nine but I
+want zero to nine so what do I have to
+do I the first thing they have to do is
+this minus one that will give me zero to
+nine try enough so then you see there
+will be some values which you are not
+getting here any values which is zero so
+because probably last values are very
+very close to each other you might get
+some values in so for this one which is
+443 and then another 10 let's say for 53
+I will get a zero so for a yeah so see
+there is a zero here so some zeros will
+also be there there is 1 0 here 1 0 here
+and so on
+so some zeroes will be there so that is
+what I am doing exactly for frequency
+I'm doing number of CDs I am breaking it
+to 10 groups and then minus 1 for
+monetary also number of dupes comma 10
+minus 1 so dollar value comma 10 minus 1
+minus 1 means instead of 1 to 10 10 des
+îles if you give 0 to 9 10 days else
+that's right and here it is also giving
+1 to 10 so the moment I do 10 minus that
+it will it is automatically giving me 0
+to 9 right 1 to 10 10 minus 10 becomes 0
+and 10 minus 1 give comes 9 so the
+moment I write 10 minus this it is
+giving me the highest values the highest
+time distance values will get the
+recency score
+zero and the lowest time time distance
+values we'll get a decency score of nine
+so that is what I am making sure and
+muted means make these things these
+changes and save it in the original data
+set so if I just run this one it will
+save it in the original data set this is
+my original data set frequency recency
+frequency mountainy three columns gets
+created each value will be between 0 to
+1 so this is something so if I just find
+out the probabilities the summary of my
+you ID you will see for recency
+frequency monetary the lowest value is
+zero the highest value is nine here also
+that as well is zero has values mine
+here also the lowest value zero has one
+is nine
+now there are some problem when we do
+that but anyway so if I just draw the
+histogram efficiency you get the
+histogram as this so this is this is the
+current histogram so if I do the same
+thing for monitoring let's say for
+monetary or frequency this is the
+histogram and monetary this is they used
+to come and that is basically the
+problem that need is between making them
+into same number of people in each group
+which might not be the case for example
+let's say he is taller if I talk about
+time distance sorry not his certain
+distance East within bracket UID dollar
+time distance okay time distance is not
+numeric so just change it to numeric
+yeah so see the distribution looks like
+this which is not exactly not exactly a
+straight so it is well distributed in
+some months there are probably more
+number of observations and some
+other months so this is something that
+we have to take keep into we should have
+a look on that on the other hand if I
+just do the same thing for let's say
+dollar value dollar value that is not
+absolutely highly skewed there is not at
+all distributed properly so often
+sometimes it might not be a good idea to
+break them into 10 equal decides but
+that is your subject to your call you
+have to decide that how much so I if I
+were you I would have given that okay
+for this is - for this this is five for
+this kind of data this is 100 probably
+the points that I am assigning and in
+that case the last one the regression
+model based RFM analysis would have
+worked better but here that will not
+work that much better so that is
+something that is also a very important
+decision model so if your variables are
+fairly distributed you can do this kind
+of thing if it is not well distributed
+you should do the other one so anyway so
+mine is fairly distributed and then what
+do I do I create our FM's code which is
+100 into decency 10 into frequency and
+they plus pointed so that is the basic
+score of RFM that i am generating so if
+I done this then I get another column in
+you ID which is nothing but a
+combination of this course of 0 0 0 you
+are getting 0 1 0 1 you are getting 100
+1 0 5 for it so the point 54 it is
+written I know that a census code is 0
+that's why it is coming 54 otherwise you
+do not come 154 to 54 or something so 54
+means the nice insists code is 0 the
+monitor frequencies code is 5 and a
+moderate score is 4 so automatically I
+am getting RFM and if I want to let's
+say if I want to find out the top so
+these are my top guys and 999 guys and
+then comes the 9 9 8 guys were scroll
+down ok so quite a few 9 9 9 games
+because many people might have okay so I
+I
+okay four after nine nine nine there
+will be nine five three and so on so
+there will be you can just roll it down
+there will be so many people so first
+thing will be based on the last one and
+then the second one in the third one you
+will you can add on them what is the
+histogram how does the histogram looks
+like it is similar so it is similar to
+the profitability that you can generate
+from them so which is good this is the
+histogram of RFM and you should also
+check as I told that the RFM you should
+find out that how the histograms of the
+original variable side now the on
+another thing that I'm doing right now
+is that if the distributions are not
+very fairly distributed for example the
+histogram of CD s if I just check that
+is something very skewed and then
+histogram of dollar value that is also
+very skewed but histogram of time
+distance is more distributed than them
+so what I am doing here that instead of
+creating in tile what I am doing is I am
+fine breaking them into intervals so
+find interval dollar value and what are
+the intervals we know ten it is one ten
+to thirty days to 30 to 50 it is three
+fifty two hundred is four one hundred
+two hundred twenty five it is five so I
+am breaking based on this picture that I
+got so you will see this is my dollar
+value zero to fifty all this huge line
+is 1 sorry 0 to 10 the huge line is one
+came to 50 is two so I'm breaking here
+these guys this big line I am breaking
+into three groups one two and three so
+up to 50 there are serial number one 0
+to 10 sale number to 10 to 30 and say
+hello a 3 30 to 50 so I'm making this
+thing in three groups and then breaking
+this one into two groups 100 to 50 to
+100 hundred to one hundred five hundred
+twelve to 150 three groups again and so
+on so when I do that I get a better
+distribution of monetary so if I just
+run these now you will see that monetary
+is more better distributed is the
+monetary score that I created now and
+this monetary score is more distributed
+like the previous one so this is
+a vision and this distribution wall on
+this looks similar at least at least in
+terms of the shape they are similar so
+now you can use that kind of a score to
+create your RFM analysis which is
+histogram and the RFM score the new RFM
+scores are this one the similar kind of
+RFM that you got before similar RFM
+score but remember this gave us 51
+before now I am getting 54 before now
+I'm getting 51 this guy was zero before
+now getting one so I am changing this
+course somewhere or other and I am
+getting certain values here so this is
+how we can also do RFM analysis which is
+more and more in line with the original
+data set that we have collected so
+that's all about it is very easy to
+implement that is one of the major
+reasons it is used another measure is
+enough using it is probably that you do
+not need a lot of and you can do it in
+Excel as well because the data set is
+peak and vapor because there is not
+unique data some data was duplicated and
+we are doing it in but in maximum cases
+it is not done in R or Python or
+something like that in maximum case out
+of an analysis done by Excel only so
+they are probably SQL if it is a
+database that they have certain values
+they have certain certain macros and
+etcetera already detail which will
+convert this time date to time distance
+and distance to binary values time
+distress to recency values and some
+other to monetary values this kind of
+changes are already written and the are
+whose core algorithm is already written
+and this is a very very very I would say
+commonly used method in Khan in the
+context of segmentation through
+purchasing behavior so that is all for
+RFM analysis we will continue with
+Market Basket analysis in the next video
+and thank you very much
+I will come back with next video

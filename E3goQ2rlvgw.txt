@@ -1,0 +1,517 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag Chi
+from vapur who is taking the course for
+you we are in week four and we are
+discussing demand fusting and pricing so
+in this particular video I will talk
+about a special type of forecasting
+technique where the product is generally
+a durable product which you buy only
+once in a lifetime or probably once in a
+particular model at least if not in the
+lifetime and then you uh so so the the
+maximum possible uh market share is
+fixed in this kind of a situation what
+happens so we we call it a technology
+adoption model uh where bu diffusion
+comes into the picture and uh what I say
+that there are for any there is a
+product life cycle and product life
+cycle in the product life cycle if you
+have seen uh there
+are the prod CLE PLC curve those
+marketing 101 looks like this the PLC
+curve looks like this and if this is the
+thing this is the sales at time T and
+this is time T first the sales is low
+and then it picks up then it reaches
+maturity and then declines so this is
+the part who are basically early
+adopters oh sorry so these are
+innovators then there will be early
+adopters this part is
+probably uh so so these are
+lards so innovators early adopters late
+adopters and lards probably something
+like that so this is something that I
+try to look at and this is same for
+heavily same I would not say exactly
+same for many technology products now
+often times we are interested to
+actually estimate this particular curve
+how this particular Curve will look like
+and uh if you also see that if I try
+this as sales at time T if I try to plot
+the cumulative cells the cumulative
+cells looks like this so it goes up and
+then gets saturated at a certain point
+of time so it if if it goes up and gets
+saturated at a certain point of time it
+might look like a aarf so the this is
+how it looks like basically it goes up
+and get saturated at a certain point of
+time so this is the cumulative
+cells time T and that is how it looks
+like so this is something that we are
+trying to model and then there was uh
+Professor Bas in I think 1960s when he
+has given this particular model and he
+said that okay so there are early
+adopters what happens in the market
+there are some so it's also related to
+spreading of uh rumors spreading of uh
+virus infections uh actually uh uh
+happening of a of a viral message or or
+or probably uh creating a revolution all
+of these things are related to this kind
+of a model where there has to be a
+significant Mass accumulated at the
+starting point only when that
+significant Mass gets accumulated it
+will actually reach the inflation point
+and then it will go up if it does not
+get that significant am at the starting
+point then it will not actually reach
+the highest level so that's why maximum
+amount of Technology products fail
+because they fail early and the early
+failure occurs because the significant
+mass is not getting generated
+significant amount of demand is not
+getting generated at the starting point
+of their life so that is something which
+is common and you will see that epid iic
+is not very common viral epidemic is not
+very common it happens but it if you can
+actually take care of in the starting
+point in in a in a in the first 100 200
+1,000 uh patients if you can if you can
+limit it within that limit then you are
+safe you can survive but if it goes out
+of the hand if the significant mass is
+getting generated in terms of number of
+patients at the starting point then it
+will breach a epidemic point of view so
+something like that is this particular
+model where pass told that that let's
+say the accumulation the extra sales
+ift if the total sales possible is one
+that 100% then the percentage sales
+happening at time period T will actually
+depend on two things there is
+some
+innovators P innovators and then there
+are Q adopters so p is called
+coefficient of innovation
+and Q is called coefficient of adoption
+so some guys who are innovators so there
+will be all some people who will
+actually who who will actually be there
+in a in a mass in a huge mass who will
+be uh coming into coming in touch with
+this particular technology and by let a
+p percentage of the overall population
+are innovators what is the innovators
+mean innovators means whenever they come
+in contact with a particular
+technology they purchases the technology
+or whenever they come in contact with a
+particular virus they gets affected by
+the virus whenever they C comes contact
+with a particular let's say viral
+message they share the viral message so
+these are the guys who are innovators so
+at time period
+T how many persons are left at time
+period t f persons F the small f persons
+are actually who are going to adopt this
+particular product at time period T fair
+enough
+then if the t is very small then Capital
+ft is
+basically summation 0 to T or summation
+or integration
+ftdt or it is the in other words in in
+normal language it is the total
+cumulative number of people cumulative
+sales that up to time T So up to time t
+total sales that has happened or total
+number of people who has got adopted is
+actually told by Capital FD now if
+capital F number of people has already
+bought this particular product up to
+time period T then how many people are
+left assuming the total is one 1 minus
+if 50 people are
+left this many people are left and out
+of this many people p percentage P
+proportion of people will
+actually come in contact and purchase
+each every time per so P into 1 minus
+ft this many people purchases at this
+time period adopts on their own now the
+rest of the people does not adopt on
+their own they adopt based on whether
+other peoples have adopted or not so
+they actually are friends of the already
+people who have adopted so what happens
+is this capital F people who have
+already adopted they go and talk with
+others the the word of mouth and because
+of this word of mouth there are some
+people gets affected how many which
+people are there Q into ft this
+proportion number of people means the
+more
+the adoption happens the more the
+adoption happens the more is the chances
+of w of
+mouth no so if more number of people
+have actually experienced the product
+then the word of mouth will happen more
+so this is the overall Word of Mouth
+this part is the overall Word of Mouth
+now this proportion of people come from
+where the same the rest of the guys they
+will come from the rest of the people no
+they will not come from somewhere else
+so
+this is my total rest of the people this
+is my total rest of the people now out
+of this rest of the people p proportion
+comes on their own and Q into FD
+proportion Comes By Word of Mouth they
+do not come on their own they come by
+word of mouth so as F goes up as already
+accumulated cells goes up as more
+adoption number of people who have
+already adopted let's say
+WhatsApp WhatsApp how many people will
+will actually adopt so let's say today
+is
+2020 and there will be how many people
+will adopt in let's say February 2020
+how many people will adopt so let's say
+if there are uh around I do not know 10
+million or 100 million customers
+possible who have internet access
+they're possible 100 million customers
+and out of them have 50 million has
+already adopted and the rest is 50
+million so as this rest of 50 million is
+higher the chances of adoption is higher
+as this shrinks this rest of 50 million
+shrinks the number of people who will
+adopt at a time period will also shrink
+If instead of 50 million if it was 5
+million the rest of the people if by
+chance instead of 50 million if it was 5
+million then the number of people who
+will adopt in February 2020 will also be
+smaller in the second case so how many
+people will adopt in the in the current
+time period will depend on how many
+people is left aside till now who have
+not adopted till now so that is this
+part this part is
+that and how many people will adopt in
+the current time period will depend on
+some amount which which is actually the
+innovators who who depend on nobody
+which is the p and some amount which
+depends on the already adopted pupil if
+the already adopted pupil is 25
+million versus the already adopted
+people is 5
+million then the 25 million guy will
+have a higher Word of Mouth than the 5
+million guy so that part is actually
+taken care of this point where we are
+talking about the imitation part so this
+is the p is called coefficient of
+innovation coefficient of
+innovation and this Q is called
+coefficient
+of
+imitation so and these two has huge
+meaning so by by by saying that what I'm
+trying to say is that the currently
+the uh I would say just one
+minute so currently the the what is what
+is the function then the function is
+Ft by 1us Capital ft this is actually
+the function of Bas diffusion model is p
++ Q of capital ft okay now if you
+actually try to solve this is a
+differential equation and if you try to
+solve this and what is what is sales at
+time period t
+if total number of market share is M the
+total market number of Revenue that you
+create M into small ft is the total
+sales that can happen at time period T
+and the functional formula for this is
+if you solve that you will find m p + Q
+² by P this is the part into e to the
+power minus p+ plus QT and this function
+I do not remember I'm just writing it
+from a note that I have so it is
+difficult to remember one plus you can
+just Google it up e minus p +
+Q T squ of that so you can just Google
+it up I'm not saying that you have to so
+but I have actually copied I've kept a
+note I have written it there this is the
+function that is there so so this p and
+Q in general it's a combersome formula
+it it has not no purpose but there are
+some things where it helps so this is
+the sales function so if we will use
+this particular sales function later so
+we have to remember this this is the
+sales function do not remember this we
+have to note it down so that we can use
+it later that is number one what extra
+so if will see that there is a pick
+point when the celsus pick that Pi sales
+point is called the function is Ln Q log
+of Q minus Ln P log of P by P + q and at
+this time period the number of products
+that are sold so uh
+if T is basically 1X 4 q and P + Q ² so
+you will see that at the highest time
+period when the the the more is the
+Innovation and imitation the higher you
+will reach and the more is the imitation
+in comparison to Innovation the it will
+come down so that is something that we
+get and if I want to find out the
+cumulative cells if I uh try to find out
+the cumulative CS that was a individual
+cells this was individual CS if I try to
+find out the cumulative cells the
+formula is so ft the formula is
+basically and S cumulative cells CST is
+nothing but M into ft Capital ft and
+capital ft's formula is basically 1 - e
+^ p +
+QT divided by 1 + Q by p e to the power
+minus p + QT so something like that is
+the formula and we'll use this formulas
+to estimate the uh effect of the the the
+the effect of innovation and imitation
+in case of a technology product so how
+do I do that so let's say I have a data
+set simple data set this is the data set
+that various times and you will see that
+100 is the maximum possible uh
+achieveable sales and I have 12% of the
+maximum possible has been achieved in
+2001 177% in 2002 is cumulative 20% is
+uh 3 24% in 4 and etc etc that is the
+value that I got now let's say if I say
+that okay the cumulative value p is one
+and Q is also one then what is the
+cumulative value the cumulative so this
+is my predicted the predicted cumulative
+value is the formula is written here 1
+minus so is equal to just check what I'm
+writing 1
+minus uh exponential of what exponential
+of
+something what will I write in this
+something in this something I will
+write something into the T the t is this
+and what is this this is p+ Q so
+this plus this and H2 and H3 I have to I
+have to put a
+F4 so carefully see what did I write the
+the equations I'm just writing the
+equation of the the this equation
+basically I'm writing this equation
+properly so you have to find out that
+whether I'm writing correctly and then
+divided
+by 1
+plus what is here an exponential of
+something here what is here I will write
+Q by P so Q by P means this divided by
+H2 H2 is and I will put a F4 signs here
+F4 here and F4 here and exponential
+whatever I wrote inside this one will
+come up here again so the same p+ Q into
+t I will put it here and then put a
+negative sign in front of it so if I
+just uh run this I think I have wrote
+this one will be negative here I think I
+have not run it correctly so this is
+something is the percentage so this
+should be if I'm not wrong this should
+be minus also just check I have forgot
+so so this is something that is uh that
+is the formula that we get and if I try
+to uh if I now try to so this is
+something and then this is in proportion
+time so this into 100 is the maximum
+possible thing so this is what I'm
+getting say 76 to 100 I will reduce it a
+little bit let's say that this is 0.5
+and this is also 0. five now if I just
+try to plot it you will see that if I
+try to plot this particular curve this
+curve comes up to be as almost a a
+scurve that I just told you let's see if
+I if we further reduce it let's say 0.
+25 and 0.5 then and then try to plot it
+uh it comes up to be S curve so simple
+goodl looking S S curve but these values
+and these values are different because
+the actual PQ value and the the one that
+I started with will be different so how
+much is the error the error is basically
+nothing but the 12 minus this Square so
+similar to previous one I am getting my
+a ER Square so I can say square error s
+q e r and then what is rmsc RMS is
+nothing but uh square root of average of
+this particular
+column and I have to somehow minimize
+this by changing word by changing p and
+Q that is the fun that I do not know and
+P and Q now remember p and Q has to be
+positive it cannot be negative I cannot
+have a uh negative proportion so I will
+solve this and it gives me okay so p is
+zero P cannot be zero as well so that is
+something that I have to also check
+so sorry I forgot that so I have to
+check that it cannot be zero
+so solve and add that okay these guys
+has to be greater than equal to zero add
+okay uh so now if I have this one as my
+constraint now if I try to
+solve oh it's still coming up to be zero
+just one minute I have done something
+wrong so it might be the case that okay
+p uh P cannot be zero because if p is
+zero then this this one comes to be
+infinite uh so what did I do okay I
+wrote greater than equal to that is
+something that I did did wrong so this
+not greater than equal to change it and
+make it okay so greater than equal to
+some very small value problem
+01 okay now solve it okay so I have to
+change
+255 and in the solver I change it to 01
+solve it and now I am getting some value
+fair enough so this the predicted the
+the actual and I'm RM is much lower and
+these are the these are the cases that I
+I'm getting so initially I'm not getting
+good results but as I go ahead I getting
+good pretty much very close 89 90 87 81
+and so on the primary two three values
+are not very good so this is the table
+so if I just try to plot these two
+curves see these are very close curves
+actually what I'm getting and and and
+that that is how now if I know that okay
+if I have to know that at what point I
+will reach 99 percentage when I will
+over more or less get everything I will
+just simply uh use this one and probably
+drag it up probably up to 65 F time
+period I do not know so 1213 and then I
+will drag it up up to 65 time period And
+if I just double click on this it will
+give me okay so you are reaching 99 at
+21st time period so another another
+probably uh eight time periods and you
+will reach your maximum possible thing
+now why this is important why will I use
+it now if by chance I know that my PQ is
+like this at this point of time at 32
+then I will know that at what point I
+will reach the maturity and if I know
+that at what time period I will reach
+the maturity in how many days I will
+reach the maturity I can pre-plan if you
+remember like iPhone 1 and I iPhone 1
+iPhone 2 so
+they keep on innovating so that they try
+to create a curve sales curve which
+looks like this so their PLC curve is
+like this it goes up reaches the
+maturity and then another curve comes up
+from here itself another C comes up and
+goes so they do not let it come down
+they come up with a new newer newer
+products and Etc so this is something
+that is important if I when I standing
+here if I know that okay I am reaching
+maturity or not I at all if I'm reaching
+maturity or not then this particular
+thing is okay now you will also see that
+this P if by chance if the P value is
+very low by chance if the P value is
+let's say I'm just giving an example by
+just this P value is
+01 then how does the curve look like
+just try to plot this curve when the P
+value is very low so the P value is very
+low it will reach it initially it will
+be absolutely zero nobody will buy it
+initially so if nobody buys it and then
+even only after 30 months or 30 years
+somebody buys it is a yearly data so 30
+years somebody buys it then actually it
+fails it it it will fail into three so
+that is something that is very important
+to understand that your P has to be
+higher so P has to be at least 02 to get
+something to get to reach up to a 10
+10th level or something like that so
+that percentage should be there in your
+P which is the coefficient of innovation
+and then coefficient of option can be
+something that is also very important
+but this is something that is very
+important if it is lower then your your
+product does not reach the maturity
+level it will actually die after second
+time period third time period at Max 10
+time period it will die so that is
+something that will keep into account so
+that is all for uh sales fusting we call
+it buz diffusion model and later point
+of time people have actually included
+much other things so for example now I
+have some error I can also find out how
+this error which is not related to
+diffusion which is related to something
+else so I can find out a predictive
+model but this error is predicted by the
+price and sales and advertisement
+expenditure and Etc so how much price I
+have given on that particular month uh
+if or a particular year if the price on
+that particular years was higher the
+demand will be come coming down so again
+all the rest of the part which is
+non-time series part can be explained by
+just putting a regression equation with
+this error here it is squared error I
+have to square root it up so with the
+error component and all other X
+variables that you have you try to
+create a regression equation so that is
+all we have about uh forecasting we'll
+go on and meet you in the next week uh
+and we'll do how to use this forecasting
+uh so how to use this demand function in
+various pricing problems we'll talk
+about that in week five thank you very
+much for being with me

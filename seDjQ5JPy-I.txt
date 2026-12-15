@@ -1,0 +1,511 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is week two that
+is going on and this is the session two
+which will be a smaller session that the
+other uh other sessions that we have
+taken and here we are discussing about
+what consumers want want and this is Dr
+shagi from V karur who is taking this
+session so what consumers want I
+discussed about how you can use consumer
+review data what where consumer Express
+themselves out in in actually finding
+out what they are asking for but there
+is another method which you can also use
+which is called conjoint analysis the
+major goal is to identify what consumers
+want as usual and we actually what we do
+is we break options available into a
+combination of multiple attributes we
+make sure that it is a combination of
+multiple attributes and find out how
+customers value those attributes so each
+of the offering that we have we break it
+down and then see that each particular
+Parts how customers are valuing those
+attributes and find out then a
+combination of those attributes and
+consumer combination of the valuations
+of the consumers as well to create the
+overall solution so we will come to that
+this is all textual things but we'll
+come to that what exactly this
+mean
+so the very basic thing that a customer
+want to do is to get the maximum
+consumer surplus he wants to maximize
+his consumer surplus so these are
+economics microeconomics 101 where he
+gets certain utility or value from an
+offering when he purchase that and when
+he purchase that he also p a price so
+utility in the monetary term minus price
+is something is probably the net
+consumer surplus that he is getting so
+so value minus price so he wants to
+maximize that as simple as that now to
+create value for the customer you have
+to increase your cost the more value you
+will create the more cost the C company
+will
+incur on the other hand you cannot
+charge more price so if if you want to
+make the customers happy if you want
+that value minus price to be high either
+you can increase value or you can
+decrease price but the problem with
+decreasing price a lot is that price
+affects your profit function your profit
+function is demand which is a function
+of price into price Minus cost now if
+your price is very high your demand will
+come down so you cannot keep the price
+very high on the other hand if you
+increase your value your cost will go up
+so your price has to be higher than your
+cost so then there is a dilemma that we
+have as a customer so do I increase
+value do I increase price what do I do
+if I increase value then cost will go up
+if I increase cost then price will go up
+if I increase price then demand will
+come down and I do not know whether the
+profit maximizes or not so I have to
+find out a best solution which will give
+customers the highest value at my lowest
+cost and I can sell it at the right
+price not the highest price not the
+lowest price but the right price so this
+is something this all this combination
+of information becomes difficult to find
+to to be able to find out in other
+options quantitative techniques
+available so what are the techniques
+available we'll discuss about that first
+so what are the various ways in which I
+find out what customer values so that
+value minus price that value is a
+function of what and then based on that
+I can also find out what is the
+willingness to pay how much is the right
+price when I say that right price what
+is that right price and I can also find
+out that whether I can give that
+particular product at that particular
+price or not so whether the cost is
+reasonable or not something like
+that so the demand side of the story
+that means to try to find out that value
+as a function of what comes from market
+research so we actually market research
+is something where we actually go to the
+customers and ask various questions and
+there are various ways of asking those
+questions you can ask in a qualitative
+way you can do a focus group discussion
+and people can discuss about what they
+want what they don't want what they like
+what they dislike you can capture their
+talking and then you can do a text
+analysis or content analysis on whatever
+they are saying probably a little bit of
+emotional analysis is tone analysis also
+to find out whether there is some kind
+of emotions that are coming out of their
+verbal communication that is one way
+there can be other ways you can go to
+the review website and find out the text
+and Etc but these are all qualitative
+techniques now in a quantitive technique
+you can do certain kind of regression
+that we dis discussed in the last class
+but still there can be options as I told
+there can be options which is not even
+there in the market customers have not
+experienced them so customers have not
+reviewed about them and you do not have
+information about them so what to do at
+those kind of cases so market research
+will also have its own classical market
+research will also have its own uh I
+would say limitation in finding out the
+demand s Side Story that means value is
+a function of what that kind of the
+story so then you have to in whatever
+way you have to find out the combination
+what is needed what combination of
+various attributes that is needed and
+then the next question is whether it can
+be delivered by you or not that is the
+third question so the major problem
+comes in the first question itself that
+how to do the market research to find
+out value as a function of
+one now if I try to break a product I
+told that we generally break a product
+or an offering into multiple attributes
+and we see that the offering is a
+combination of multiple attributes
+available
+so just close your eyes I have given an
+example of uh let's say uh a laptop a
+laptop when you you generally what you
+do is you close your eyes or probably
+you ask 10 people and say ask them that
+what is something that they consider
+when they go and buy a laptop for
+example the variables that you consider
+and uh might be depending on your
+physical structure for example I
+remember I had a uh friend very close
+friend but who was whose height was
+short and he was a woman uh see in this
+case she was a woman so she didn't like
+a product which was Heavy because
+something that is heavy will actually
+affect her back and there will be back
+ache and Etc so the so so her preference
+was something which is not heavy so the
+weight of the of a laptop becomes an
+important variable for certain kind of
+people
+then for other people some other
+variables are important and you have to
+find out from a qualitative study that
+which of these variables are important
+for example here I have listed down that
+let's say brand the processor the ram
+the Ram size I would say the monitor uh
+size again the price some for some
+people probably the storage is also
+important for some other people probably
+let's say the uh whether whe the certain
+kind of graphics card is there is also
+important and Etc so there can be so
+many aspects as I told the height is the
+weight is also important for some people
+for a laptop so all of these things are
+important and these are certain levels
+or values or I would say the exact uh
+exact uh values of various features that
+has been listed so I can think a laptop
+as a combination of something which does
+uh a little bit of processing where the
+processor is for G gz the ram is of 1 GB
+and then it has uh 21 in of uh Monitor
+and so monitor uh if if I'm talking
+about monitor then it's a PC not a uh
+not a laptop but you can have screens of
+16 in or something like that 14 in ETC
+and the price is that and the brand name
+is that all of this combines and creates
+a PC or a laptop you can think about
+something else for example you let's say
+talking about a mobile phone a
+smartphone phone what are the various
+aspects that you think is important for
+a smartphone so let's say if I just list
+it down for you for me I'm talking about
+me and you can check about others so for
+me the first important thing that comes
+up is that let's say um whether what
+kind of Android version it
+is or whether it is Android or not the
+first thing and whether and if it is
+Android how what is the Android version
+and then probably the price is something
+that is very important for me and then
+the size the screen size if it is very
+big then I it will not fit in my pocket
+if it is very small then I cannot write
+on it so Size Matters the something like
+that and then let's say the make that
+means the the the the brand is something
+that is also important for me and then
+probably the the very important factor
+is probably the
+camera and whether camera is then also
+rear camera and front camera so it can
+be two other other two different
+categories also two different aspects so
+camera front and Camera rear all of
+these things are important so there are
+six aspects so you can chalk it down and
+you can chalk it down for other guys
+also and find out the five to six
+factors or features which are mostly
+told by most of the
+people so that is a qualitative part of
+the
+study then
+comes so so why I cannot just ask the
+direct questions I can ask that okay so
+if you have told that brand is important
+or let's say you have told is processor
+speed is important or let's say the the
+the size of the mobile phone is
+important screen size why can't you just
+directly ask these questions that which
+one do you like okay let's say Samsung
+and how much is the process say how much
+screen size do you like okay up to 4 in
+and let's say you ask me that which
+particular Android version you like okay
+lollipop or
+KitKat or some something which is more
+uh more latest I would say latest that's
+all and how much uh storage capacity do
+you like okay 64 GB as much as possible
+more than 64 GB at least what is the Ram
+size okay more than 4 GB at least or
+something like that and then I you ask
+me uh let's say what is the price less
+than 20,000 or 40 30,000 rupees so when
+I say this thing these are all vague
+answers this is not concrete answers it
+does not say that okay if instead of
+40,000 if I give it in 20,000 how much
+is your willingness to buy it or if mean
+exactly what percentage it will increase
+or if I say that okay if I give a
+combination of your non-preferred brand
+with your preferred uh Ram size will you
+be more interested to buy that versus
+your preferred brand and non-preferred
+brand size so how those things actually
+uh interact with each other I have no
+idea when I ask those things so often
+these answers is Trivial and
+unenlightening you do not get any new
+information any good information out of
+this method another method another
+problem so let's say I want to know that
+which of the features are important
+which features not the feature level but
+which feature is more important whether
+brand is more important or processor is
+more important or Ram is more important
+so you go and ask in in most of the
+cases when we go to the survey we ask in
+a 1 to 7 point scale one means least
+important seven means most important you
+give them a rating or sometimes we ask
+them to rank I ask person a to rank
+person B to rank and we find out the
+average of those ranks the lower the
+average the better or the higher the
+ranking the better
+now let's say you get a result like this
+I've written it in in text you will get
+a bar chart so processor is 6.2 uh the
+brand is 6.2 5.8 Ram is 5.9 and so on
+but the key question comes up is so what
+so what then if I get this kind of a
+thing what will I do after that there's
+no actionable so if I know that Ram is
+more important than processor where the
+difference is 0.1 I know that okay I
+will focus on RAM then processor but how
+much will I make the ram probably 32 GB
+or or 64 GB or 28 GB or how much how
+much is how much importance I should
+focus on I do not know so all of these
+things canot be answered by the
+classical market research methods that
+we generally use and that is what the
+conjoint analysis comes up conjoin the
+dictionary term is joined together or
+combined and the marketer catch phrase
+is features considered jointly so this
+is something that is very important
+features considered so considered comes
+from their con comes and jointly from
+their joint comes it started around
+early 1970s is why this conj analysis
+earlier started and what are the
+applications the applications are
+learning more about your potential
+customer segments you want to know you
+want to break the customers what they
+are like what they dislike something
+like that it can be heavily used in new
+product development it can be also used
+in if you introduce a new product what
+will be the market share and you will
+you can also find out the optimal
+positioning of the products and I will
+actually show you in a case study what
+are the various things that you can do
+with Conant
+analysis what are the steps the first
+step is obviously which product you want
+to do the conjoint analysis
+on then once you know the product you
+have to decide that what are the
+attributes what are are the various
+features and what are the levels of
+those features based on which you will
+create the combinations so you will
+create combinations in the third step
+and then show the combinations to the
+customers your sample it's a market
+research method so there will be samples
+uh so you will go and ask them and they
+will give either rating or ranking some
+way of giving their preference to those
+combinations now you collect those
+preference data analy uh do your
+analysis and then from that anal you can
+create lots of different kind of
+interpretations as I told the usage are
+of different places so you can do lots
+of different kind of interpretations and
+we'll talk about that one by
+one now the first step is first you
+decide the product and service in this
+case probably let's say the product
+is laptop and when you are doing with
+with laptop you have to find out what
+are the attributes now choosing the
+attributes and choosing the attribute
+levels are also very important here how
+so let's say I want to choose the
+attributes that the first thing so I
+have to choose such attributes which are
+independent to each other you cannot
+choose attributes which are dependent
+with each other for example let's say
+the weight and the screen size and the
+probably the size of the particular
+laptop the the 21 in or 40 in are
+related so you cannot say that okay I
+will I will give a 21 or or let's say 16
+in which is very least weight that kind
+of combination might not have a meaning
+so you might either take the screen size
+or take the or if you are saying if you
+at all are saying that okay the the the
+width I would say the screen width and
+the weight are different they are not
+related you have to also talk about the
+thickness of that particular laptop so
+whether it is very uh thin or very thick
+or something like that so then then it
+is different but for a general kind of
+laptop which are in a range of let's say
+around 30,000 up to 30,000 there might
+be very high correlation between the
+size and the weight so then if we they
+are very highly
+correlated or if it is a categorical
+data you can use Kar uh Kar test to
+check the their relationships if they're
+in not independent as simple as that you
+cannot take that so you should take
+those attributes which are independent
+to each other that is number one number
+two is you have to choose those
+attributes which is varing level so you
+choose an attributes which has no no
+variety let's say you are talking about
+smartphones and most of the smartphones
+let's say are let's say Android and and
+so let's say Android and then Mac okay
+or so so so if the processor the the the
+o the O system operation operating
+system is not different there not
+multiple levels available for example if
+the brand name is Apple you only have
+mac you do not have windows so you
+cannot create a combination which is
+Apple and then so in that case either
+you choose the brand name or you choose
+the operator the OS name and because
+those kind of combinations becomes
+difficult so you have to make sure that
+there are varying levels are available
+and levels are unambiguous and levels
+are mutually exclusive what is mutually
+exclusive that means that let's say 50
+GB and one TB should not so if it is
+50gb then it is not 1tb if it is 1tb it
+is not 50gb it cannot be something which
+is which can be both actually there
+canot be an option which can be both for
+example let's say I cannot say that I
+have uh the three levels of color is
+let's say uh red pink and red and pink
+both or red and middle of red and pink
+then you that red and pink has to be a
+different from red and pink so it cannot
+be a m it cannot be a combination of two
+or both can happen this kind of things
+might should not be there so all your
+levels should be mutually exclusive
+either option A or option b or option C
+this either of these three things should
+happen and then comes the levels of the
+brand which has to be unambiguous so you
+cannot say popular and unpopular what is
+popular for one guy might be unpopular
+for another sample so you have to give
+the name you have to say HP Lenovo or D
+you cannot say popular unpopular you
+cannot say high medium low because what
+is high for you what is high for me
+might be different so you have to give
+exact unambiguous concrete levels for
+each of the attributes once you do that
+you create combinations now it is very
+tempting for the custo for the people
+that to create lots of use lots of
+attributes and lots of attribute levels
+so just see if you use three attributes
+and each of the attribute has three
+levels like this you will have 27
+combinations 3 into 3 into three so the
+more attributes you check and more
+attribute levels you take the more
+number of combinations you get it's good
+to have lots of combinations but then
+analyzing them becomes very difficult
+you have to collect lots of data to
+analyze that so that's why we say that
+up to 3 to five levels up to three to
+five attributes not more than that and
+make sure that the number of attribute
+levels are more or less balanced so each
+attribute should have similar number of
+levels uh brand has six levels and let's
+say Ram has two levels that is not
+something that is
+good now I have just listed down nine of
+them and there are 18 other combinations
+so you have to also see that the
+combinations are meaningful as I told in
+the last uh discussion that apple and
+uh Windows OS is not a meaningful
+combination that is not available Apple
+brand and windows OS so you have to make
+sure that the combinations that you are
+creating out of those attributes and
+attribute levels are also meaningful so
+here for space constraint I cannot could
+not list down all the 27 combinations
+but there are total 27 combinations that
+gets created now the next job is to show
+them and collect data there are three
+methods one is ranking based one is
+rating based and another third is Choice
+based and based on which method you are
+choosing the analysis techniques are
+different in the next video we will talk
+about that we'll do a case study and
+we'll see that how this kind of methods
+and corresponding tools statistical
+tools can be used to get F smart so
+we'll stop here for this particular
+session and we'll come back with a case
+study in the next video thank you

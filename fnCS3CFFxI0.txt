@@ -1,0 +1,472 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is week four so
+module four as well we will be talking
+about demand forecasting and pricing in
+this particular module and this is Dr
+shag chat from vinod Gupta School of
+Management I who will be taking this
+course so till now we have discussed
+about what consumers want and what kind
+of uh how I can break them into multiple
+groups and Etc in this particular course
+we will try to focus in this particular
+uh module we will try to focus on uh
+what are the how I can know that okay so
+if I know what customers want and I can
+have an offering for uh for meeting that
+particular de demand of the customer or
+need of the customer how much demand
+will be getting generated so demand
+focusing or sales focusing is something
+that is the part uh uh what that is the
+purpose of this module and also another
+major predictor of sales is basically
+pricing we will also focus on what kind
+of how I can do pricing to actually play
+with demand so in the first session we
+will try to just focus on just assume
+that you know uh the demand function you
+know how price impacts demand and we
+will see that what kind of how I can
+optimal uh I can find out the optimal
+pricing uh which can lead to the highest
+demand or if not the highest demand the
+maximum profit so this is something that
+will be the major Focus so the first uh
+two three slides will be more focused on
+pricing and then the next videos will be
+more focused on demand forecasting and
+in the next module we'll do Advanced
+pricing as well so basics of pricing
+basics of demand fusting that will be in
+module 4 and module 5 will be on
+Advanced pricing more detailed version
+of pricing so I will come directly to my
+job so I have a
+blank Excel file and I will work on this
+one so we all know from basic basic
+economics that demand is a function of
+price so we can say that okay let's say
+demand is equal to a minus BP where A
+and B are both positive let's say that
+means price increases and demand drops
+so if I have to find out what is the
+maximum and if I consider that my unit
+cost is
+zero then what will I do to maximize my
+profit my profit is basically nothing
+but price into demand because unit cost
+is zero so no there is not no cost
+involved so that means price into a
+minus BP something like that and what we
+do is we try to find out at what case
+the Del profit d p is equal to Zer and
+also Del Square profit D p² is negative
+that is where you find out the Maxima so
+so this is from economics 101 basic
+economics we can know that so this is
+why profit maximizes so to check that
+whether that point is a Maxima or a
+Minima we have to do a double
+differentiation and that double
+differentiation has to be negative now
+not always the profit function is so
+simply given not always it will be
+linear when it is linear it is easy to
+solve I can find out a close form
+solution when it is not linear or when
+it is some some other uh different
+different uh I would say type it is it
+gets difficult to find out what is my
+optimal price so we'll use analytics to
+find out what is my optimal price so
+let's say to start with let's say I have
+a product which
+has I have a product which has different
+kinds of Demands for different kinds of
+prices for let's say here the price is
+1,000 and when the price is 100 the
+demand is 1,000 and when the price is
+510 the demand is 900 so the first job
+is to find out that so the this kind of
+data will be there the price and the
+demand and first job is to find out what
+is the relationship between two so I
+will quickly try to find out a linear
+plot between two because I have only two
+this things so I will try to find out a
+basically I will try to find out a XY
+scatter plot let me find out a XY
+scatter plot okay so it looks like
+this and if I just add a trend line so
+add trend line and when I Trad a line
+display equation on chart if I do this
+it is giving me the equation is actually
+minus 10 x you see it is written here -
+10 x + 2,000 so 2,000 - 10 x is the
+formula for this particular point so I
+can say that if the price is let's say
+50 then the demand will be
+2,000 minus
+10 into this and what will be my if the
+unit cost is zero what will be my
+overall revenue or profit in this case
+if the unit cost is zero remember the
+unit cost is zero then it is nothing but
+demand into price fair enough now I have
+to all what I have to do is I have to
+maximize my my profit by changing my
+price so what do I do I just see that
+whether there is a solver so there is no
+solver solver here if there is no solver
+here you have to go to
+file
+options
+addins files option addins and see at
+the bottom there is a Excel adding kind
+of thing so you have to press on go
+check solar we may also use analysis
+tool pack at a later point of time so
+check that also and press
+okay and you will if you just press okay
+you will get this solver button here so
+we are fine solver button is here so I
+will click on the solver button and what
+do I set my set objective function is
+this particular cell F4 F4 is my
+objective function objective cell which
+I'm trying to
+maximize and I will actually by changing
+with cell by changing the Cale called
+price I'm changing the price cell and
+price make unconstraint variables non-
+negative now price is my only uncon
+independent variable which can change
+I'm making it non- negative that means
+the lowest possible value of price can
+be zero it can be higher than that so if
+I now try to solve using GG nonlinear
+that is where we'll start and we'll see
+that for other things if there are other
+options available which one we can use
+right now GG nonlinear solve and it is
+saying that okay I found a solution so
+okay keep that solution and it is saying
+the optimal price should be 100 the
+demand at that time will be 10 1,000 so
+this is my actual optimal solution so
+this is something that we'll get and I
+will just name that uh as let's say
+linear Feit something like that so that
+is something that is the first job so if
+I have a linear function this is how you
+have to solve not always you will have a
+linear function not always all uh demand
+functions will be linear there can be
+nonlinear demand functions also so what
+I write is price and demand and let's
+say I have certain nonlinear 1.5 and
+then two and 2.5 and correspondingly I
+have let's say 60 51 and 20 some demand
+and I know also that my unit cost is
+something let's say6 I'm not sure 6
+let's say if this is something that has
+been given to me what will I do
+again as usual I have to plot uh
+nonlinear so this is not linear you will
+see that this thing is not linear so I
+will first plot a scatter plot so insert
+XY scatter plot and this curve and you
+will see that it is exactly not linear
+so if I just add a trend
+line the linear trend line will look
+like this there lots of options let's
+say I use logic it does not look good I
+might use power it does not look good
+polinomial okay polinomial looks good
+and display equation on chart so the
+equation is basically - 44 x² + 136 x
+minus 45 so that is my equation so I
+will remember this probably I will put
+it here so now if my price was by chance
+uh let's say the price was by chance uh
+2 rupees or or let's say 2.2 rupees then
+corresponding demand will be how much
+the corresponding demand will be - 44
+into this
+squar + 136 into this
+FS2 minus 45 that will be my demand so
+this is my demand the demand is coming
+to be
+41.24 fair enough and my unit cost if if
+you remember the unit cost has been
+given as 6 then my my my profit will be
+basically demand into price minus unit
+cost so this minus 0.6 let's I make it
+hardcoded 0.6 so that is my profit so
+now what is my job as simple to before I
+have to maximize profit so maximize F4
+by changing what tell me by changing one
+changing F2 very good so I will go to
+data as usual so I can probably now
+delete this one I will go to
+data solver okay I want to set objective
+function here F4 maximize this by
+changing price and this will be
+unconstraint solve it and it give me a
+solution so very close to 2 1.
+9745 and Etc my solution and your
+solution might be a little bit different
+depending on the uh the software that
+you're using or or the computer that
+you're using the processor speed and etc
+etc the various factors but probably it
+will be pretty close the values will be
+pretty close so here this is how I solve
+and if I if we use some other if you use
+R for algorithm purpose for for solving
+this kind of optimization this will be
+come further closer so this I am naming
+as
+nonlinear feet so that is also one way
+so in all you have to do in that case
+that if you pance of demand and bance of
+price you have to find out how this
+demand and price and related and if you
+are able to find out how this guys are
+related you can actually uh find out the
+optimal price as well at part price you
+should sell this particular product so I
+got linear feed nonlinear feed now there
+are other kind of
+pricing where we call it as as a as a as
+a so so I I forgot the name the of the
+pricing but where we not always actually
+try to maximize the profit for one
+product but we try to maximize the
+profit for a a a combination of products
+for example let's
+say a classic example is probably will
+be the Xerox machine where you know that
+okay so that particular product uh is of
+high cost and probably the price in
+which it is sold is much lower than the
+cost if even if I do a profit
+maximization but what they do actually
+charge you is on the usage and not on
+the capital item so they you charge on
+the on the cutes on the paper make
+business on that uh for a very long
+period of time that was the case and and
+uh they didn't actually charge much for
+the actual machine which is highly
+costly at that initial period of time
+when the productivity the usage the
+number of people who will use is low so
+similar thing is here I will give you a
+examples okay so in the next part we
+will talk about another type of pricing
+which is called let's say why it is a
+two-part kind of a uh so where where you
+actually focus on there's a there's a
+capital item with which you actually
+capture a customer now for that Capital
+item when you try to use that Capital
+item only the only the company's
+products can be used for example example
+let's say for a very long period of time
+you could only use some specific uh ink
+and and and let's say in uh the the
+pages in zerox machine now that is
+something was done to make sure that uh
+the price of the zero machine that they
+used to charge was not actually uh
+probably sometimes it was lower than the
+cost they were making loss there but
+they were making huge profit on the
+usage and how when they were charging on
+the ink or charging on that particular
+uh papers similarly a classic example is
+let's say rors And Blade so often uh the
+the blades are actually of the Reser
+company you cannot use somebody else's
+blade so let's say the demand on price
+of this thing is let's say 10 11 when it
+is like that it is 12 and 10 something
+like this is the demand of the razors
+and correspondingly for each razor sold
+uh how many uh how many blades will be
+sold so how many blades will be sold for
+each laser sold how many blades will be
+sold is let's say 15 and let's say
+profit from each of this thing each
+blade is around $1 now this is the
+situation this is the case that has been
+given to me that there is a demand
+function for the razor and for each
+razor sold I know there are 15 blades
+that will be sold and I can and charge I
+can get I can earn $1 per plate now how
+much should be the price and this is a
+classic case and I will show you
+something here so the first things first
+I will create a plot here XY scatter
+plot I will use this one and then okay
+and then I will include a trend line and
+the trend line is linear display
+equation on the trend line it is 32 - 2x
+that is the trend line so when the
+demand is let's say when the price is
+around say 8 rupees the demand is
+nothing but basically 32 - 2 into 8
+rupees and let's say this is also given
+that the unit cost is also 8 rupees
+let's just assume so then how much is
+the profit the profit is nothing but
+basically demand into price minus unit
+cost so when I charge 8 rupees for
+something which has unit cost also as 8
+rupees I get profit as zero but this is
+not closed here I also get some amount
+of money from the blades for each of
+these 16 demand I get 15 reserve for
+each of them and how much money for them
+$1 so this is my profit now easy thing I
+have to maximize this by changing this
+so I go to data I will solver maximize
+C10 by by changing C8 and solve the
+moment I solve it I get 4.5 as my
+optimal price now carefully see what
+this mean 4.5 is the price that you are
+charging for each razor the unit cost of
+Reser is 8 rupees $8 so you are actually
+charging less than the unit cost you are
+making a loss on
+every razors sold but you are making
+money how because every razor sold will
+also give 15 blades and each of those 15
+blades give me one rup $1 so that is why
+you are making profit so you are making
+sure that I will charge in such a way as
+that I have enough razor sold so that I
+can make quite a bit of money from the
+blades also so this is uh the type of
+pricing which is let's say which which
+is which is different from the previous
+one we call it two-part TR actually and
+then come
+let's say what till now uh we have
+considered that our uh unit cost will be
+fixed so I have all over so what if the
+unit cost is also variable why the unit
+cost will be variable sometimes the it
+is a it is a make to order that means
+you get the order first and then you
+produce so if you get the order first
+based on your marketing initiatives you
+got got the order and then you prod
+produce that means that if the marketing
+initiative is such that the order volume
+is high your unit cost will come down
+due to economies of scale so the so so
+the marketing expenditure this price
+whatever you're doing if this price
+impacts demand and you are saying that
+this demand will impact unit cost then
+the profit function will be different
+and you have to think about that so I am
+writing something where price
+historically price demand and unit cost
+has been listed so what is the price uh
+the prices are actually let's say 1 1.3
+1.5 1.7 and
+1.9 these are the prices that has been
+given to me and what is the demand the
+demand is let's say 40
+38 and then 35
+and let's say 25 and 18 something like
+that the demand is given and what is the
+unit cost the unit cost is 6 and then
+0.9 as the de demand goes down the unit
+cost goes up so 1.1 1.4 and 1.6 so this
+is my this is the data that has been
+given that's all now what simple
+whatever we have done before I am
+inserting a XY scatter plot first here
+my XY sorry I will insert a XY scatter
+plot for these two first so XY scatter
+plot and this is how it looks like XY
+scatter plot I will include a trend line
+and the trend line should be it should
+it is going down so polinomial fair
+enough polinomial looks good actually
+should I increase the power no I I am
+okay with this and display equation is
+this is what is important so the
+equation for demand is basically like
+this so if the price is by chance if I
+price it as uh let's say 1.5 rupees
+corresponding demand will be basically
+minus
+31033 into prices
+squar okay plus 64
+678 into
+Price Plus
+6479 so this is my demand that I will
+get and what is the
+price what is the unit cost the unit
+cost is this thing so I will insert
+another XY now unit cost will depend on
+the demand because the more the more you
+make the less is the unit cost so as
+production increases you unit cost Goes
+Down And if I add a trend line and again
+I use a
+polinomial uh let's say I'm not sure a
+polinomial works well display equation
+chart this is the equation that I get
+what is the unit cost unit cost will be
+a function of demand so unit cost will
+be basically
+minus
+0.0018 into square of my
+demand plus 0.0
+639 into
+demand plus
+1.3 fair enough that is my unit cost so
+now what will be my profit then my
+profit is nothing but demand multiplied
+by Price minus unit cost okay so that is
+my profit so this is my profit now C
+demand is dependent on price and unit
+cost is dependent on demand that means
+the only guy who is actually floating
+around is the price so I have to
+optimize maximize my
+profit by changing price and price has
+to be non- negative solve got a solution
+and is saying the price should be 1.22
+so here it's a little bit of more
+mixture
+the unit cost is also dependent on your
+price through demand so that is
+something that is interesting now the
+last thing that I will talk about is the
+basics of bundling so actually we will
+we discuss on this thing in the next
+Slide the basics of bundling probably
+we'll take a small video on Basics on
+bundling and then we'll go ahead with
+demand forecasting uh if here we are all
+doing it through Excel the demand curves
+and Etc but how to actually forecast if
+you do not have an Excel and if you have
+a huge data how to find out the demand
+curve is something that is important so
+in the next videos we will actually
+discuss about that in this module so
+thank you very much for being with me in
+this particular module and I will see
+you in the next video thank you

@@ -1,0 +1,401 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chatari
+from vti Kapur who is taking this course
+we are in week seven session two and we
+are discussing about recommendation
+engine and Retail analytics we are
+discussing specifically about collabor
+filtering and I have discussed quite a
+lot uh in the last video but I will
+continue from there so here we'll talk
+about user based and then item based
+collaborative filtering these are the
+two things we will discuss in details so
+the approach is that it's similar you
+have to find out a similarity Matrix
+between the customers so previously I
+talked about rating based in the rating
+based we create the similarity based on
+the the correlation of the ratings
+because ratings are often given in 1 to
+5 point scale and you can find out
+correlations of that on the other hand
+if it is purchase decision based then
+represent so approaches represent a
+customer as a IND dimensional Vector of
+items so there are items and there are
+so what is the dimension of the the
+vector there are n items Vector is
+positive for purchased or positive
+related items and negative for
+negatively purchased or negatively rated
+items so the vector is either 1 Z or 1
+minus one or something like that so one
+means purchased zero means not purchased
+or minus one means not purchased or
+something like that and then we find out
+cosign Matrix between the customers so
+similarity Matrix is cosine where I find
+out a cosine Matrix between the
+customers and then generate
+recommendations based on a few customers
+who are most similar so cosine is the
+similarity Matrix I find out if I'm a
+customer and there are 10 other
+customers whom of these customers are
+cosine is smaller the smaller the
+question the closer they are to me and
+if they are closer to me then then then
+what is
+the uh sorry sorry the uh cos Theta is
+cos 0 sin 0 is z cos is one so the
+smaller the smaller the cosine the I
+would say yeah the the closer there so
+generates recommendations based on a few
+customers who are most similar to the
+user so that is something that becomes
+important
+and then uh uh rank each item according
+to the how many similar customers have
+purchased it so this is something that
+we'll follow in our problem also so
+actually it is opposite uh cosine means
+uh the the smaller is the cosine value
+uh cosine means the angle it it actually
+talks about the angle between the two
+vectors and the smaller is that
+particular angle the more similar you
+are and for c0 is one sin 0 is uh 0 cos
+0 is one means specifically the higher
+the cosine value uh the the higher is
+the similarity because that Theta the
+angle is smaller so that is something
+that we will try to deal computationally
+expensive because it if there are M
+number of customers and N number of
+items so you have to create a matrix
+which is M into n sizes and
+dimensionality reduction is that's why
+is an important factor can increase the
+performance but can also the quality of
+recommendation so that is also a problem
+so for very large data set such as 10
+million customers and 1 million items
+the algorithm encounters severe
+performance and scaling issues and
+that's why sometimes you have to do
+batch processing beforehand you cannot
+do it in real time you have to do it
+beforehand on the other hand cluster
+models are different kind of models the
+approach is divide the customer base in
+many segments and treat the task as a
+classification problem so first job is
+to break the customer customers in
+various segments so you do not deal with
+M number of customers you deal with
+small M number of clusters now small m
+is lower than capital M so I within that
+cluster I will not focus on the
+variability of the persons assign the
+user to the segment containing the most
+similar customers fair enough so it's
+like uh like probably the K nearest
+never model uh kin clustering model so
+you you have created a clust clusters
+and then you find a new person whichever
+cluster is most closest to this guy fit
+in fit them to that cluster and uses the
+purchase and ratings of the customers in
+the segment to generate recommendations
+now when I create the recommendation
+calculations I will not focus on other
+clusters customer I will focus on only
+those customer who are in the in the
+same segment and then we'll do the
+calculations cluster models are better
+online scalability and performance
+obviously than collaborative filtering
+because the compare the user to a
+control number of segments what is the
+problem as I told the quality is an
+issue reduce the quality of the
+recommendation when you do
+dimensionality reduction so here this is
+also one type of dimensionality
+reduction but here you are not reducing
+the dimensionality in terms of the
+number of items you are reducing it in
+terms of number of users but that also
+reduces the cost reduces the quality of
+the recommendation that you are giving
+and the recommendations are less
+relevant because the similar customer
+customers that the Clusters find are not
+the similar uh not the most similar
+customers so it might be the case that
+the similar customer that the cluster
+models find are not actually very close
+to each other because the the method
+that this clustering method using to
+create the Clusters and not the purchase
+data so that's why the similarity might
+be different to improve quality it needs
+online segmentation which is almost as
+expensive as finding similar customer
+customers using collaborative filtering
+so in other words Frankly Speaking this
+is more common than
+this what do you do in collaborative
+filtering in a user to user
+collaborative filtering or item to item
+collaborative filtering there are two
+types of collaborative filtering in one
+case you find out the similarity between
+the users and another case similarity
+between the items but in both the cases
+you are recommending some products to
+some users based on this matching so we
+will try to solve both of them in the
+next video so what we do let's say these
+are 17 items so similarity of item I
+with item 17 so let's say you there are
+25 items in total okay and a b c d XY Z
+are basically users and these 25 items
+are there fair enough and then I try to
+find out let's say item number
+17 with so here it is actually 25 is
+missing so these values that you are
+seeing here all these values are
+basically the number of purchases that
+has been made so for now 17 0 5 0 44 444
+etc etc so 17 this particular product
+has been bought by these people now how
+will I know that two items are similar
+if two items are bought by similar type
+of people then they're similar so
+whoever has seen 17 if they have also
+seen 19 then 17 and 19 are similar
+product so that's how if I do a column
+wise calculation so column wise
+correlation Matrix I will get the
+similarity or cosine Matrix let's say I
+will get the similarity of item one with
+item two with item three and so on on
+the other right same thing if I do
+rowwise I will find out how customer a
+and customer B are similar see customer
+a has seen both have not seen one and
+two customer a has seen three customer B
+has seen uh three four times four both
+of them have not seen up to nine
+customer two has seen nothing but four
+five and uh 5 six and N customer a has
+seen so that is a difference so based on
+the purchase data of customer a and
+purchase data of customer B I can find
+out how customer a and customer B are
+similar to each other or dissimilar to
+each other so simp as simple as that if
+you do column wise in this particular
+Matrix if you do column wise you will
+get item to item collaborative filtering
+if you do rowwise you will get user to
+user collaborative
+filtering so item to item how it works
+matches each of the users purchase and
+rated items to similar items okay so
+these are actually ratings so each of
+the items to the similar items combines
+those similar items to a recommendation
+list then what is the iterative
+algorithm builds a similar items table
+which will create and provides a better
+approach by calculating the similarity
+between a single product to all related
+products the similarity between two
+items use the cosine measure same thing
+each Vector corresponding to item rather
+than a customer so it corresponds to
+item and Vector of M Dimensions
+corresponding to customers who have
+purchased that item so see the advantage
+is that the number of items in a e
+Commerce Farm is generally lesser than
+the number of customers in a in a
+already established eCommerce Farm less
+number of products are there more number
+of customers are there just give idea so
+how many products you have purchased in
+an Ecommerce first in in Amazon or
+flipin in the last one year let's say 10
+so one I person buying 10 items 15 items
+so that is saying that okay the number
+of items are lower number of customers
+are probably uh number of items are
+lower number of customers are higher
+because the same item are being bought
+by multiple customers so generally that
+is what is being seen and because the
+number of products are lower it is
+better to do item to item collaborative
+filtering because that takes less time
+offline competition has to be done
+because build a similar item table that
+calculation which reques lots of time
+it's extremely time intensive in
+practice it's closer to to uh om that
+means as most customers have very few
+purchases and sampling customers can
+also reduce runtime even further with a
+little reduction of similarity so that
+is something online recommendation give
+us similar item tables the algorithm
+find items similar to each of the users
+purchased and ratings aggregate those
+items and then recommends the most
+popular correlated items so these are
+all the texts let's do something handson
+and then you will be able to understand
+what we are trying to talk about now if
+I compare these three basic measures in
+terms of the scalability and quality
+basically these are the two issues
+whether it is time taking where is the
+quality that you are getting so user
+based collaborative
+filtering requires no offline
+computation impractical on large data
+sets because it takes lots of time and
+dimensional reduction sampling and
+partitioning reduces recommendation
+quality on the other hand cluster models
+can perform much on a computation
+offline but recommended quality is
+relatively poor so that is a problem so
+these two cases it works well but the M
+it takes time the moment you try to
+reduce the time taking it the quality
+gets reduced in general quality is low
+on the other hand item to item quality
+filtering skillability and performance
+are achieved by creating the expensive
+similar table offline so batch
+processing is done beforehand an online
+component looking looking up similar
+items scales independently on the
+catalog size of the number of customers
+so it does not depend on the number of
+customers so it only depends on the
+catalog size so catalog so then it's
+okay first for extremely large data sets
+it works recommendation quality is
+excellent in it recommends High
+correlated similar items so basically it
+is saying that this item to item
+collaborative filtering works better
+than this two we will solve all these
+three but we'll try to focus on this one
+more
+so some of the results the mov lens data
+set some people have tried these three
+methods the mov lens and and the the
+references given at the uh below the
+movens data set 1 million ratings of 604
+users and 3090 movies so number of
+movies are lower than number of users
+the best overall results are reached by
+item to item collaborative filing you
+see that it2 it filtering took 170
+second much much lower than the other
+one and a mean average mean absolute
+error means whatever the recommended
+people actually bought it or not that
+error is coming up to
+63% so so not 63 6382 in other case it
+is 6667 so comparable and prediction
+time taken is 3 seconds so item to item
+giving similar result but with much much
+much lesser time some related
+applications can be Pandora can be
+Netflix can be Google YouTube for
+example for Pandora Pandora is based its
+recommendation on data of our music
+Genome Project assigns 400 attributes of
+each song each song they find out 400
+attributes done by musicians takes half
+an hour per song and use this method to
+find songs which are similar to users's
+favorite song what is the method benefit
+acur method uh don't need lots of user
+information so because it's item based
+music and music are matched don't scale
+very well and often feels that W's
+Library is somewhat limited so that is
+one problem Netflix's movie
+recommendation based on the ratings make
+recommendations by compare the watching
+and the searching habits sorry searching
+habits of similar users as well as by
+offering movies that share
+characteristics with flims that a user
+has created so both the purchase
+behavior of the customer and the content
+so they create a hybrid model
+collaborative content based and
+knowledge based and demographic
+techniques serve as the basis of the
+recommend assistance system so body
+filtering is used content is used and
+also the demographics of the customers
+is used so it is a emble method it is a
+user based item based and content based
+then create a recommendation Engine with
+all these three and then match them
+together create an ensemble method of
+107 different algorithm approaches where
+is the benefit so these are large scale
+implementations we'll do small small
+examples each of these techniques have
+some shortcomings use multiple
+techniques to togethers to overcome so
+one shortcoming of one technique is
+overcome by the advantage of another
+technique so that's how the assemble
+methods work Google YouTube recommended
+system how it works it focus on videos
+brings videos to users which they
+believe users will be interested in
+increase the number of videos increase
+the length of time and maximize the
+enjoyment this is their motto ultimately
+Google can increase Revenue by showing
+more ads so the more the engagement the
+more ads they can show the more Revenue
+they can generate what is it give off
+the old recommendation system based on
+random V change to a new one based on
+Amazon's item to item collaborative
+filtering so old one was on random work
+and this one is based on collaborative
+filtering in 2010 they did this change
+Amazon's item to item collaborative
+filtering appears to be the best for
+video recommendation so this is somehow
+the background so we have learned about
+basically this is some of the references
+we have learned the primary features
+about item to item user to user
+collaborative filtering content Bas
+method and then
+the uh clustering method cluster based
+recommendation engine so these are the
+four things that we will try to use in
+smaller problems in a Hands-On basis in
+the next videos thank you for being with
+me with this video I will come back with
+the next video in terms of collaborative
+filtering first we'll do item to item
+thank you very much

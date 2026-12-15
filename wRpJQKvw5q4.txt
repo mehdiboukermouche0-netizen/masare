@@ -1,0 +1,593 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chatar
+from vti Kapur who is taking this course
+for you we are in week 11 and this is
+session two and we are discussing about
+text planing and sentiment analysis so
+till now I have discussed about how to
+do sentiment analysis using na based
+algorithm which is a very easy type of
+algorithm but there are other better
+algorithms which are also possible like
+you can use random forest or you can use
+svm you can use decision tree with the
+same document of Matrix You can predict
+the Y variable now many people many
+other researchers have actually done
+that and in different context like I
+have taken any only for hotel review
+they have done in different context and
+they have collected this data created
+Corpus and then found labeled it as
+positive or negative manually sometimes
+and then found out that which words are
+associated with positive review and
+which words are associated with negative
+review they have done negative not only
+review negative uh sentiment they have
+done it for quite some time now after
+doing it for quite some time there are
+various kinds of researchers who have
+created various libraries Library means
+these kind these are actual text Library
+which is is like uh your Oxford library
+and kind of stuff why there are lots of
+words are there and instead of meaning
+of those words which you can normally
+find out in English libraries they have
+the the sentiment scores of those words
+so if this word is occurring how much
+you can consider the sentiment of this
+particular text so some library has uh
+analyzed it and given in a positive and
+negative this much classification has
+been done some guy has given positive
+also how much positive in a minus 5 to
+plus plus 5 skill they have created a
+Continuum and they've given a rating for
+each of the words there are other uh
+libraries where not only sentiment has
+been told but also the emotions that is
+expressed has also been told like anger
+or frustration or disgust or let's say
+happiness or joy so this kind of
+emotions also were told so these
+libraries are already there and often
+times they work good ideally you should
+not use all these libraries in all
+context but for a straight quick
+decision making kind of an approach we
+can use this kind of redimed libraries
+you have to understand that we are
+marketing guys we are not computer
+science guys so we will not be trying to
+create new libraries that will that
+might not be our goal our goal will be
+using the algorithms and techniques that
+has been offered by the statisticians
+and marketing and compe science people
+in the context of marketing so rather
+than ringing in and creating your own
+Library a marketing analytics for
+professional should majorly focus on how
+I can use somebody else's dictionary and
+create my own insights and how I can use
+those insights in marketing decision
+making so this is something that I will
+be doing in this particular session and
+I have no code for this particular
+session what we have is a website so if
+you see this particular website the link
+has been shared so if you see it is a
+tidy text mining this is a there is a
+library for that also tid text and this
+is something that we will be going to
+discuss in this particular class so what
+I will do uh to discuss in this
+particular class is I will ask you to go
+this to this this particular link has
+been shared in a text file in your uh in
+the files that you got and this is
+something that we will be discussed this
+is a book basically
+so welcome to text mining. R text mining
+with r is a book it's a free book uh you
+can also buy the from Amazon and Etc but
+this is a free particular web version of
+the book uh written by Julia s and David
+Robinson and OD is
+a uh OD is is uh one of the I would say
+major publisher uh online online
+publisher in this context who publishes
+lots of books which is where we can use
+r or python for text finding so there is
+a book called uh cookbook for R which is
+also or cookbook with Graphics of R
+which are also good books to start with
+r programming this one is only focused
+on text finding with that and we will be
+majorly focusing on this sentiment
+analysis with ID text finding so how to
+do this if you have a text Data the
+first job this is the methodology that
+they have proposed the first job that
+you do here if you can see this properly
+I will just make it a little bit bigger
+just check this
+picture so the first job that you do is
+from the text Data you come up with
+unset tokens ID text and you create a
+tidy text which is a clean version of
+the text then with this clean version
+you join it with the Lexicon sentiment
+lexicon which is available lexicon means
+this libraries and you create the
+summarized text summarized text means
+text which where the the this thing the
+the sentiment and Etc is coded and with
+that using ggplot Library it will do
+certain kind of visualization so in this
+particular uh uh in this particular
+session also we will be doing that so
+there are three libraries that these
+guys are using if you carefully see the
+library names are
+apin the three Library names are apin
+which is created by Finn ad Nelsen uh
+and then there is being Library which is
+another lexicon and there is NRC which
+is another lexicon so NRC is a lexicon
+where uh where the I would say the
+definition is here so nercy lexicon
+categorizes words in a binary fashion
+into categories positive negative and
+also in in in in various emotions like
+anger
+anticipation disgust fear Joy uh sadness
+surprise and Trust so these are
+basically the core eight uh I would say
+the basic eight emotions that are there
+in the market so they break it in this
+that way also and then if I if I focus
+on the rest of the part I see that
+there's a being lexicon which
+categorizes into binary fashion only
+positive and negative probably least use
+lexicon and then there's Ain which
+assigns words with a score between minus
+5 to + 5 as I was telling that is minus
+5 to + 5 and which negative indicates
+negative sentiment and positive scour
+indicating positive sentiment so we can
+use any of these three libraries my
+choice are generally Ain or inarc Ain I
+do it for uh sentiment Mining and enery
+I do it for uh generally the emotion
+mining so how to do
+that so let's say we have to call fast
+the Li Library called tidy text and now
+in this library after calling this
+Library tidy text if you write Gore
+cents and then Ain so you can copy each
+of these codes one by one paste it in
+your in your uh art programming this
+thing and you can see that what is
+happening so if I just get underscore
+sentiments and within that Ain you will
+say that there are basically a table of
+2,477 words and two
+there are two columns that means one is
+the word and one is the corresponding
+score for Ain Ain gives - 5 to + 5 if
+you remember so here it is saying that
+abandon is a negative word abandon is
+also negative minus 2 and then let's say
+abor is min -3 Avent is also minus three
+so that kind of coding they have done
+and they have done for
+2467 uh uh total
+2,477 wordss are there
+so some words are different form of the
+same word and correspondingly
+the the correspondingly the sentiments
+are given the same thing if I do it for
+being another
+Library it only gives me negative or
+positive and the words are different he
+the the the the words that this guy
+cover is more words
+6,786 wordss but they only give positive
+or negative that's all while the scope
+of the words are high the the the I
+would say the information content in
+this particular library is much lower
+than the previous one so that might be a
+challenge then when I do it for NRC they
+are further bigger you see there are
+13,918 so that's why NC is one of the
+most used lexicon in in in marketing uh
+even even in marketing uh research also
+uh and and you will see that they have
+given various words corresponding
+sentiments the problem here is that you
+see that abundant one what might be
+probably associated with multiple
+sentiment like abundant this particular
+thing is related with anger with related
+with fear so I'm abandoned which is I'm
+abandoned in in an island let's say so
+which is also associated with fear so if
+somebody abandons you you will be angry
+to him or if you are angry with somebody
+you can abandon him but if you are
+abandon then you will face fear and
+probably sadness also so all of these
+things together is basically a negative
+sentiment so there are sentiment rating
+also sentiment classification also and
+there are emotion classification also
+now all of these classifications are not
+always correct but they do they have
+been applied in multiple places multiple
+contexts multiple and and based on that
+they have done this so we can uh fairly
+believe on this system so ideally what
+we generally do is we see that in how
+many different kind of papers how many
+different typ of places these lexicons
+are used and if you want to create your
+own lexicon in your own language you
+have to follow their footsteps of
+whatever they have done first of all you
+have to create a name base or any
+something based uh that kind of a uh
+scoring pattern and then you have to try
+out in multiple other other options to
+fine-tune the scoring and later at the
+end you will say that okay these words
+in different language say in a Hindi
+language or in the Bengali language
+these words is related to positive this
+words is related to negative you can
+create
+that so how are these sentimental exons
+put together and validated they were
+constructed by either crowd sourcing or
+by the labor of one of the authors and
+were validated using some combination of
+out sourcing again restaurant and movie
+reviews or Twitter data is something
+that is actually used so for example I
+use Hotel data they also use this kind
+of Resturant or movie reviews
+data so we may hesitate to apply this
+sentiment lexicons to styles of text
+dramatically different from what they
+are validated on probably let's say how
+Indian people speak in English or write
+English or how American people or you
+Western people write English when be
+very
+different so it has to be used
+contextually you cannot use uh a lexicon
+which has been developed in the European
+context in Indian data set sometimes
+that might have a backfiring so that
+that kind of thing you should keep in
+mind or at least if you're doing
+research you should keep that me in mind
+and you should write about that
+limitation there are some also some
+domain specific sentiment lexicons
+available constructed to be used with
+text with a specific content area so
+5.3.1 later point of time you will be
+dealing with that so right now I'm not
+focusing on that now how to do how to
+use this so they are calling certain
+Library called josar and then DPL string
+R so these are common libraries this one
+is the library where the books are there
+Austin's books are there J Austin's book
+so then it is calling this tidy books
+tidy books is a data set that you will
+be creating using Austin unor Books so
+books of Austin which will be coming
+from this
+library and you will Group by book so
+the whole Corpus you are booking by
+grouping by books and then mutate how
+line number is equal to row number how
+many so every this thing will have a
+line
+number then you are also find out the
+chapter number so the data set will have
+line number and chapter number and then
+again you are ungrouping the data and
+then you are changing the trying to
+create from the text the token ni is the
+wordss so notice that we choose the name
+word for the output column from unset
+tokens this is a convenient choice
+because the sentiment lexicons and stop
+word data sets have condom named W so
+this thing is same in both the cases
+performing inner joints and anjs is thus
+easier so we'll see what they're doing
+now what they're doing they are saying
+that get sentiments enery and filter
+sentiment is equal to Joy so they are
+creating a a a basically a uh data set
+where only joy related words are there
+now in the data in this tid books data
+set that they have created they're
+finding out the Emma book the book name
+is Emma and in this book they are
+finding out which word is associated
+with joy only those words they are
+taking okay and they're trying to find
+out what is the count of those words so
+now this good which is related to a joy
+is happening 359 times in the data set Y
+which is also associated with let's say
+Joy is 192 so I feel young which is
+related to Joy which has been occurring
+in this Emma book 192 times friend is
+occurring 166 times and so on so that
+kind of data they are getting so we see
+mostly positive happy words about Hope
+friendship and love here we also see
+some words that may not be joyful by
+Austin for example found or present this
+words may not be present can have
+different meaning uh it is but but found
+I don't know which whether that is
+actually Joy related or not we can also
+examine how sentiment changes throughout
+the novel so in the in the in the first
+part of the novel second part of the
+novel how it is changing they try to
+check that so small section of text may
+not have enough words in them to get a
+good estimate of sentiment while large
+sections can was out narrative structure
+for this books using 8 line works well
+so every 80 line they're finding out the
+sentiment but this can vary depending on
+the individual text how long the lines
+were to start with so that's why they
+are using this so they are using tidy r
+as the library and using Bing as the
+sentiment Bing if you remember was
+positive and negative and then they try
+to find out that total sentiment how
+much it is positive minus 3 so positive
+count every they breaking it into 80 and
+every 80 text they are finding out
+within that 80 text how many times a
+positive word is happening how many
+times a negative V is happening positive
+minus negative is the sentiment that
+that's how they're
+calculating and then they putting it in
+a in in a GG plot so if I just see the
+book called sense and sensitivity you
+will see that initially it was positive
+then it go negative then again positive
+then again negative so there is always a
+plus and minus plus and minus plus and
+minus and in fact you will see all the
+books Pride and Prejudice and then then
+then mainfield park or Emma like Mi is
+majorly positive so here Sense and
+Sensibility or pride and pre is probably
+more more I would say successful books
+than than these two because there were
+lots of jumps ups and downs so here
+there was up then there's a down then
+UPS then down so sometimes there was
+some kind of the the pressure building
+up was much higher in these two cases
+than mi mi is straightforward probably
+everything positive last in the last
+there will be some negative but majorly
+positive here also in mainfield park
+straightforward positive major
+negativity is in the last and then from
+a negative sentiment all of a sudden to
+very positive sentiment which might not
+be a good way again uh nor anger ab and
+persuasion persuasion is absolutely pos
+positive everything is positive so that
+might be so we can see in figure 2.2 how
+the plot of each Noel changes towards
+more positive and negative sentiment
+over the trajectory now this thing this
+this kind of an idea that how much is
+positive how much is negative how many
+switches are there can be used to
+predict whether a book will be
+successful or not let's say you have a
+data set of lots of books and then you
+know that whether these books were
+successful or not okay so that is your y
+variable whether the books were
+successful or not and then you have the
+books text also and from there you can
+find out that how much positivity is
+there how much different kind of
+sentiments or emotions are there and
+whether they were positive or negative
+and how many changes have happened all
+of these things can predict a book
+success now a new new new writer
+probably comes with a uh with with some
+kind of a uh manuscript you can put it
+in your algorithm and can predict the
+success probable success obviously after
+controlling for who is the author who is
+the controlling for all of this stuff at
+Le a basic recipe you can get that how
+to write a more successful book so that
+kind of things are coming up in the
+coming days so comparing the three
+sentiment dictionaries so in this
+section 2.3 they have compared the three
+sentiment like for Pride and Prejudice
+this is the data set that they have used
+first they have used the Ain library and
+then they have used the Bing library and
+then they have used uh and they counted
+in in all of these things how much was
+the and if I just so this is basically
+Ain and this is being if I just
+compare Ain being an incy incy is giving
+heavily positive everything is
+positive on the other hand Ain and being
+are probably be able to show similar
+results so Ain and being are more close
+to each other and enery is not so close
+to each other not so close to being so
+it is probably uh and that can be a
+reason uh which we can say that we I can
+shft the scale so if I compare these two
+I can say that if instead of this NRC
+minus 25 or minus 10 if I do then these
+two might match with each other so that
+we will see so the three different Laxon
+for calculating Cate give results that
+are different in an absolute sense but
+similar in relative trajectories through
+the novel we see similar dips and peaks
+in sentiment at at about the same places
+in the novel but the absolute values are
+significantly different the Ain lexicon
+gives the largest absolute values High
+positive values and lexicon being at all
+has lower absolute values and seems to
+be label larger blocks of uh contiguous
+positive and negative TRS so this is
+something that is important that not
+always you can take this libraries
+whatever the sentiment saying that is
+the sentiment you have to take that
+relative scale in the because these are
+scales the measurements are different so
+in the relative scale you can say that
+okay this one is this part of the book
+is more sentiment than that part of book
+but that value three sentiment value
+three or sentiment value five or
+sentiment value 50 exact absolute values
+has no meaning because what is sentiment
+High sentiment to him might not be a
+high sentiment to somebody else so the
+some people are more expressive some
+people are less expressive so the people
+who have created these libraries can
+also be different type of people so
+sometimes that that thing you have to
+keep in mind that it is only the
+relative scale in which you have to
+measure this or read this not in an
+absolute
+scale then what do can I do what are the
+most common positive and negative words
+so they have used using being that is
+the most common and they have found out
+that in this data set the data set is in
+this case the data set is basically uh
+so so they have checked for all of them
+and they found that Miss poor doubt
+these are the most common afraid
+impossible sorry these are most common
+negative words and well good great
+better enough happy these are the most
+common negative words and if I probably
+create a word cloud these are the word
+cloud of negative words if I'm not wrong
+no these are these are the V clouds and
+sorry the overall V Cloud this is the
+negative word v cloud and the the hazy
+one are positive V Cloud so you can see
+that how they have changed taken two
+colors gray 20 and gray 80 so gray 80 is
+basically positive and gr 20 is negative
+so these are the negative words these
+are the positive words in the text so
+there's nice very good uh analysis that
+they have done so you can just probably
+copy the take copy this particular
+things copy
+the codes paste it in your art
+programming so I will not do that
+because these are something that you
+should do on your own now we have taken
+a path of 11 weeks so now it is time
+that you can get resources from online
+on your own and find out that how I can
+use that in my in my in my training and
+then we we looking looking at units
+Beyond uh just vs you can also find out
+however little known so you can you in
+this particular thing they are also
+thinking out that how instead of wordss
+I can take more uh let's say good is
+positive but if I say not good that is
+negative actually so it might give a
+absolutely opposite setting so how I can
+look beyond words when I'm doing data
+science I'm doing sentiment mining so in
+using these three things basically
+nerc being
+and Ain and probably majorly Nery and
+Ain we will be doing some work in the
+next video if you
+remember we have overall rating of
+hotels I have some uh
+text and I have six aspects A1 which is
+location food this this this and this so
+can I find out from this
+text from I find out the overall
+sentiment of this
+text and emotions in this text so I can
+put from this text I will put this NRC
+and Ain library and I can create another
+column which is overall
+sentiment and then eight emotions let's
+say E1 E2
+E3 E8 eight emotions
+now I can say overall rating is a
+function of obviously the aspects A1 to
+A6 but it is also a function of how in
+which emotion you are in and what is
+your overall
+sentiment so not only quantitative
+rating is impacting your overall rating
+but also qualitative rating qualitative
+aspects are also impact your overall
+rating so can we create how the
+qualitative part gives enough
+information for a manager to see that
+how that impacts the customers rating
+that they are giving we will be trying
+to see so this particular tidd text
+whatever we are doing here this codes we
+will be using to solve this problem in
+the next video so just I would before
+you start the next video I would
+strongly suggest that's why that only
+the text mining part you can some if
+somebody can learn the whole thing
+that's best but this chapter two you
+should do it thoroughly you should read
+the chapter two thoroughly pick up the
+uh pick up the codes run it in your
+order and see that whether you getting
+the results if you're getting stuck you
+can uh email me or message me so that's
+all thank you for being in this
+particular video and I will see you in
+the next video thanks

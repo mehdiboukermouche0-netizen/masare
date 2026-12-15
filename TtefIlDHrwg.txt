@@ -1,0 +1,311 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics class we are uh in week eight
+session five and in this particular
+session we'll discuss about uh how to do
+a Market Basket analysis in a Hands-On
+way so if you go to the file section of
+uh week8 you will find a file called
+marketbasket analysis. R and you will
+find also a grocery stores data so if I
+just open this data this each of these
+particular rows is part a uh transaction
+so if I just uh so you see that uh like
+whole milk butter yogurt rice and
+abessive cleaner uh has been bought
+together and let's say peep fruit yogurt
+cream cheese and meat sprays have been
+bought together so this is a publicly
+available data we have taken it and then
+we will be using that using Market
+Basket analysis so for that there are
+two libraries one is a and one is data
+sets that I will use so if I do not have
+as usual I have to install them so a
+rules a rules stands for Association
+rules so I will install
+them and then I will also install the
+data sets Library uh which will be H so
+if schules has been installed easy and
+data sets
+Library okay so data uh sets is not
+there I think right now for the new one
+data sets is not there so let's see
+whether we can do it without that so A
+rules Library I calling oh data Library
+might already be installed here it's
+there in in your base package okay so a
+has been installed now the data is data
+groceries it is a inbuilt data so the
+same one that I have written here I have
+uh that is inbuilt and it is written
+here all the data classes and Etc so I
+have in used that now in I will find out
+the first thing is to find out the one
+items which items are more prominent so
+item frequency plot is something that I
+creating with top 20 so these are my top
+20 products you can see that whole milk
+is the most common own product then
+other vegetables then comes rolls and
+buns then comes uh soda yogurt bottle
+water and Etc so I think I have around
+10,000 uh observations and out of them
+2, 500 cases whole milk is occurring and
+the other ones is occurring like that so
+that is something which is important to
+understand just one minute let me check
+how many uh rows I have
+yeah around 10,000 is there so uh now
+there are three definitions support and
+confidence we have already known what is
+support support is basically the
+fraction of which our item occurs means
+if I say that item A and B given that if
+I if I ask you that what is the
+probability what is the case that A and
+B occurs c will also occur so if you buy
+a and b c will also occur so support is
+basically probability of a B and
+confidence is basically probability of C
+given a comma B so that is basic thing
+so out of this case how many the
+fraction of which our item set occurs in
+our data set that is support confidence
+is probability that the rule is correct
+probability that this rule is correct
+this rule correct means probability of
+this thing so that is called your
+confidence and LIF the ratio by which by
+the by which the confidence of a rule ex
+is the expected confidence so what is
+the lift is basically in other words
+probability of C given a comma B by
+probability of C so that is lift so this
+is something these three things is
+important for marketing the higher the
+lift the better is your uh rule the more
+stronger more applicable more actionable
+is your rule because if if a rule is
+increasing the chances of being bought
+very high then you might want to focus
+on that rule rather than some other
+rules so rules in the previous
+presentation I have told that that will
+be analyzed based on so rules has to be
+a Min has to have a minimum support
+higher confidence means rule will be
+accurate and lift High means rule will
+be useful simple form so it has to be it
+has to be supportive that means you the
+rule is not a blip not a statistical
+error that there has enough support for
+the rule you have to have confidence on
+the rule and the rule has to be useful
+so that is the three things based on
+which we judge which rule we will act on
+which rule we will discard so these are
+the three things so rules to find out
+the rules we use the a prior algorithm
+with the groceries data set so the
+syntaxis aior within bracket data and
+then what is the parameter I'm saying
+that that support cut off has to be 01
+that
+means1 percentage times it has to occur
+as I told that that is also very rare
+and the confidence has to be8 at least
+so at least 80% times it has to be
+correct now if I just run this so there
+are lots of rules that has been created
+and if I just want to
+see summary of those
+rules so let's say inspect the top five
+first five rules these are the first
+five rules that has been created now
+these five rules are not based on
+anything they are randomly created like
+the first rule says
+in the left hand side we have got liquor
+and then we Al we have got liquor and uh
+red BL wine and the right hand side we
+have bottle water bottle beer that means
+given that liquor and wine occurs what
+is the probability that the bottle beer
+will also occur so corresponding support
+is 019 that means
+one1 n% cases the left hand side occurs
+which is small but when the left hand
+side occurs right hand side occurs with
+90% probability 0.9 is my confidence and
+the lift is also very high 11.2 so
+otherwise it will not occur but the
+moment the left hand side occurs bottle
+beer anywh people not buy but if left
+hand side occurs then the part
+probability of buying is 11.2 times
+normally buying so that is a huge lift
+similarly card and cereals this has a
+support which is low but when that
+occurs purchasing of whole milk is very
+high confidence is .9 and so on but the
+lift is only 3.6 why lif6 because
+anywhere people buy Co milk I I have
+shown you 2,500 times out of around
+10,000 times that means 40% times people
+anywhere buy whole milk almost 40% times
+so given that this occurs the percentage
+is9 91 that is not very high the lift is
+3.6 that means actually normally people
+buy whole milk.
+91 divided by 3.6 this is the natural
+probability of buying a whole milk
+similarly
+81 divid by 3.2 it is also will come 025
+so that is the natural probability of
+buying hold milk so 25% times people
+anywhere buy hold milk so that's why the
+lift is not so high now what will I do I
+will find out the summary of this rules
+so the average support is 0125 the
+maximum support
+is3 and the minimum is 01 that because
+that that's for the cut off that we have
+taken but confidence is8 to1 the average
+confidence is 87 lift is 312 11.2 which
+is good and so is the rule so so we get
+some basic rules the rules are
+distributed based on the sizes also so
+three size left hand side and right hand
+side together three items uh rule there
+are 29 such rules two four item rules
+there are 2 to9 uh such rules uh 5 items
+140 and 6 items 12 so that is the
+distribution that has been given there
+are total 410 rules based on the cut off
+that we have
+created now
+which rules are the most likely that
+means most likely means most accurate so
+I will uh this thing I will sort them
+based on confidence so rules is I sort
+the rules by confidence in a decreasing
+order so if I now just plot them these
+are the rules which her confidence is
+one they are most so whenever people buy
+this they always buy whole milk so that
+is thing but you see there
+count is very small first of all and the
+support is also very
+small now I can also see that which of
+these guys have a maximum length of
+three that means there are lots of
+combinations has to happen then only
+this happens for example this one you
+see that root vegetables whipped sour
+cream flour happens then whole milk
+happens this is Rule Number Four it has
+four items which is big or let's say
+this one butter soft cheese domestic
+eggs three items happening in the left
+hand side then only four one item
+happening in the right hand side that is
+also very big rule so if I just want to
+uh limit my size of the rule I can do
+Max L is equal to three Max L is equal
+to 3 means the maximum length both side
+included right hand and right hand side
+and left hand side the length of the
+rules will be three items at Max so now
+if I do that and then I sort it by
+confidence what will I look like so I
+have created them and now if I just
+inspect
+them see the maximum items are three in
+all the cases not more than that again
+the confidence is very high but the
+support is small so this kind of uh this
+and that you can do this kind of changes
+this kind of playing you can do I will
+do two more playing and then I will
+close for example I can also say that
+given this particular item is in the
+left hand side what is the chances or
+given whole King the right hand side
+what is what are the rules so that I can
+say for example here what I'm wring I'm
+putting up appearance is equal to least
+light uh left hand side is default and
+right hand side has to have whole milk
+so the moment I'm saying right hand side
+has to have V milk and then I'm
+expecting so
+then I'm saying that right hand side has
+to it must that it will have whole milk
+and corresponding then I am sorting it
+confidence and that values I'm getting
+similarly I can say left hand side also
+must have whole milk so that will create
+this kind of rules for left hand side
+must have hold milk there is no other
+choice and you say I have written Min
+length is equal to two Min length is
+equal to two means the minimum length of
+this particular thing has to be two so
+minimum length is always two there will
+be rules which are more than two if I do
+Max L is equal to two then the there
+will be absolutely one item in the L
+left hand side one item has in the right
+hand side so that is how you create lots
+of rules you can sort by confidence you
+can also sort by lift you can sort by
+support or you can create a combination
+of lift and support and so because the
+rules are are all stored here so if I if
+you want to find out that okay for
+support I will give X percentage vitage
+confidence I will give y percentage
+vitage you can do multiple combinations
+to find out which rules are actionable
+and based on that you can take a call so
+here we are just creating the rules
+playing with the rules left hand side
+right hand side I am sticking up and
+doing something but later the marketing
+decision is what will I do with this
+rules for example what will I do if I
+know that rice and sugar along with that
+whole milk is also being sold or uh if
+you remember the initial rules that we
+have created uh and the very first one
+uh just one
+minute yeah so now if I just inspect the
+rules the very first one yeah so this is
+also 3.9 not this one sorry so very
+first one was this so if I just check so
+what will I do with this if I know that
+the lift is very high confidence is very
+high support is not bad
+what will I do with this tole liquor and
+wine red wine and along with that bottle
+beard is also being sold then I have to
+put them together or I have to create a
+bundle or I can put them into different
+ends so that people can purchase so
+these kind of decisions you have to take
+as a marketing manager this part is only
+a data science to create hypothesis that
+hypothesis can be tested can be used
+once it is tested through to create
+marketing insights so that is what all
+about Market Basket analysis analysis wi
+is very easy it's it understanding is
+very easy and you have to use that in
+your marketing context so that's all for
+week 8 we will meet you in week N9 and
+uh we'll discuss about further uh
+aspects of uh brand choices and later
+text mining thank you for being with me
+and I will see you in the next video

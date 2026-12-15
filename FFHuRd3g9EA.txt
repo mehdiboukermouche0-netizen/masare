@@ -1,0 +1,712 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagat chat
+from vti kakur who is taking this course
+we are in week nine and we are
+discussing about customer charm and
+customer lifetime value so till the last
+video we have discussed about how to
+calculate customer lifetime value in
+this particular video we will discuss
+about how in a in a specific case this
+can be applied so as you know so what is
+customer lifetime value customer
+lifetime value is the total amount of
+profit that a custom uh company can
+generate from a
+customer so it can be the total uh over
+over the lifetime of the customer so
+lifetime of the customer means not his
+whole uh till his death but till the
+customer is there with this company now
+lifetime varies depending on what kind
+of uh Services it is for example as I
+told uh in case of education and Etc it
+can be let's say 6 years at Max four
+year to 6 years 8 years is the lifespan
+of the student in a Educational
+Institute uh if I uh think about the
+same thing in terms of uh let's say uh
+how uh the cars you you use the cars
+let's say generally when you buy a car
+you use it for five years at Max five
+years six years so in that case that
+five years six year whenever you are
+using this particular car before you
+switch to another car or before you buy
+another car or before you uh stop using
+this car that particular time period is
+called the lifetime and the amount of
+money that are value basically that can
+be generated the amount the the amount
+of value that can be generated for the
+customer and in exchange amount of money
+that can be generated from the customer
+uh within this lifetime is called
+customer lifetime value so we have
+discussed about how to calculate that we
+have discussed about how in a B2B
+context we can calculate that how in a
+b2c context we can calculate that mainly
+used in case of uh services but also in
+case of products like let's say I have
+discussed how when you buy a maruti car
+how maruti creates a network of services
+which can be given to this particular
+customer over his life time that
+includes the services related to let's
+say repair services that can be related
+to the driving uh License Services that
+can be related to uh the secondhand car
+uh selling services or that can be
+related to money which is which comes
+from the insurance company from the fuel
+company and spare parts blah blah blah
+so there can be so many Avenues after
+you buy the car where you the the
+company can generate value value and in
+an exchange can take can can generate
+profit for itself uh over the lifetime
+of the customer so here we will be
+dealing with such kind of a problem the
+uh the case study uh that we will be
+discussing is something
+called
+ruds so it's a Reds case study red is a
+hotel chain uh which uh Works in uh
+which is a International Hotel and res
+management company so what they do is
+they
+uh very very good to do uh properties at
+various parts of the world and they
+acquired them now these properties have
+their own history they have their own
+culture they have their own uh I would
+say the designs and Etc uh and and
+because they have their own history own
+culture own designs uh there the
+customers who go to these properties
+will also look forward to have those
+kind of of feeling for example if you go
+to let's say uh a palace in in uh there
+are lots of palaces which is converted
+which has been converted to a hotel so
+let's say if you go to a palace in uh in
+uh udur or in in in jaur and you that is
+a palace converted to a hotel you might
+want to have experiences of rajputs and
+their their uh life habits their
+historical uh information you want to
+get the the the your room should look
+like that your bed should look like that
+your food should look like that so that
+kind of thing can happen on the other
+hand the same thing if you go to myour
+the you might want a myour uh related
+history myo related uh related various
+kind of architecture and Etc or Southern
+architecture you want you do not want
+the rajputan architecture in the South
+so if you we have different palaces the
+same thing when you go to come to
+Kolkata to a old school let's say uh
+let's say great eastern kind of a hotel
+which is old old hotel uh that gives you
+a feeling of the colonial India the the
+British uh or or English architecture
+should be there the food will be similar
+or it will it will give the colonial
+history of India it will give an idea
+about the colonial history so each of
+these hotels let's say uh the the Taj
+palaces in in jaur
+and then let's say some hotel in my or
+or or or similar areas and then one
+Palace which is Gan in in in uh Kolkata
+all of these guys will have different
+history with it it will not have the
+similar kind of History you will you
+should not expect the similar kind of
+experiences there so Rose used to
+actually acquir this kind of properties
+at various parts of the
+world it has 2 years privately
+held and there were a number of key
+Executives in this particular company
+because it was Diversified so it has
+small number of properties 12 properties
+only they had and there there were 1,1
+513 rooms so not very large chain small
+chain and and I would say limited number
+of
+rooms and it is majorly focusing the
+luxury segment facing increasing
+competition so there were lots of other
+hotels which were coming up which were
+not focused on this History part or
+Heritage part and this and that they
+were more focusing on the luxury segment
+so often times what happens is the
+customer who actually want to spend
+money on this kind of a Heritage uh
+Heritage buildings and Heritage stays
+and Etc are also luxury customers and if
+they are luxury customers they have a
+they have a choice whether they will go
+to a f star hotel which is normal
+contemporary type design festar hotel or
+will they go for a Heritage Hotel so
+unless that uh feelings of our attitude
+towards Heritage History and Etc is
+ignited unless that is ignited when it's
+a normal stage you are this C this
+Rosewood and let's say Hilton is
+probably targeting the same type of
+customers which is the luxury segment
+and because the competition in this
+luxury segment was going up slowly
+Rosewood had an issue that how I can
+manage this kind of a competition how
+can I can I can I can
+probably fight with this kind of a
+competition and make my knee segment
+very strong so that nobody can come into
+this so they have very heterogeneous
+properties as I was telling the
+properties where each of them has their
+own situations now this is the major
+problem statement was like the there was
+competition that was going up that was
+the major problem now hotels and
+resource if I just break it into two uh
+groups one are like corporate chains and
+another are individually branded hotels
+so corporate chains are actually so so
+let's say it's like
+uh if if I'm not uh wrong let's say it's
+uh any any any any particular single
+brand which has presence in multiple
+cities and all under the same name that
+is a corporate chain kind of a thing so
+for example marott marot is the classic
+corporate chain where they they have
+presences multiple cities all over the
+all over the world and they they have
+the similar kind of atmosphere similar
+kind of services some a little bit of
+localization is there but mainly very
+global Service give be Global uh I would
+say experience you can expect whenever
+you go into the marot hotel so their
+average daily rate is low low means in
+comparison to the luxury segment it is
+low and then the occupancy rates are
+high on the other hand individually
+branded hotels have very high daily rate
+and their occupancy rates are low so
+obviously price goes up the occupancy
+rates goes down the demand goes down
+that is one thing another major problem
+that individually branded hotels used to
+face is there is no cross-selling see in
+corporate chain if you have a loyalty
+card you can use the points of royalty
+card uh that has been acquired from a
+particular Hotel of marot chain can be
+redeemed in another particular Hotel
+also of marot chin so if there is a
+focus on Cross ciling if you are a push
+in crossing the chances that a guy who
+will come in marot New York will also
+come to marot Kolkata if he by chance
+visits Kolkata and and and the chances
+of having a particular customer within
+the network becomes much higher so when
+the chance the probability that a
+customer will be staying within my
+network will not switch to another
+Network the CH comes down and that is
+where the occupancy rates goes up so
+there are two reasons one is obviously
+the reason of daily rate but one may ask
+that daily date can individual hotels
+can reduce the daily date and that will
+increase their occupancy rate that is
+true but also you have to think that
+whether there are other external drivers
+of the demand or not not if you can
+increase your demand without
+compromising your daily date then that
+is something which is you have to which
+you should do so that is where this
+particular case comes in so for example
+uh here there are uh I think four hotels
+are there the bar charts are occupancy
+rates and the lines are average daily uh
+rate so you can see that Rose root is
+which is the red one which is the left
+most one we will have lowest occupancy
+rate uh in 2001 2 and slowly it is going
+up and the yellow one is basically the
+Four Seasons Four Season was quite high
+and then it dropped actually and then uh
+the next was RIS calron RIS ctron was
+always be the leader so for season was
+almost equal to RIS ctron at some point
+of time in 2001 and 2002 but in 2003 it
+dropped and uh then comes Orient Express
+toal which was slowly deteriorating so
+it was high and then low and then
+further lower so this is the occupancy
+rate situation so slowly I would say
+that Rosewood was improving but we have
+to further study that how much is the
+actual Improvement and this is and how
+how they can they can actually do
+further
+better on the other hand if I check the
+lines you will see that the green line
+is for n scalon which is the lowest and
+the uh this blue line is for Rosewood
+which is the highest so obviously the
+ADR is high in the middle 2002 all of
+them did a little bit lower price other
+than this one which is Orient Express
+Orient Express was increasing their
+price like anything and that is why
+probably their occupancy rate got
+affected but overall this is the
+situation of this business so that's how
+I can say that Rosewood was not doing
+very bad but it had a opportunity to do
+further better now the question is
+how another important uh metrix is uh uh
+rough Parts which is revenue par average
+uh night or whatever I forgot which is
+uh basically basically how many
+occupancy is something that they have to
+calculate so Rose dra par in dollars is
+almost close to 200 right and then so
+this is re Revenue that you can incur
+Revenue that you generate per occupancy
+is something that we are checking here
+so which is which is very close to 200
+and then then this this one has improved
+in 2002 and in 2003 it has further
+improved so that this is not exactly
+based other than your room rates what
+are the uh other uh money that you can
+generate is actually told in
+Now The Branding strategy is was the
+major problem by Rosewood the Rosewood
+because it was a individually branded
+house it was focusing on individual
+branding strategy so what is a
+individual branding strategy so you will
+see individual branding strategy looks
+like this so I will just open
+it so just one minute
+okay so the individual finding strategy
+looks like this where let's say there
+two options they I can say that okay
+let's say if I have a Taj Palace which
+is in there in jaur I can say Taj
+Palace and then I can say
+rajputana something like that I'm just
+giving an example r which will which
+will focus on this rajputana as a brand
+and Taj pales is actually the umbrella
+band is a sub but this is majorly the
+brand like what we do it for
+Nestle
+Maggie so Nestle is something that you
+you it is there you remember that Maggie
+is under nesle but you also remember
+that Maggie is the major brand so Taj
+pal rutana or you can say Taj Palace
+and then
+rajputana so the idea is that the moment
+I'm doing this I'm focusing on the
+factor that there is something called
+Taj Palace and I will expect a
+palace and and I will expect a palace in
+rajputana that is what I will expect so
+in Ur I will expect a palace so if I
+have by chance have the experience of T
+pis in somewhere else and whatever
+experience I got there let's have
+beautiful
+room uh the king like bed and the King
+like services and King like food and
+blah blah blah similar thing I went
+expecting rajputana on the other hand if
+I focus on taj
+rajputana and like this where rajputan
+is big and Tage is low so I will
+actually
+expect rajput oriented
+history so the expectation will not be
+Services expectation will not be anymore
+the similar kind of stuff that I have
+got in some other T Palace it will be
+majorly focused on the history of Raj Bo
+I will see Spears and and probably
+swords and this and that and some uh
+some historical events which the
+pictures of historical events will be
+there P Wars will be there probably
+great Kings of rajputs will be there so
+these kind of things I would expect so
+the expectation changes and that's how
+the now let's say I am a customer who is
+more interested in uh the history
+of of of the uh R the the western part
+of India let's say I focus and I I like
+the Grandeur and Etc of of I I love this
+uh War Stories and Etc so then in those
+kind of cases I would be preferring
+rajputana and now if I go to let's say
+some other tou Palace so I'm not sure
+whether there is I forgot there if there
+are other tou palaces let's say I'm just
+writing let's say saying that there is a
+touch Palace and then uh some other king
+let's
+say this is
+Maharashtra okay or or t shivalika or
+something like that so question is that
+the things that I have expected here
+will I get the similar thing
+here the expectations will change
+because here I am focusing on rajputana
+rajput's history is being focused here
+some other history will be focused a
+person who is fond of this history might
+not be fond of this history so if that
+is the case then a customer who comes
+here cannot be to him crossselling of
+this thing cannot be
+done on the other if you focus on Taj
+Palace as a thing and dutan is a small
+sub part of the brand the sub brand then
+another thing which is Taj
+Palace and then small
+Maharashtra here you are focusing on Taj
+Palace you are not focusing on rajputan
+or Maharashtra or something else so if
+that is the case then a person who has
+experiences of tou PES might be sold he
+you might try to uh cross sales staff
+here as well so that is where the the
+individual branding and umbrella
+branding comes into this picture so
+coming back to whatever I was
+saying in the context of uh our our case
+so there was a individual branding
+facility of unique properties and that's
+why the ads were property specific the S
+there was s branding of Rosewood name so
+Rosewood was small and then the property
+name was big
+and there was a sense of place so I so
+everything was around that the Heritage
+and Etc as I told and that's why the
+service and product was very much
+flexible because it the local manager
+whoever was managing that property he
+was given the all his all the
+independence to do whatever with this
+property because he knows about the
+Heritage the culture the the history
+much more than a brand manager at a
+group level sitting at some other city
+so then he was more focused and because
+it was flexible it was costly and that's
+why the margin was low now that is what
+that was the problem so they had a very
+small niche market only 12 properties
+are there and average ADR was
+$750 uh dollar which is very high
+average daily spend if not daily uh ad
+year average revenue per guest over two
+days was $1,500 which is was also high
+but the problem was the customers were
+not loyal because as I told the customer
+of
+Taj pales rajputana will not go to Taj
+pales shivalika or shivaji or something
+like that might not be interested or
+there might be some customers who are
+more focused on rajut History not so
+focused on maharashtra's history and
+then there can be a less amount of TOS
+selling similar things were Happening
+Here the retention rate was only 177%
+very low multi-property customers so
+customers who was showing their face
+into multiple places the history loving
+customer let's say were very low 5% an
+of they were not knowing about this
+Rosewood brand they were loyal to the
+individual Brands individual rajpan
+brand or shivaji brand and Etc and
+Rosewood brand awareness through the
+travel so majorly all the awareness was
+generated by the travel agents so that
+was the problem so in this kind of a
+case there was a individual banding
+versus Corporate banding issue so
+individual branding differentiate from
+luxury Brands individual branding
+provides higher rates higher money but
+the problem is cross selling is low
+positioning is also low very narrow on
+the other hand when you do a corporate
+branding overall Rosewood branding then
+it encourages cross sale it uh operation
+economies of scale is high marketing
+costs reduce but you need consistency
+you need similar kind of uh service
+experiences everywhere which these guys
+who were there for quite a few years
+let's say 25 years because 25 year old
+company they might not be interested all
+of a sudden to give certain rajput food
+in in a Maharashtra based uh hotel or
+some maharashtrian food in a Raj West
+hotel they might be not be interested in
+giving that kind of products and
+services because they might not be
+interested in giving a standardized
+thing but that was needed it needs
+consistency when you do a corporate
+branding dealma with uniquness and
+individuality so that is something that
+as I just told Corp maning May deter
+some customers and managers also because
+some customers might want that flavor
+the local flavor some managers might be
+more interested to give the local flavor
+this guys will deter and then there were
+significant in Investments involved so
+that was the business problem now that
+which one should I do I have both pros
+and C in both the side in mathematically
+which one should I do so there was some
+information that they collected and the
+assumptions and the informations were
+given here so number of unique GES were
+around 115 this value was given average
+daily spend with branding without
+branding both was 750 but with corporate
+Bing it was growing at a 6% rate and
+then average number of stays is two days
+average gross Maring is 32% in both the
+cases average number of visits per year
+per guest because cross bending will
+increase a little bit of number of
+visits it is 1.2 it has gone up to 1.3
+average marketing expenses much higher
+in case of corporate
+branding what is more interesting is
+that the total number of repeat guest is
+5750 additional so this is something
+which is important to understand so
+there are 5750 number of additional
+customers and number of multiproperty
+guest is 10% of this so previously it
+was 5% that goes up to 10% of this so
+that is what this additional 5750 comes
+up and to do as I told there is a
+marketing cost involved in doing this to
+the additional marketing cost is almost
+$10 million $1 million and the
+discounting rate is 8% is what I have
+considered and retention rate also
+increased by 5% as I told so 21.67% so
+these are some of the basic figures that
+they calculated from their exhibits
+various kinds of information various
+charts reports and Etc so from there
+this CV calculation is done just take
+check what I have
+done so first have done without
+corporate branding so without corporate
+branding in the zero year number zero
+the acquisition cost if you check here
+it is $150 see 150 is the guest
+acquisition cost so that is what is the
+only cost there is no marketing cost in
+the first year because you are not doing
+anything so that is the cost and what is
+the benefit you generate zero but in the
+second year this guy stays for two
+nights and aage number of time he comes
+is
+1.2 and per night he spend is 750 rupees
+so then Revenue per customer is nothing
+but the multiplication of two into so
+750 rupees per night two nights in an
+average you stay so 1,500 rupees and 1.2
+times in an average you come to me so
+then another into 1.2 is coming up to be
+1800 and that is increasing this
+particular value is increasing at a rate
+of
+6% so you see this formula is the C5
+into 1.06 this formula is D5 into 1.06
+so slowly it is increasing and that's
+why your revenue is also increasing and
+if your revenue is increasing like this
+what is the profit profit I told that
+the margin is how much 32% margin in
+both the cases so this value into 32
+this value into 32 this value is in32 so
+this is the money that you generate
+and this is the first year acquisition
+so no other acquisition cost and first
+year marketing cost is zero second
+Year's marketing cost is 130 and that is
+increasing at the rate of 3% so 130 then
+130 into
+1.03 that into 1.03 that into 1.03 and
+so on it is increasing so that's why the
+profit is nothing but the gross profit
+minus the cost gives me the profit if
+the customer is retained and that is how
+I'm getting here which is nothing but
+this minus this minus this so 576 - 130
+446 0 - 150 - 150 611 - 134 that's why
+I'm coming
+47666 so these values are actually up to
+decimal point so you can check that and
+so on I am getting certain
+values now what is the probability the
+retention rate is 16.67% so the guy
+whoever
+I'm spending the accusation cost I here
+the assumption is whoever I'm trying to
+acording gets acquired so one second
+year is also coming that's why one after
+that the acquisition the retention comes
+in so up to here it is the probability
+that this guy will be here is one after
+that the retention is 11167 then this
+into 11167 then this into1 167 so
+basically
+11671 11167
+s167 cub Cube and so on so if this is
+the
+probability and this is the probability
+of retention and this is the profit if
+returned then what is the expected
+profit this into this probability into X
+so that gives me the expected profit if
+I consider the discount factor which is
+I've taken as
+1.08 so I have I got okay so discount
+Factor has to be not not into 1.08 okay
+okay sorry sorry so this is the discount
+factor means this is basically the
+denominator that by which I will divide
+basically so this is the discounting
+factor so the values I'm getting is 446
+divided by 1.8 which is 413
+79 divided by 1.16 which is something
+like that and so on so this kind of
+discounting factor I got if I add them
+up I am getting 345 this is my Net
+Present Value I just copied and pasted
+the whole calculation
+here in case of the only thing that
+changes instead of 1.2 it was 1.3 fair
+enough then uh instead of 150 along with
+that there was a marketing cost which is
+1 million divided by
+115 these are the number of customers so
+that is the acquisition cost then this
+remains same it starts from 1
+38.7 and this acquisition cost is still
+there fair enough so I got certain
+amount here and the rest of the
+calculation is still absolutely same you
+see the probability of retention also
+increased 1167 1667 to 2167 and the
+calculation gave me that the total npv
+is coming up to be 4001 so the
+additional money that I'm generating
+over 45 and this is
+56 and increase in total profit is 56
+into the number of customers which is
+this much so if you are saying that your
+cost of doing The Branding is lower than
+this then you should code for corporate
+branding so that is what we can get a
+generate So based on that it's a
+positive value based on that they have
+gone for a corporate branding and after
+corporate branding this is the post
+branding comparison you will see that up
+to
+2013 this was the situation for Rosewood
+if I just plot only rosewood's thing I
+forgot about the other one so I will
+just focus on rosewood's performance
+so just check rosewood's performance
+that and and what what what the big
+number of rooms I will just delete I
+don't need that okay now check that so
+from two occupancy
+R uh which is the rid was more or less
+same if I just uh delete this two you
+will understand that this is not exactly
+same but slowly the revenue per night
+has also gone up and the ad rate they
+could increase over the time but even
+after increasing a year you see after
+2003 when they did this corporate
+branding after that it increased the
+occupancy rate also increased from 50%
+or or let's say this one is how much 65%
+it increased to 71 and then uh the value
+is here also here it is how much 65 so
+from 62 it increased to 65 and then 71
+and then it got saturated there probably
+71 and 70% so almost 78% increase in
+occupany rate happened and repeat
+customers as I told went up by 5% and
+the revenue also uh re Revenue also go
+went up from uh around 218 to
+$300 and then ADR also went up from
+$351 per night average daily rate to
+$429 which is very high so and then this
+is the number of rooms number of rooms
+they actually reduced a little bit over
+time because some of the properties they
+cancelled and then then again they
+acquired some other C property so that
+is the situation for Road RS you can
+compare the values with other hotels
+also and see that whether Rosewood in a
+comparative scale was doing good or bad
+so this is how you calculate customer
+lifetime value and take a strategic
+decision but whether you should go for
+uh so after Story is in
+20044 Ros Hotel Ros Resorts Ros
+University and Ros orientation was done
+and in 2005 Ros uh become a big name a
+non-ambiguous name uh in 2006 slow
+change for well established Hotel Brands
+were done but slow Ros lifestyle was
+showing results and then in 2017 they
+could actually say after three years of
+calculations they could say that The
+Branding strategy the corporate level
+umbrella branding strategy was working
+so that is where I will stop this
+particular video with the case study and
+I will meet you with survival analysis
+in the next video thank you very much
+see you in the next video

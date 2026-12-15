@@ -1,0 +1,352 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagat chhat
+from vti kakur who is taking this course
+for you uh today we are in week nine and
+uh this is Session One in week n and
+this session this particular week we
+will discuss about customer charm and
+customer lifetime
+value now before I start uh this
+particular week I would just want to
+give a quick recap of whatever we have
+done till now so we have understood that
+what customers want after the our coding
+and Etc we started with that that what
+customers want so if you remember that
+any any customer if you want to do
+anything with the customer you have to
+first of all understand that what they
+want what is the needs wants and desires
+for those particular customers and how
+you can convert them to a demand so that
+is where we have started and we have
+done some different kind of analysis
+regression conjoint and Etc to find out
+that what customers are looking for and
+then we also found that how much will be
+the demand of this or or or before
+before going to the demand we actually
+also seen that how customers can be
+divided into multiple groups based on
+their preferences based on their
+behavior uh and then within those groups
+how the what customers want that defers
+we have seen that then we have discussed
+about uh customer demand and based on
+customer demand we have done various
+kinds of pricing quite a bit of
+extensive pricing exercises has been
+done and once pricing has been done we
+have come to uh marketing advertising
+models we have discussed about marketing
+mix models advertising models media
+decision so once you know that so price
+has been talked about promotion so out
+of 4 P Price Place promotion we have
+talked about in marketing mix we have
+talked about all of them in advertising
+models we majorly focused on the
+promotions part and in pricing we
+focused on price and in the product is
+actually something that we discussed a
+little bit in conjoint and new product
+development is something that we discuss
+later
+also we in the demand forecasting also
+we have talked about how new product uh
+diffusion happens after that we have
+focused on retail marketing and Retail
+related analytics quite a bit now
+another important factor in marketing
+which we have not covered yet is called
+Services now what is a service a service
+is something which is which cannot be
+stored so for example you buy a product
+you buy uh some uh sugar or some amount
+of meal
+or let's say one TV you can keep it
+somewhere you can store it somewhere and
+you can use it later but Services is
+something that you cannot use later you
+have to consume then and there it is
+intangible you cannot touch a service
+you cannot feel a service you can only
+uh consume a service so it is intangible
+it is not storable it is highly
+dependent on human to human interaction
+and moments of Truth so those kind of
+things are called Services examples can
+be Airlines example can be retail is one
+service actually example can also be
+Hospitality example can be restaurants
+it can be hotels and there are lots of
+different kind of professional and
+nonprofessional services that we know
+about now in often if it is moments of
+truth-based uh
+uh service encounter or or consumption
+encounters then it becomes very
+important for a marketing manager to
+keep this particular person alive to
+keep the relationship intact so because
+keeping relationship intact is very
+major aspect because you do not get all
+your money in one single interaction for
+example doctor do for a doctor uh or for
+a hospital they do not make money from a
+customer or a patient in one single
+interaction so they try to give a all
+around 360° kind of healthare to you
+your uh your OPD needs your intient
+means a little bit serious needs your
+medical needs in terms of medicines they
+provide sometimes diagnostic test
+sometimes they provide even medical
+insurance sometimes they provide so they
+try to give a all around all around uh
+uh service to you so that they know that
+by multiple moments of Truth they can
+give you better value and in turn can
+get in exchange they can get more amount
+of money so that is something that they
+are looking forward to so that is
+something that is true for all service
+Cas whether it is a profit making or
+nonprofit making for example government
+also get to give a all around kind of
+service to you do he gives you Police
+Service he gives you uh developmental
+Services it gives you Healthcare
+Services educational services so it's
+all around thing that they try to give
+you and that is not B of one single
+interaction it is not like you just went
+bought the service and come away you
+have to consume the service in multiple
+instances so when that is a important
+factor then customer relationship
+management or keeping this particular
+relationship alive so that multiple Ms
+of Truth can be created is something
+that is a very important factor for a
+marketing manager so if that is one of
+the major important factor for a
+marketing manager then he has to think
+carefully that how will I make sure that
+this relationship will go on for certain
+amount of time and how much time is VAR
+depending on which kind of business you
+are in for example uh if I ask
+you that how much is a average lifespan
+of a of a customer how much does he
+generally a customer becomes related to
+a service provider if the service is
+let's say a mobile phone so sometimes a
+mobile phone number sometimes that
+mobile phone number that you have been
+using you remain with that particular
+number or the service provider for years
+2 years 3 years you remain with him uh
+doctors also it might be sometimes years
+but if I ask you that what is your
+association with the service what is the
+average length of Engagement with a
+service with let's say a educational
+service provider a corporate trainer
+then that will be probably 6 months at
+Max or for Education Service the largest
+is the longest is probably the school
+days but you have already passed the
+school day so now it might be one year
+two year at Max so that is the lifespan
+and that is something that if if a
+customer stays up to that time period
+Then he is alive his relationship is
+alive if he comes goes out of the
+customer base before that or if he stops
+taking service before that then this
+customer is not alive now depending on
+situations also how you would measure
+that whether a customer is alive or not
+alive also changes so one thing that I
+just told is the average lifespan that
+is something which is
+important another important thing that
+creates a story here is let's say
+uh often times we have mobile phones
+with two SIM slots so you have slots
+where you can put two different Sims so
+two different numbers you can use can
+you tell me why there are two slots
+where you can use two different numbers
+because sometimes some particular
+service provider gives some offer which
+is more suitable to your need a
+and some other soft other service
+provider other Telecom company give some
+other offers which is more suitable to
+your need Y and the need X and need Y is
+something which you both want to be CED
+by the uh uh Telecom service provider on
+the other hand sometimes it is also a
+case that you need two numbers one is
+for your business people one is for your
+family so during the family time you
+generally keep your business number off
+so that nobody can disturb you at that
+period of time so that's how we actually
+have different kind of needs and we have
+two slots now what some now let's say
+one person is using these two slots two
+numbers is using okay and now all of a
+sudden what happens is from he was using
+uh both uh calls and mobile and and data
+and Etc so for a certain period of time
+data is common right he will not take
+call during his family time but data is
+common so data he used to use the Sim
+one the number one whatever is the his
+mobile number one for with that he was
+using the data services let's say all of
+a sudden he reduces that the data
+services to minimum possible data
+service which is required for the pack
+and the top up which he used to do
+before which is a large top up he
+stopped doing
+that now this number is still alive
+he is still using it for mobile calls
+he's still using for some SMS but data
+service he has stopped using so do you
+think that this guy has stopped using
+data service at all he has stopped doing
+any internet connection any any internet
+related activity at all no he has
+shifted the consumption part of his
+consumption from one service provider to
+other service provider so some service
+provider won the consumption came down
+it didn't become zero it became down and
+cons and service provider two it went up
+now service provider one has no idea
+what this customer is doing with service
+provider to so he has no idea but he
+just sees that okay the consumption
+dropped by
+40% so he will try to give this kind of
+offers that kind of offers so that the
+consumption goes up but he's not
+tracking down the exactly why is the
+reason this guy have shifted probably
+the Prof the cost is not the reason
+probably something else is the reason
+so until and unless you can identify
+that properly you can identify your
+switching properly or you can identify
+uh for example another example I want to
+give it's a classic example
+Banks Banks
+take the the average often times I'm not
+sure whether all bank takes but quite a
+few Banks take the
+average monthly balance M ABS they say
+monthly average balance as the
+measurement of whether you are alive in
+this particular Bank you are a customer
+of this bank or not let's say you like
+this Bank you let's say there's there's
+some Bank X you like it for quite some
+time but this was the bank which was
+only Bank available at your uh household
+now when private banks have come out
+there lots of other banks have have come
+up in your locality so what you did is
+you opened another account you found the
+services of the new banks are better so
+you open another account in the new bank
+but your salary account is in the old
+bank and sometimes go certain certain
+companies actually say that okay you
+have to tie up with this bank because we
+have a tie up with this bank so I will
+only pay in this bank's account so uh
+there was one time even today if you if
+you know there are certain organizations
+and institutions which do that now if
+that is the case if they will only pay
+in Bank x what what do you do you create
+a Auto Action Automatic action that
+every month on the 10th of that month
+you will pass on whatever salary you
+used to get to account X to account y
+you will pass on the whole thing on the
+10th of the month so because sometimes
+depend depending on which uh time period
+or delay and Etc the the money can be
+debited a little bit late one two days
+late so it is better to do it in 10th of
+every month so once you do that 10th of
+every month it goes to another account
+so what happens is what is the mean uh
+average balance so let's say if your
+salary is x amount let's say 1 lakh
+rupees per month then your mean account
+balance in that thing is
+33,000 1 lakh for 10 days that means
+33,000 for 30 days if you do just the
+maths so the mean so first 10 days the
+account balance was 1 lakh and last 20
+days it was zero so mean account balance
+is 33,000 if the mean account balance is
+33,000 this particular Bank thinks you
+are alive Customer because that is
+average more than average than the mean
+account balance in that particular Bank
+probably so if that is the case he
+thinks that you are a profitable
+customer you are a uh you are a customer
+who is alive who are and they sends all
+of these things uh to you and they don't
+care about you actually they don't think
+that you are a customer who can switch
+they think that you are still alive so
+there is no problem with you but
+actually you are not the customer of
+Bank a you actually shifting all your
+money to bank B and then doing all the
+transactions there so there has to be
+some way to identify who has who is
+charning who is not ching who is staying
+back who is not staying back the
+definition has to be clear once the
+definition is clear you have to find out
+how I can correctly identify who are the
+people who are who has higher
+probability of charning if you can
+identify that better in a better way in
+a reasonably good way then you can
+Target those customers particularly so
+that you can give them certain kind of
+service certain kind of offerings so
+that they can be converted back or their
+switching Behavior can be
+stopped so that is the purpose
+broad major purpose of this particular
+video or this particular week's study
+and uh we will be as we go ahead in this
+particular uh uh week we will actually
+find out that what are the various
+nuisances that can predict a customer
+Ching behavior and in the further
+studies we will see that if I can
+control customer CH and if I can make a
+customer stay for C period of time then
+what kind of uh money that I can make
+which type of customer should I Target
+and all those details can be found out
+so that is a brief introduction of this
+particular week in the next video I will
+talk about uh how to detect the
+potential Ching Behavior thank you

@@ -1,0 +1,540 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chatar
+from vti Kapur who is taking this course
+for you and today we are in week six and
+we are discussing about marketing mixed
+models and advertising models so so in
+the last video we have discussed about
+uh how the various items of marketing
+mix actually interplay with each other
+but in this particular video uh there we
+have taken a linear model simple linear
+model and we tried to find out that how
+the effects are different but in this
+particular video we will try to do a
+little bit more we will try to bring in
+a little bit of complexity nonlinearity
+in the model and the effects of the past
+vavor also so if you see that data set
+that we have in week six season uh uh
+season 2 I think the data set looks like
+this and if I just zoom it up so there
+are quarterly data quarter of the Year
+quarter number and the advertisement
+spent price that you have done and this
+is the actual sales that had happened so
+I will first don't don't look at the
+other things we'll discuss about that
+first Focus on column number c d e g and
+I so quarter of the Year this is varies
+from 1 2 3 4 1 2 3 4 1 2 3 4 and so on
+and the next come is quarter number so
+there is a so so quarter number means
+how much data point I have so that
+serial number is given here the
+advertisements expenditure the price
+that I have and the actual sales values
+that I have so these are the five data
+points that I have currently now I we
+have to decide that what kind of
+advertisements uh so so how if you
+remember that the first thing that we
+decide is how the sales is dependent on
+the price and the advertisement that we
+have done now advertisement is often
+times is assumed to be like this so for
+example we do not give on keep on giving
+advertisements if this is time period
+And this is the effect of an ad
+and let's say you give advertisement
+here here here and here the
+corresponding sales or the effect of the
+advertisement will first shoot up and
+then in this period when you have not
+given any advertisement people still
+remember about you but slowly that
+memory comes down so memory decays the
+decay of memory happens so it happens
+like
+this and then again you give some M
+again it goes up again it happens like
+this and again it goes up and again it
+happens like this and so on now how the
+dec will happen whether it is a linear
+Decay or nonlinear Decay or or or carv
+curve uh related Decay is something that
+is still a area of research but these
+kind of things happen so all I'm trying
+to say is that at this
+point at this point the the effect of
+the ad is dependent on how much ad you
+have given here and how much dek has
+happened so based on that asumption
+there are lots of equations that has
+been created so one of them is like this
+where there is something called add
+effect so if you carefully see the
+formulas here it has been
+written it has been written here that uh
+add stock there is something called add
+stock so I'm saying that the ad effect
+gets in my memory as a stock it's it's
+like it weaves like a inventory whatever
+there in the inventory models that we do
+do the similar thing here the at stock
+is Lambda into the previous stock so
+whatever previous stock was there in the
+last time period that will Decay a
+little bit so last time period probably
+let's say the the the measurement was
+like this at the last time period the
+measurement was like this this Lambda
+into this comes
+here so this
+particular measurement is basically if
+this is a the second one is Lambda into
+a the next time period it will be then
+Lambda is basically between 0 and one so
+that is Lambda into previous Talk Plus
+the ad spin now if you give certain add
+plus the current ad so if you give
+certain ad at this point if you give
+certain ad at this point it will shoot
+up so it will DEC deck Decay if you give
+certain add here it will again shoot up
+so that is something this particular
+function is writing about so which is at
+stock is equal to Lambda plus previous
+stock plus current ad so this is
+something that we are trying to do here
+and then the cells has different
+components in it so I will explain one
+by one the various components of the
+sales so the sales has different
+component in it the first component of
+the sales is let's say the price
+elasticity so I keeping everything else
+constant so if a everything else remains
+constant in this equation so sales is
+equal to price to the power minus
+elasticity so why that is coming up what
+is elasticity elasticity is basically
+Delta d by D minus for D is the demand
+and Delta P by P that is elasticity
+there's the formula so if you remember
+that that is the formula of elasticity
+so then I can write
+Delta P by
+P is equal
+to
+or is equal to minus Delta d by
+D can I write
+this or can I write Delta d by D is
+equal to minus E Delta P by
+P fair enough now can I then write this
+that d d by
+D is equal to minus e d p by
+P I can write this so if I write this
+and then if I do uh try to do a
+integration in the both sides I will get
+basically log of D is equ Al to some
+constant minus E into log of
+P am
+I fair enough so log of D is equal to
+some constant into log of minus P I
+assume that constant to be zero so then
+D is equal to
+basically our Ln D is equal to C minus
+Ln P to the power minus
+C this is the formula so a log B can be
+written as log of B to ^ a so that
+particular formula I have used
+here fair enough so then D is
+basically equal to so if C is equal to
+0 then e the power Ln p ^ minus C
+basically p ^ minus C so that's why all
+I'm getting is demand
+is some constant in price to the power
+minus elasticity now that part is clear
+so the price effect on demand is
+basically price to the power minus
+elasticity assuming that it is your
+price if it is somebody else's price if
+it is your customers competitors's price
+which where the price increases your
+demand uh goes up competitors price
+increases your demand goes up then that
+would have been price competition into
+minus plus elasticity of
+competition because the this is called
+cross elasticity the elasticity of
+somebody else's on your demand which is
+a positive effect but I am not taking
+into account that part right now so I
+will probably delete that part so this
+is what I have so then price it to the
+minus elasticity and then the demand
+will have a seasonal component and train
+component the seasonal component is
+basically a seasonal compon component
+seasonal Index this will be multiplied
+by some some particular constant and
+then there will be some Trend component
+now in this particular function the
+trend has been defined as a
+multiplicated trend so Trend to the
+power quarter number you can also write
+Trend into quarter number no issues so
+train let's a into quter
+number okay and then there will be a
+constant in at the front now the only
+part that is left is how the
+advertisement will affect now advertis
+will not affect on price advertisement
+me will not affect on seasonal in
+advertisement will effect on the trend
+so any it will either trend is what
+whether it is going up or going down
+that going up or going down it will push
+further up or further down something
+like that is what the advertisement will
+do so that is some beta parameter into
+the at
+stock that is what will come here
+so this beta parameter into add stock we
+have writing is as ADD effect into add
+stock so I will change this part as
+quarter number into this thing you can
+you can do multiplication or so this is
+something is my overall SES now I what I
+do not know I do not know what is my
+previous stock I do not know what is my
+Lambda I do not know this constant I do
+not know the uh the trend component the
+ad effect component the elasticity the
+seasonal index all of these things are
+not known and I have to estimate them so
+to start with I thought that each of
+them is one everything and initial stock
+is 10 so how much is the ad stock then
+the ad stock is here initial stock
+plus uh initial stock
+into
+Lambda plus current ad and this here it
+is previous at stock into
+Lambda plus current ad
+and here before I jump the Lambda should
+have been
+F4 so this is what my ad stock
+is fair enough add stock looks like this
+then what is the sales forecast the
+sales forecast is
+basically carefully you see the sales
+forecast is this
+constant into the trend component I will
+write something here here
+into the price to the^ minus elasticity
+component I will write something here
+and into the seasonality component I
+will write something here so let's write
+the seasonality component seasonality is
+what we look up what we look up of this
+quarter
+number in this
+particular
+table and two comma
+false and and this
+L6 and M9 should be in a in a table form
+so that is what I have created we look
+up C6 C6 means the quarter of year in
+which table L6 to M9 so this
+table this table and then two comma
+false and what is the price to the power
+minus elasticity this is
+price to the
+power and within another
+bracket here I have to write minus
+elasticity
+minus this elasticity and elasticity
+also should be in
+F4 and
+then so you can pause at various point
+of this particular video and see and
+then the coton number into the
+train c number into the trend and Trend
+should be F4
+plus add
+effect into add stock and add effect
+should be F4 so that is my
+forecast and if I just drag it this is
+the forecasted sales that I am getting
+and what is my average percentage ER
+this is my uh forecasted minus actual
+divided by actual something like
+this
+uh okay absolute so I will take
+abs and mean absolute error is basically
+average
+of these
+values average of these values why it is
+coming zero here okay so M5 should also
+be in
+F4 okay so mean absolute eror this is
+the thing and this is the guy whom I
+have to minimize so I go to data
+solver and I try to minimize this
+particular person so I will say that set
+this is my working directory here uh
+sorry set my objective on that cell
+j4 and then minimize this and whom will
+I change I change all the parameters
+that I have to estimate I will
+change this
+people comma and my initial stock which
+I do not have an idea if I have an idea
+I will put that otherwise if I do not
+have the idea I will put that there now
+all of of these guys will have certain
+constraints for example let's say the
+add stock the initial stock the initial
+stock will
+be greater than
+zero and initial stock will be smaller
+than 100 something like that because you
+will see that all the add expenditure is
+between 0 to 100 so I am keeping it 0 to
+between 0 to 100 fair enough and then
+let's say
+the these values should also be greater
+than zero see the effect of
+advertisement on sales has to be
+positive the elasticity we have assumed
+to be positive that's why we have take
+minus elasticity the trend
+component can be whatever I don't not
+know negative positive so I I will not
+put the train component in this thing
+and then let's say the Lambda let a
+trend also positive because it's going
+up a little if you plot it will see that
+the trend is also going up the Lambda is
+is between 0 to 1 so this is something
+that is important we have to check and
+this constant terms has to be positive
+otherwise your sales will become
+negative so I will put everyone here has
+to be greater than equal to
+Zer
+okay and let's say
+everyone has to be smaller than equal to
+100 add and this Lambda
+DK so this has to be smaller than equal
+to
+one add anything else I think that's
+fine so these are my some of the
+constraints that I have written and I
+will use let's say evolutionary method
+and I will try to solve it so all
+variables must have upper and lower
+bound so do I not have for every
+variable upper and lower bound I have to
+check for example uh okay so this has
+been written as i1 sorry so change this
+will be not i1 but H not H1 or i1 okay H
+and then M1 to M9 is between 0 to 1 and
+M4 is more than one now I have to try to
+solve so it is solving and it has
+already reduced to
+215 and it will take some time probably
+I will wait for 1 minute to see what
+happens and then I will I will press an
+escape so what it is doing is it is
+trying to change all these values and
+trying to reduce the map as lower as
+possible when I get that what I get is
+the function of sales where some limit
+level of nonlinearity has been taken
+into account in my picture and okay so
+it is stuck at 212 so I will just press
+an escape here and I will stop and I
+will say that okay so keep my solver
+solution and this is the values that I'm
+getting so why it is saying
+that I could have have done a little bit
+more probably so it is saying that this
+is these are the AR effects you will see
+that the for every this thing it is
+going up by 51 for every increas at
+stock and the elasticity is like this
+and the trend is like this and so on the
+values for all the Lambda value is
+coming up to be one Lambda value coming
+up to be one means absolutely full at
+effect in the next which should not be
+the case we so if you had run the solver
+some more time we would have got a
+better Lambda value there is no k at all
+so this is something that is being shown
+which might not be the case properly
+this is something that we have done till
+now now another addition of this thing
+is see at stock here we are writing
+Lambda into previous stock plus current
+ad now often time people the researchers
+suggest that the effect of add is not
+linear that your add expenditure goes up
+and your add effect this guy will have a
+this kind of a relationship which is it
+increasing but the marginal increase
+drops that means it will look like a uh
+I I would say look like a a carve or
+something like that so why it will it
+will finally actually saturate at some
+level so it to bring in that part of the
+story where the effect of AD spin on the
+ad effect is actually coming down as
+that spin goes going up the marginal
+effect is coming down to take that we
+are introducing a logistic function so
+here if you see this part is actually a
+logistic function where 1 by 1 plus e^
+minus Alpha into X Spin and we are
+estimating one more parameter I can just
+put one more parameter Alpha and then I
+can estimate it and I can try to solve
+this things so this is something that I
+will not do this is something that you
+should try to do on your own when you
+try to solve with this particular sheet
+so only thing is you have to put another
+this thing called Alpha create the
+functions based on that and then
+optimize Alpha as well remember Alpha
+has to be also positive because
+otherwise ad effect will be going up
+like this rather than coming down slowly
+so that is something that is now once I
+have these results what do I do let's
+say it's the next time period in the
+next time period This one is one this
+one is 25 and let's say I do a
+expenditure of 32 then how much is my
+ADD stock my air stock is something like
+this and let's say the price is uh let's
+say around uh 41 and then this is my
+expected forecasted sales in the next
+time period now I might want to know
+that at what level of
+price and what level of AD expenditure
+this particular value which is a
+forecasted sales maximizes or like if
+with this for cuted sales we can do the
+for cuted Revenue also as we have
+forecasted profit also as we have done
+for video one week one uh sorry week six
+season 1's video we can do that kind of
+calculation also if I if my job is only
+to sales maximization I have to find out
+that now if I change this if I try to
+optimize this based on the formula I got
+this thing if I change 30 to 32 to 30
+this value changes if I change 41 to 45
+this value changes so what com
+comination of these two will give me the
+best result so all I'm trying to do here
+in in comparison to the previous Excel
+previous uh video or previous session is
+that we have created a functional
+formula which is a little bit difficult
+to estimate which is bigger than the
+previous one where here the nonlinearity
+components were also included in the
+model and based on that we are trying to
+predict how much will be the uh this
+thing and Lambda is right now I'm
+getting one actually in real life
+situation Lambda is something smaller
+than that you can actually estimate
+Lambda outside your data set also and
+you can put that value uh and then you
+will be finding out the DK effect of the
+advertisement in the if you have run
+this particular thing for some more time
+probably you have also seen the DK
+effect and that is how the advertisement
+and sales promotion works now till now
+till this video we are still discussing
+advertisement and uh sales Pro Sales Sal
+that means advertisement and pricing as
+only one single component so there is
+only one type of AD and there is only
+one type of price but we have not
+considered multiple types of price
+promotions that you can give and
+multiple pricing schemes that you can
+give at the in combination with multiple
+types of ads you give this is the
+collective ad expenditure but the effect
+of AD expenditure might be different for
+TV the DK will be different from TV
+different from Radio different for other
+uh people which is still not being seen
+in this particular video at a greater
+depth so in the next videos where we
+will discuss about marketing mix and Etc
+we'll go in Greater depth about how
+various types of ads in various channels
+will actually affect and we will also
+bring in the other components of
+marketing mix as I told that marketing
+mix has the the product component also
+and the and the place component also so
+you have to decide that okay if you have
+a marketing budget how much money now
+this marketing budget sometimes comes
+into account with the with the supply
+chain budget as well but still if I
+think overall as an organization they
+can put money on the supply chain side
+on the margin and Etc side also so where
+sales and uh and your branding managers
+these are the two people where in most
+of the organization they're competing
+with each other the sales guy say that
+the marketing guy uh gives me uh
+or branding guy gives me unrealistic
+assumptions or branding guy promises
+such such things which cannot be
+delivered and The Branding guys often
+tell that these sales people are not
+performing well they are not actually
+pushing themselves and etc etc so these
+two people who are sales guy who
+actually talks about who are in the
+field who talks with the uh with the
+with the retail stores who gives the
+margin and uh then there are certain
+supply chain managers also who gives the
+margin to the who give certain rents to
+the to the to The Travelers Transporters
+and Etc these are all place related uh
+cost SP related uh Space Place related
+um Investments now how those Investments
+interplay with the advertisement
+expenditure in multiple channels that
+you are doing and how all of these
+things also are related with this R&D
+expenditure or product development
+expenditure that we are doing or product
+management expenditure that we are doing
+this is something we're slowly going to
+a little bit more complex complex models
+here we have brought in a little bit of
+uh nonlinearity but further more
+complexity can be brought in in our data
+set so we'll do that all of these things
+in the next videos in this week six only
+thank you for being with me I will meet
+you in the next video

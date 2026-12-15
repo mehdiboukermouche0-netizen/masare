@@ -1,0 +1,864 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is week two and I
+Dr shagat chatar from vgit kakur who
+will be taking this course so in the
+week two we will talk about what
+consumers want so this is this will be
+the overall to topic of this particular
+uh uh week and there will be as usual
+six sessions and we'll discuss that how
+we can find out what consumers
+want so to start with the first Basic
+Marketing thing that we have to
+understand is that uh there are certain
+Concepts called uh need want and desire
+or demand which is there in marketing
+101 and that and these three things are
+different and for a marketer these three
+things are very important that why these
+things are different and what I I should
+focus on and why I what I should not
+focus on and so on
+so so need want and demand so the first
+basic thing that I want to focus on is
+that what is a need so a need is all the
+basic necessities of a human being which
+is required to survive for example the
+physical health the food the shelter
+safety uh financi IAL support So
+initially we used to talk about food
+shelter and uh probably uh the clothing
+that we wear but rather than instead of
+that there will be much more uh basic
+things that is recorded probably a
+little bit of connectivity uh as it has
+been written here mental well-being
+quality education now all of these
+things have become a part of our basic
+need now this is our basic need and we
+need this to survive but but there is
+another concept called want so basic
+need is something which is without which
+you will not survive on the other hand
+there is something called want which is
+actually a little bit higher version of
+need and it is probably sometimes
+opposite to need it is not something
+that you will not survive without of it
+so you will actually survive without
+your want as well but still you probably
+uh probably love to have that love to to
+uh consume that or love to have those
+kind of services with you so that is
+called one for example let's say I've
+given a picture of a uh baby here a kid
+and for him food quality food good food
+is something that is his need but baby
+wants candy that candy that he is asking
+for he or she is asking for is something
+that is his want so without that candy
+he will survive but still he wants that
+because that is something he finds
+pleasurable or probably something that
+is uh that gives uh attracts him more or
+her more and etc etc so that is the
+basic different between need and one for
+example in case of a when we travel uh
+let's say a a safety a safe uh place to
+sleep at night is something that is a
+basic need on the other hand a hotel
+with a comfortable bed and a good bath
+and and running hot water and Wi-Fi
+facility and etc etc is your want so
+without the comfortable bed without the
+running water you will still survive you
+will still will be able to travel but
+your travel experience will not be that
+good so majorly marketers focus on this
+want part and they want to convert this
+want to a desire or demand part so
+desire with a price tag is something
+called demand what is a desire so when
+when a want is targeted towards a
+specific thing then that becomes a
+desire and that has certain price tag
+with it with it that becomes a desire
+for
+example let's say I am as I told that I
+will be traveling and I will be
+traveling and I am looking for various
+kinds of product options and Etc or or
+probably in this case Hotel options and
+Etc where I will stay and this Hilton
+Tokyo Hotel has uh rooms of different
+quality okay and you will see that the
+zooms quality has slowly improved over
+one step to other step now hold the all
+of them are provided by this Hilton
+Tokyo Hotel now the one is at
+$432 the another is
+$321 and another is almost $267 which is
+very low the value deal is
+$267 now what they is trying to say is
+that they trying to see that which one
+of this particular uh particular uh
+products that they have and Associated
+prices that they have which one will be
+having higher desire for the customer
+customer will want to have which one and
+if the price and the desire matches if
+the willingness to pay of the customer
+is matching with the desire uh so
+matching with the price then the desire
+will convert to a demand so he wants to
+stay in this the last one which is let's
+say King janitor sweet Hilton room he
+wants to stay in that that is his desire
+that I would want to so so good hotel is
+something that is a need uh lots of
+facilities in the hotel is the want when
+that want is targeted toward a
+particular solution which is in this
+case this King King Junior sweet uh
+Hilton that is a uh probably that is a
+desire and when the desire converts to
+willingness to pay of the consumer that
+willingness to pay if that matches with
+the price that is qued here for
+$32 then that becomes a demand if the
+willingness to pay is lower or equal to
+that particular price that you're cting
+that becomes a demand now why this story
+is important because this story is
+important to know that what converts a
+need to a want what converts a want to a
+desire and how to make that desire to a
+demand by giving the right price for
+that particular desire all of these
+things is important for a company to
+know and that is where the what
+customers want what customer values this
+kind of story comes
+up so what are the various sources of
+information from which you can know that
+what customers want so there are lots of
+places where customers themselves say
+that what I want what I don't want and
+Etc one of the major source of that is
+probably the the qualitative survey that
+you take often times you take surveys
+qualitative sometimes quantitative as
+well all form of surveys that you take
+uh to say that whether you are happy
+with us if you are not happy then what
+is uh the place where you are not happy
+what kind of features you are asking for
+uh what are you looking for what are you
+not looking for all of these details you
+can ask the customer so that is the
+first way basically simply
+straightforward ask the customers what
+you want what you don't want what you
+like what you dislike sometimes you do
+not ask somebody else ask for you for
+example uh let's say the review websites
+like Amazon has all the reviews uh
+listed there sometimes they are verified
+customer and Amazon ask those customer
+that okay can you do you want to put a
+review sometimes a customer who is not
+verified customer has bought from some
+other source can also go and put their
+review there so that is a accumulation
+of lots of reviews uh sometimes by
+verified customers sometimes by not so
+verified customers so that is also a
+major source of information A Product
+Company can actually go through all
+those product reviews that has been
+posted there and can get an idea that
+what are the things that they want to
+they should improve what are the things
+that they should not improve or they are
+okay with and what has higher importance
+what has lower importance and Etc and we
+will do a small case study we have
+started doing a small case study in the
+last week also we'll continue on that
+and we'll do later point of time more
+case studies on on the text part of the
+uh review also to find out that what
+matters what is something that customers
+want review websites can be
+tripadvisor.com also so tripadvisor.com
+as I was telling or there a lot of other
+hotel reviews where both quantitative
+data and qualitative data both type of
+data is collected so if you have both
+type of data you can actually mix and
+match quantitative techniques and
+qualitative techniques probably uh uh
+text mining techniques like like let's
+say uh probably natural language
+processing as well along with your
+quantitative techniques all form of
+quantita techniques regression
+econometric techniques or machine
+learning techniques and you can all of
+them you can combine them together and
+to create Insight so at the later point
+of this particular course we'll try to
+do that how that is done but here also
+we'll see some of the easy ways to do
+the same thing it can be the complaints
+website also so consumer complaints.com
+or cons complaints. if you go to those
+kind of websites you will find out how
+people are giving proposing complaints
+now complaints are generally negative
+reviews there will be nothing positive
+there in most of the cases but you also
+will know that what are the major
+reasons for which customer are
+complaining and there can be online
+forums also where people discuss with
+each other it's not only uh for example
+what consumers want in that space online
+Forum comes very handy when you are
+doing a product Improvement for example
+let's say salesforce.com We There is a
+let's say Forum online Forum users forum
+and users forums are there for all other
+various kinds of uh various kinds of
+tools that are there for example
+Microsoft's powerbi or let's say ibms
+Watson all of these guys will have their
+own online forums where the users will
+actually talk about what kind of
+improvements has to be done what kind of
+improvements is required what they're
+facing difficulty and Etc so one user
+posts another user gives the reply of
+that and Etc now if you can sometimes
+one user gives uh product recommendation
+or Improvement recommendation other
+users come and vote there so from also
+from those kind of information you can
+get an idea that what customers is
+asking
+for now the second part this is where
+the customer themselves either by you
+ask you asking or they are on their own
+motivation they are expressing their
+requirements their needs but not always
+is something that happen so sometimes
+you have to track customers Behavior
+what they are doing what they are not
+doing to find out that what customers
+want for example one of the basic thing
+that we do here in this case is Choice
+models and we'll discuss in length about
+Choice model Choice model is nothing but
+quantitative modeling about customer's
+Choice as simple as that now customers
+can choose many thing customer can
+choose probably whether I will continue
+with this service or not so let's say
+you have taken a Netflix subscription
+and Netflix want to know that out of all
+my customers let's say 1 million
+customers which of the customers are
+more have more chance of raging that
+means they have more chance of not
+renewing their subscription in the next
+year and what are the drivers of that
+what is the reason what customer are
+asking for which they do not have that's
+why they will churn out if they can find
+out that then they can actually create
+designs they can create products they
+can create offerings which is targeted
+towards those customers who are trying
+to CH out so here it is a binomial model
+binomial because there are two options
+available either customer stay or
+customer goes out one or zero now it can
+be multinomial model also for example
+example let's say customers has three
+choices let's say customer can or or
+more than uh three choices let's say
+customer can stay where he is customer
+can upgrade customer can downgrade or
+customer can CH out so customer has four
+choices today I have a subscription of
+the medium plan I can upgrade to a
+Premium plan or I can downgrade myself
+to a basic plan or I can stop using the
+product at all so there are four options
+available to this customer in this kind
+of a situation and this it is available
+for many other for WordPress let's say
+WordPress has lots of plans if you are a
+if you are a user of
+wordpress.com where you can create your
+uh create your all your uh webites in a
+part in the platform rather than
+downloading the
+St downloading the I would say codes and
+Etc you want to just do a dragon drop
+kind of Designing of a website you can
+use wordpress.com and vc.com has
+multiple features along with multiple
+pricing options and as more and more
+features comes out the pricing options
+are also there and the prices goes up
+now you can upgrade you can downgrade
+you can unsubscribe to certain products
+you can subscribe to certain products
+all these options are there when all
+those options are there in your hand and
+you want to model consumer behavior and
+you want to know from that information
+that what consumers are asking for you
+have to do a multinomial mod Choice
+modeling that is also a part of our of
+of what whatever we cover and I will
+come to that and the Third Way which is
+a combination of the previous things
+that I told is something where I am
+doing an experiment experiment means I
+am creating the situation it's not a
+natural uh ordance that is happening I'm
+creating situations for the consumers
+and then I'm asking the consumer that in
+this situation how you will behave so I
+am tracking his behavioral data only or
+his prefer data only but I'm not
+directly asking that what you want or
+what you don't want or I am not directly
+tracking his behavior in an actual
+situation because not sometimes we try
+to uh create certain situations which is
+not available in the market till now
+let's say you are trying to introduce a
+new product so if the customer will ask
+or has a has a need or they will like
+this new product or not some new
+features you are trying to add on that
+new features whether customers will
+appreciate that particular feature or
+not you cannot get that from this
+behavioral data option number two you
+cannot get that why because that
+offering is not there in the market if
+that offering is not there in the market
+you have no idea whether the customers
+will like it or not so then you have to
+create situations for the customers for
+some sample customers that okay I have
+created this situation now you tell me
+whether you like like this or not so
+that exp that part is called consumer
+experiments one of them is conjoin
+analysis where we create
+multiple uh options for the consumer and
+then ask the consumer to either rate or
+rank or give a choice about those
+particular options so these are various
+things that are there in today's session
+session number one of week two we will
+talk about the first part and that do
+with quantitative data not with
+qualitative data and then we will in the
+next sessions we'll talk about the rest
+of the
+parts so I will come
+back in your uh files you will find out
+that there is a week 2 s uh S1 week 2
+session 1. R file I ask you to open that
+so it's
+opening so as usual when we start I
+would ask you close everything other
+than this one clean your console clean
+your global environment everything is
+clean so we will work with the same data
+set that we were working before the same
+Hotel review data so if I just put the
+session directory to source file
+location make sure that here is the
+sample Hotel data file and here is my W2
+S1 file they are holding up in the same
+folder so I have I can now read my data
+set and my data set has 942 observations
+of uh 11 variables this is what we have
+done in the last class uh we will also
+find out the missing value we'll also
+find out the outlier and remove them so
+these codes are actually taken from the
+last class so we'll select this and run
+it
+directly and then I will try to compare
+between the attributes remember there
+are six attributes if you remember that
+there
+were six attributes and those attributes
+were uh rating value location Sleep
+Quality value means value for money uh
+location Sleep Quality rooms cleaniness
+and service these are the six aspects
+and I want to know they relative
+importance so one thing thing is they
+are all 1 to 5 point scale so I can
+directly run a review but sometimes the
+means are different no so to make sure
+and probably the standard deviation of
+these variables are also different to
+make sure they're comparable we change
+it to their scaled form so I change both
+the Y variable and the 6X variables to
+their scale form so scale means
+standardized form standardized means the
+Z isal to x - mu by Sigma so that is the
+standardized form so where Z is = x - mu
+by Sigma if it is a population and Z is
+= x - x bar by S if it is a sample so
+whatever so you find out that and you
+find out the corresponding Z
+value so once I find out the Zed value
+what I will do is I will be doing a
+regression so this is the regression we
+have done before where I have taken
+review overall rating as my
+y AIS and all the six things one by one
+so location plus slip quality plus rooms
+plus cleaniness plus service and so on
+as
+my X variables so once I do that and run
+that I get a data I get a result and the
+result is given here and that is the
+same result I actually brought out here
+and now I want you to see this result
+carefully so I have just run that
+regression and and uh the a statistic is
+189.5 uh degrees of freedom is 6a 865
+and P value is much lower than 05 so we
+are okay with this rition results
+previously we have also discussed about
+the correlation so correlation is fine
+and then adjusted R square is 5651 in a
+marketing context it is good enough uh
+the data size is 900 so it's not very
+big data that I can say that okay all
+these results are meaningless or we have
+to further probe in in a greater depth
+that whether it is coming up to be uh
+any making sense or not on the other
+hand I can see here carefully that the
+most important factor is value for money
+value for money has the so all of the
+all the six factors are significant
+first of all location is less uh I will
+have probably I would say that even the
+T value is lower than the other ones so
+the P value is also lower and the
+coefficient value which is
+4994 into 10^ minus 2 means almost
+05 so that is 05 means that is the
+lowest out of all of them so other but
+the highest one is the value for money
+which is 2 28 almost 28 so 28 is the
+highest one so here it is 28 so this one
+is the highest one and then actually 05
+this one is the lowest one and then you
+can find out that which one is more
+important than the other one so this
+much basic information I can get that
+what customers want the most important
+thing that the customer wants is value
+for money and then the next important
+thing is service the next important
+thing is rooms room quality then the
+next important thing is cleanliness slip
+quality and so on so I will get a idea
+about what customers are asking for now
+my question next question comes up is
+that whether these anything else matter
+other than the six attribute so these
+are let's say these are reviews like
+these are actually something that
+customer have experienced before they
+come back and talk about this so we have
+to know that whether there is something
+else also that customers are asking for
+or not so the second thing that we are
+asking is does your cor traveler has any
+effect on your overall satisfaction so
+whom you are traveling with now this is
+not something that the that the company
+can control but company should have an
+idea that whether the C traveler
+existence of a c traveler might affect
+customers satisfaction or not or what
+customers is asking for or
+not to r that we done another regression
+if you just come down in this file does
+your caviller has any impact so what are
+the cavillers I find out the levels of
+travel type so line number 28 I'll run
+and these are the levels that are coming
+up so if you see carefully it is as a
+couple so you're traveling as a couple
+or you're traveling on business or
+you're traveling solo or with family or
+with friends so on business is business
+travel all other four travels are
+probably lier
+travels and then in the lier travels
+also you can travel alone you can travel
+with as a couple means with your spouse
+or you can travel with your family if
+you have kids and parents and Etc
+together or you can travel with your
+friends so these are the five possible
+options are there and I just add that
+the review type I just add here in the
+regression now regression in this
+particular case in many other softwares
+you have to actually create dummy
+variables and you have to create if you
+know you have to create four dummy
+variables out of these five why four
+dummy variables because you have to Che
+take care of the multicolinearity issue
+so let's say I have I have let's say X1
+so so one factor variable FV which has
+three levels L1 L2 L3 so L1 L1 L1 L2 L2
+L2 and L3 L3 L3 something like that and
+I create L1 L2 and L3 so the first one
+will be 1 1 1 0 0 0 0 0 0 the second one
+will be something like
+this and third one will be 6 zeros and
+then 11 one one now if you just add them
+up L1 + L2 + L3 this is always
+one this is always one for all of these
+guys so you cannot take L1 L2 L3
+together in the model you have to drop
+any one of them so you choose which one
+you want to drop and based on that you
+create a dummy variable to find out that
+which one is which which one has an
+effect and which one does not have an
+effect now here in this particular case
+this guy will actually create the dam
+variable on its own you do not have to
+do that that's the I would say advantage
+of using a factor variable in your model
+so once I done
+this I get certain results again and
+this is the same result I have kept here
+now under understand the result
+carefully so the previous ones are still
+there even here rating value for money
+is more important than other things but
+the two inform extra information that I
+got is that there are four new factors
+are coming up so remember there are
+there are five factors five types of
+review time one has been dropped and
+other four has been reported here so
+business solo with family and with
+friends and probably the one that he has
+been dropped is with as a couple so as a
+couple so as a couple is the level which
+is the first level which is probably
+even in a in a uh nomenclature wise in
+the in a alphabetically it is the first
+one so that's why it gots dropped so
+this is something that art does
+alphabetically whichever is the uh
+lowest level so first level that will
+get dropped if you want to change what
+it what gets dropped you have to change
+that particular level alphabetical order
+or you have to interpret it properly so
+that interpretation is important that is
+what we are going to do so if you have
+idea about how to interpret Nami
+variables it's not something that is
+new so here what I'm trying to say the
+first thing that I am trying to say is
+in comparison to as a couple which got
+dropped this solo guys and with friend
+guys are insignificant means that they
+are similar to them they are not
+different from them but business and
+family will have lower satisfaction
+scored Min -18 which is significant and
+Min -13 which is also significant so
+people who are traveling for business or
+people who are traveling with family
+they might have lower rating lower
+overall satisfaction level than people
+who are traveling solo or with friends
+or as a couple so you can say that
+people who are traveling in smaller
+group are most satisfied guys people who
+are traveling ING with their family is
+the second best and the least satisfied
+guys will be the business Travelers so
+you have to take you have to pamper more
+towards the business Travelers then
+towards the guys who are family
+Travelers and for other guys who are
+traveling with friends or solo and Etc
+they find out their own corner and you
+might not have to focus on them much now
+this is a very interesting finding and
+this is something that you the the
+customers the hotel companies can
+actually learn from the behavior of the
+customers now another thing that becomes
+important is that whether the distance
+so remember these are reviews and the
+reviews are posted long back so whether
+so the memory will play a role so
+whether the distance the time distance
+between the date of the travel and date
+of the review so you traveled on January
+and you wrote a review on June the 6
+months whether that has any impact or
+not because that will actually impact on
+whether you have anything any you what
+kind of things you remember or what kind
+of reviews you post and Etc so in a in a
+easy way we will say that so let's see
+first of all uh to do that you have to
+see the structure of the data in the
+structure of the data you will see that
+there are two variables that we have one
+is the review uh month of visit which is
+a factor variable and another is date of
+review which is also a factor variable
+so we have to convert this two in a date
+variables and I discussed about
+previously that there are another form
+of a vector which is called
+date so the first thing that I do is I
+change it to character variable so I
+write data dollar date of review one I'm
+creating a new variable is as character
+date of review so whatever was dat of
+review I change it to its character form
+so if I run this and then show you what
+this these guys are these guys are
+nothing but the character forms now here
+there are two types of dates two formats
+of dates that has been written one is
+the month day and year written as Dash
+and then another is probably month day
+and year written as slash so I have to
+create this thing so there is a function
+called as date as. dat you can go to
+help and you can go to Google and find
+out how as. date
+works so as. date if I write let's
+say let's say 01 01
+2019 and I want them so 01 let's say 111
+2019 so 1 November 2019 I want this guy
+to read it as a date I have to write the
+format exactly whatever the text is
+corresponding format I have to write so
+here what is the format the format is
+actually if you check carefully the
+format
+is the format
+is date DD then mm then y y y y this is
+the format right in common sense so in
+here what we write is percentage d
+B percentage M and percentage capital Y
+so this is the syntax why it has been
+written like this so I will go and do it
+right right like that so
+percentage
+D
+percentage M and percentage capital Y if
+I write that now it has been read as see
+the format has changed and this is the
+format now this guy is actually reading
+this part as a
+date see similarly so why percentage why
+why not something else to learn that we
+have to go to the help file of asate so
+some basic things is like this that ASD
+will ask you if you are written
+2019 correspondingly you have to write
+percentage capital Y if it is only 19
+you have to write percentage small y
+similarly if it is date date is
+generally uh double digit so you have to
+write percentage D for date for a date
+let's say 01 or 31 or so on and then for
+month if it is Aug August you have to
+write percentage B and if it is a u s
+full thing you have to write percentage
+B it is let's say month second month 02
+you have to write percentage M so M for
+month D for date so that is something so
+these are some basic FS you can go to
+the time date formatting and you can
+find out the other month as well and the
+other things like slash or do and Etc
+has to be absolutely what is written in
+the text so here if I have two forms I
+can I first change the SL ones and then
+the dot ones so I write data review 2 is
+equal to as. date data review one and
+what is the format I'm asking percentage
+in means month slash dat slash year year
+in full form so if I Lear run that and
+now want to see data review
+two you will see there are lots some of
+them are dates coming properly and then
+for the others lots of NS coming why NS
+coming because some of them are in the
+dash form they are not in slash form so
+this guys is giving wrong result that's
+why so for that what I have to do is I
+will be changing this thing in so I'm
+writing for those guys where it is in a
+why is data data review two data date of
+review two is coming as na change it to
+its date form and the date form is
+corresponding to this so if you run it
+carefully if you see the care see it
+carefully now if I run this and then if
+I want to see data review two all the
+dates are coming properly so the any
+mons are replaced with the new format so
+first I format the slash ones then I
+format the dash ones and then I put it
+together so this is the date of review
+the same thing I do it for the month of
+review now in case of month of review
+month of uh travel if you see the month
+of travel only has the month it does not
+say which date to to be safe we put one
+dash so for August 2014 for August
+2014 I change it to 1 August 2014 first
+date of that particular month I change
+it so that it I make sure that
+everything gives some value now it will
+create certain bias but we do not have
+information so we have to do our best so
+I have done that so how did I do that I
+have first changed it to character as
+usual and then I use a paste formula so
+what is paste is joins two text the
+first text is one dash the second text
+is whatever was there in that particular
+column which is data dollar month visit
+one and and separator means whether
+there will be certain Gap in so
+separator is equal to nothing double
+quotes nothing written under the double
+quotes means that you just paste them
+together you do not put anything will if
+I don't give that it will write one Das
+and then a space and then the rest so
+that is something that is not happening
+here so data dollar month visit one if I
+just run this and then if I want to see
+what is what I'm getting you will see at
+the end of the day it is 1 August 14 1
+September 14 1 July 14 so one has been
+added now it is still a character I have
+to change it to its date form by writing
+this
+formula so percentage D Das percentage
+small B Because Aug is written and this
+percentage small y because D4 is written
+D 15 is written not 20114 so I run that
+so if I run that what happens is I get
+two date columns and now the time
+distance between this to is the date of
+review which
+happens uh closer today minus date of
+visit so visit happens first and then
+the review so review minus visit so that
+gives me the time distance so if I just
+plot the time distance for some of the
+values it is coming na because the date
+of travel is not given but for many of
+them the time distance is
+available so for the I will just blindly
+remove the na on the not available one
+once so from 872 we got 806 which is
+around 66 observations got dropped still
+we have enough data to handle with and I
+only thing that I do is I introduce a
+Time disc variable here in the model and
+when I introduce this time dist variable
+and run the
+regression I get the result which looks
+like this you see the result the result
+looks like this the additional
+information by doing all of these things
+the additional information that I'm
+getting is this time dist so I'm running
+a regression between the keeping all the
+other variables that was already there
+in the model I'm not disturbing them I'm
+introducing one more variable which is
+the date of your travel minus the date
+of your review or the other way review
+minus travel or at that time distance
+I'm bringing in and that is giving us
+significant it's a small but significant
+result what does that mean a Time dist
+increases your satisfaction increases
+that means the later you give the review
+the more satisfied results are coming up
+what is the suggestion if that is
+something that happens should we
+actually delay the review seeking if you
+seek the review should you seek the
+review very close to the travel date or
+should you seek the review very much
+away from the travel date is something
+that's a important question and uh this
+is something you can actually go and
+search in Google Scholar uh by my name
+we have a paper on this uh me and uh
+Professor Aruna davari from Ahmedabad
+and Professor P Sharma from ctin
+University we actually have a paper on
+similar kind of data and similar kind of
+analysis we have done to find out that
+we we are trying to question that what
+customers want first of all whether they
+are focusing on outcome oriented factors
+or probably service or process oriented
+factors when they go to a service and
+whether this preference of process
+versus outcome
+changes uh depending on whom you're
+traveling with or depending on what is
+the time distance after which you are
+giving your review or depending on what
+kind of expertise level you have whether
+you are a Avid traveler or you are a
+probably knife traveler all of these
+things will have an impact on what
+consumers want and what consumers do not
+want so you can go and actually read
+that paper uh I I can actually share uh
+a probably the the older version of that
+particular paper um I I can make it
+available you can read the paper and
+then you can know about more about what
+we are trying to discuss so that is all
+for session one we will come back in
+session two with some information thank
+you

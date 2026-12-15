@@ -1,0 +1,713 @@
+[Music]
+[Music]
+hello
+everybody Welcome to marketing analytics
+course this is Professor shago chhatari
+from vinod Gupta School of Management I
+kakur who is taking this course for you
+so we have been uh actually doing this
+particular course course and we are
+right now in module three where we were
+discussing segmentation targeting and
+positioning and I will continue teaching
+on that this is the last video under
+segmentation targeting and positioning
+and that is where we'll start so till
+now we have actually uh collected data
+about people while doing segmentation
+targeting positioning we collected data
+about people and what we did is we have
+broken the data uh rowwise I would say
+means the human being Things based on
+their preferences based on their
+behavior based on their preferences and
+then those who are close to each other
+we brought them together and those who
+are away from each other we actually put
+them into two different buckets and
+that's how the clustering is done now
+coming back to the problem of uh of of
+where the where we can marry lots of
+different techniques I told while
+discussing about consumer preferences
+that we can actually find out consumer
+preferences from their behavior from
+their choices that they have made for
+example let's say if you CH have chosen
+uh consistently choosen brand a over
+brand B I know that there is something
+in brand a that you like very strongly
+that's why you are choosing brand a or
+brand B so I will compare whatever is
+there in brand a whatever is there in
+brand B and what there is similarity I
+do not think that will impact your
+choice but if there is something which
+is different in brand a and brand B
+let's say the fragnance is different
+let's say the color is different let's
+say something else some some performance
+quality is different you might give lot
+of weightage to that that's why you Pro
+you actually choose brand a or brand B
+consistently now all I am trying to say
+here that by by focusing on the choice
+of the consumers then we can come to
+know that what is underlying preferences
+how what are the things that within
+their now this is not something that is
+visible see I have always told in the
+previous uh previous uh lectures or
+previous videos that you should focus on
+Behavior because behavior is something
+that is visible now here in this context
+the only behavior is the choice the
+choice that we have made often times
+that is the data that we have now if I
+have only one data which is your choice
+data then that becomes difficult it
+becomes difficult to understand that
+what kind of uh pref what kind of other
+Behavior you do and if I do not have
+lots of Behavioral data about the
+consumers then I cannot use behavioral
+segmentation in my segmentation method
+so in that context what we try to do is
+we try to analyze something and try to
+find out the underlying preferences and
+as I told just now that the choice that
+a consumer made can actually help us to
+find out the underlying preferences of
+the
+consumers now if how to do that in the
+choice modeling in what consumers want
+module or in the conjoint analysis
+module we have discussed about that that
+how I can actually consider consumer
+data how can I cons consider consumers
+behavioral data only one behavior in
+this case the choice and how I can find
+out
+preferences now let's assume that there
+are multiple such
+consumers and I am able to find out the
+preferences of each of these
+consumers if I'm able to find out that
+then I should be able to actually find
+out the segments segments means those
+consumers who have similar kind of
+preference for example let's say in in a
+in a choice of B School let's say you
+are choosing which B School you will go
+for your uh for your uh management
+studies so some customers in this case
+the the students there are some
+applicants some students who focus on
+only Roi so whatever I'm paying and
+whatever I'm getting back in terms of
+the monetary figures some people focus
+on the experience as well some people
+probably have a little bit of more
+preference on on the atmosphere the the
+the opportunity of having a startup the
+opportunity of uh doing something
+extracurricular as well so all of these
+things also for some people it might
+matter more matter for those kind of
+people who might be the first time they
+are going for a hostel life so there can
+be one group of people who have already
+had a hostel life a campus life and they
+might not focus on uh one another so
+they might not give more preference on a
+campus specifically in the in the second
+time after bachelor's when they're doing
+Masters on the other hand there are
+another group who probably were disc
+they used to go to the to their
+respective colleges from their home so
+they were always Hometown based and this
+is the first time they are going for a
+management study where they are they
+will be away from their home so they
+might want a campus so the preference of
+Campus might be different for difference
+people preference for Roi will be
+different preference for academical
+academic load will be different
+preference for industry connect will be
+different so there can be different kind
+of people in the same segment overall
+overall population of let's say uh
+people students who are interested in
+doing MBA there can be several people
+who might have several
+preferences now we cannot do a survey to
+all these guy and ask them that okay
+what is your preference in 1 to five
+five point scale you just give me that
+how much you prefer this how much you
+prefer that sometimes or many times it
+is not possible so then what we do is we
+use that con analysis kind of technique
+to find out that okay given this four ch
+choices you have choosing a or given
+this four choices you have chosing D
+then that means the preference towards
+various attributes are this this and
+this now if that is the case then I can
+also find out there will be some people
+who will be close to each other and some
+people who are different from each other
+so that is where I will focus right now
+let's assume that from certain kind of
+conj
+analysis we found that this is my data
+set but these are
+my
+customers so customer One customer 2
+customer 3 customer 4 dot dot dot dot
+customer in and these are my aspects
+aspect one aspect 2 aspect 3 aspect M so
+it this is basically a uh n into M
+Matrix and in this particular data set
+each row is each one of the customers
+preference towards certain aspect so
+this guy's preference towards a11 is
+written as let's say uh preference 1 one
+then preference one two then preference
+13 and so on this is the actually the
+preference how much weightage you give
+to this aspect over some other aspect
+now what is important to understand is
+that I am trying to find out the
+distance between these two group of
+people or or multiple customers and we
+are creating segments by checking how
+the preference of this customer is close
+to this customer so remember we created
+a distance Matrix a ukan distance Matrix
+in our so here I can also find out the
+idian distance between these two so how
+will be the idian distance the distance
+between a customer and J customer will
+be summation of the preference of ith
+customer on
+K attribute minus preference of J
+customer minus in K attribute square of
+that and K varies from 1 to M so this is
+the UK and actually square root of that
+is the ukian
+distance so I can find out ukan distance
+for each of the customers each pair and
+then whoever is closer I will join them
+and I can do a hierarchical clustering
+by that we can also do a k means kind of
+clustering where if there are n number
+of customers I can randomly choose two
+or three and see that who falls closer
+to that
+particular uh Cent two or three
+centroids I will find out and if
+somebody is close to set centroid I will
+put them in that particular uh I would
+say uh cluster and the
+moment I change the cluster a little bit
+if the customers also change if the
+customers cluster representation also
+changes then that is a unstable
+clustering if I go on and doing and when
+I reach stability that means each
+customer is assigned to a particular
+cluster or a particular segment and he
+is not shifting from that segment even
+if I move the cluster node he is not
+shifting from the segment that is
+something is called kin's clustering we
+can use that also
+[Music]
+so here in this in this uh
+course in the next probably 10 15
+minutes we'll do that so if you
+remember we have a data which look like
+this so this data was part
+of uh part of our uh conjur analysis
+data but I Chang the E column the column
+number e a little bit the rest of the
+things remains same if you remember the
+data set had F fuel 1 2 3 there were
+three types of fuel fuel one was diesel
+fuel 2 was petrol and Fu 3 was
+CNG similarly I had capacity 1 2 3
+capacity one was if I'm not wrong uh 8
+CER capacity 2 is six CER and capacity 3
+is 4 seer and then price 1 2 3 price one
+was uh if I'm not wrong uh I think 12
+lakhs and 8 lakhs and then 4 lakhs or
+six lakhs something like that so you can
+go back to the so this was on conj
+analysis rating based or ranking based
+conj analysis and here the ratings are
+given into 1 to 10 point scale one means
+do not like this model at all 10 means I
+Like the Model A
+lot now there in that particular ular
+problem we did a regression over the
+whole data because we thought our
+underlying assumption was that our
+customer base is homogeneous what is
+homogeneous that means they are of
+similar kind of quality they are they
+focus is same their preferences are same
+so there is not much difference between
+customer 1 and customer two that's why
+we have run the DAT uh run the analysis
+on the whole
+data but here in this cont nextext I am
+trying to do something else what I'm
+trying to do I'm picking up each of the
+customers data if you check that each
+customer this serial number is actually
+the customer ID each customer will have
+nine data points so each of the
+customers data I'm picking up I'm
+running a regression on
+rating with fuel capacity and price as
+my X
+variables so each small small regression
+there are if you check there are
+30 no there are 60 customers in total so
+then I will actually run 60 regressions
+so if I run 60 regressions and if I if I
+do something like this then what will I
+get I will
+get I will get
+from customer one up to customer 60 I
+will get their preference for
+Fu their preference for let's say diesel
+and their preference for price and not
+only that actually not only that I will
+get their preference so this is actually
+wrong I will get their preference for
+fuel 2 and three in comparison to Fu 1
+remember that there it's a categorical
+data Fu 1 2 3 is actually categories so
+keeping f one as my I would say as my as
+my categorical reference point we will
+find out that how much a customer
+prefers fuel 2 and fuel 3 so keeping
+diesel as reference Pond how much they
+prefer petrol or CNG so fuel 2 and fuel
+3 then similarly I will get let's say
+capacity 2 and capacity three and price
+two and price three these are the six
+things that I will get for each of the
+customer for each customer each row is
+one customer so I will get for each of
+the customer and then I will find out
+how customer one and customer two are
+distant from each other if they're close
+I will put them in the same cell if
+they're away I will put them in the
+other cell if I use hierarchical
+clustering if I use cin space clustering
+I already told you what kind of
+algorithm you will use but this is
+something that I will create fast if I
+create this the rest of the job is
+absolutely picking up the code from the
+previous uh codes and just run this
+thing but this part is something that
+will be uh that is new and that is
+something that I will do so in other
+words what I'm trying to do here is I'm
+marrying conjoin analysis or regression
+analysis whatever you want to name
+conjoin is the mathematical is the
+marketing name or or methodological name
+on the other hand underlying methodology
+is econometric methodology is regression
+so I am Maring regression analysis or
+conin analysis with clustering in this
+particular problem so I told in the
+first
+presentation or in the introductory
+presentation of this particular course
+that marketing analytics is often a
+smart job it's often you have to know in
+your mind that what are the various
+things that you have in your Arsenal and
+for a particular problem what kind of uh
+such tools you can bring in and work
+them parallell or sequentially so that
+you can solve the problem in this
+particular context I using regression
+and cluster analysis sequentially in the
+previous problem when I was doing uh
+previous uh thing there there was a
+segmentation targeting positioning using
+cluster analysis followed by targeting
+where for which we used uh basically
+multinomial regression or you can also
+use linear discriminant analysis for
+that in the previous slide in previous
+uh video and there there was only six
+behaviors if you remember carefully
+there were only six behaviors and that's
+why we only went ahead with factor
+analysis but if there are lots of
+Behavioral data you get then to make
+those Behavior less number of behavior
+you can also do factor analysis before
+doing clust analysis so we can we will
+do give you that as a as a do it
+yourself kind of a project that you can
+do it on your own try out on your on
+your own and and see that what it comes
+now there we married basically cluster
+analysis
+with uh this with with uh multinomial
+logistic regression here we are maning
+simple linear regression with cluster
+analysis so let's see what do I have so
+I have opened this week three session
+session 5. R file which is there in with
+you and the corresponding data file
+looks like this I have already shared
+the data file the data file looks like
+this and then what I do is the first
+things first I set my working directory
+to source file location I actually have
+kept these two files in the same place
+the r file my global environment and
+console is clean and I reading the
+data so the data looks like this as you
+have already seen and in line number
+three what I'm doing see if I just see
+the structure of the data the structure
+of the data says that this fuel capacity
+and price and integer variables are the
+integer
+variables no they are not integer vales
+why because there are categories 1 2 and
+three is actually three different types
+of fuels you cannot say that diesel is
+three times of CNG or price is petrol is
+two times that of CNG you cannot say
+that so 32 1 has no meaning they are
+just three categories right so we will
+what will you do then if there are three
+categories and here it is shown that
+they are integer variables as per the
+structure of the data what will you
+do you will change it to factor variable
+very good so we will change it to
+factorial variable by running the line
+number three see what did I say for I in
+224 why 224 because second column is
+fuel third column is capacity and fourth
+column is price so I will value from 2
+to 4 second column to Fourth column what
+will I say I will say that data third
+bracket comma
+I data third bracket the moment I put a
+third bracket after data what it does
+the moment I write some data file name
+and then I write third bracket it knows
+that I'm doing a
+subsetting I wrote a comma means
+whatever I wrote before the comma this
+was the first module remember whatever I
+wrote before the comma what the row
+names the row numbers that I would use
+to subset and whatever I will put after
+the comma is what the column numbers
+very good the column numbers that I will
+use to subset now if I write nothing
+after the comma that means I will take
+all the columns and if I take if I write
+something before the comma then I will I
+I will I will take such rows so the
+moment I write something like I this
+means that there is nothing before the
+comma that means I will take all the
+rows and ith column when what is ith
+column when I is two it is second column
+when I is three it is third column when
+I is four it is fourth column so so
+that's what I'm doing so data I is equal
+to is equal to what the factor
+representation of data I so you pick up
+data's ith
+column change it to its factor form and
+save it back to data comma I means I
+column so pick up the fu column which is
+second column when I is equal to 2 it
+will pick up the fuel column change it
+to its factor form factor form means 1 2
+and three will now be used as categories
+and save it back and that is what I
+doing for all the three columns so that
+is what I am doing running this it is
+changing my three
+things fuel capacity at price to their
+factor form see these are now Factor
+variables so if they are now Factor
+variables I can run the regession now
+remember each of these Factor variable
+has three categories F has three
+category capacity has three category and
+price has three category when i r a
+regression because of multicolinearity
+issues at least one so two damis will be
+created for each each categorical
+variable let's say for f there are three
+Cate ories two damy variables will be
+created one will be dropped and why
+please go back and uh study your linear
+regs uh details about some a little bit
+of econometric background is needed uh
+why because there is multicolinearity
+issue I cannot use more than I cannot
+use all the
+categorical categories of a categorical
+variable in my model because if I use
+that they are absolutely
+multic
+coordinate they they have a multi
+correlation 100% multication so the R
+square value will probably come as I
+don't know infinite VI vif score will
+come probably like infinite or something
+like that so that is something that we
+have to avoid so why how to avoid that
+we drop any one of them so in this case
+what R will do automatically is R will
+drop alphabetically whichever is the so
+f 1 2 3 one is alphabetically
+first than two and three so it will drop
+that and f 2 and three it will give you
+so this is the similar result we have
+got when we run the conjoin analysis so
+there are three categorical variables
+each has three
+levels if from each of the categorical
+variable one level gets dropped that
+means there will be six columns six
+categorical variables six dami
+variables uh that will be created from
+this three categorical variables six
+dummy what ises this dummy for fuel it
+will be fuel 2 and fuel 3 for capacity
+it will be capacity 2 and capacity 3 and
+for price it will be price two and price
+three so I am here I am creating this
+kind of a column so what which has six
+columns and 60 rows and I am creating
+that using this line for all the entries
+as a starting point I'm writing as zero
+so zero in call is = to 6 n row is equal
+to 60 I'm creating a matrix so this is
+the Matrix The Matrix looks like this
+there are 60 rows all of them are zero
+and I'm naming the column names column
+names of Matrix one I'm writing as f 2 F
+3 capacity 2 capacity 3 and price two
+and price
+three so now if I running and after that
+if I see that name of the columns got
+changed now what do I do I run the
+degration 6 times so each time with the
+data of the corresponding guy so let's
+say for the ith guy remember in this
+data set in this data set if I have I am
+the ith guy then what is the starting
+point each guy will have nine
+observations so if you remember the I
+Kai will start I -1 into 9 that many
+observations will be before him so a
+guys is let a two
+is a second guy that means nine
+observations will be before second guy
+that means 2 - 1 into 9 2 - 1 is 1 into
+9 if I am fifth guy then four
+observations four customers observations
+is already there that means 36
+observations is already there which is 4
+into 9 or in other words 5 - 1 into 9
+so I -1 into 9 this many observations
+will be these many rows will be before a
+guys's observation starts so his
+starting point that's why will
+be if you see carefully what I wrote
+here I wrote data ius1 into 9 + one that
+is the first observation of
+aai and what is the last observation of
+aai I into 9 so I run the regression
+simple regression simple linear
+regression LM wrting fuel capacity price
+but data is equal to a subset of the
+data not the whole data a subset of the
+data how to write a subset of the data
+check it carefully what did I write I
+just I'm just copying this part and
+pasting it here check it carefully what
+have I written now I'm copying this part
+and removing it
+so data third bracket and comma that
+means a subset of data not nothing
+written after comma means all the
+columns now what did I write before
+comma I
+wrote this so I wrote this value which
+is if I is equal to 2 that value is 10
+if I is equal to three that value is 18
++ 1
+19 up to how much I into 9 so the first
+row number and the last row number that
+much rows will be picked up for every
+every I and that will be going on as I
+changes these values will change so I'm
+writing for I in to 60 for each of the
+customer you first run a regression with
+the corresponding data set of the
+customer and save it in fit one that is
+the first job what is the second job
+now if let's say I am do running it for
+I equal to 1 okay for I is equal to 1 if
+I run this
+this is how the fit one looks
+like this is how fit one looks like this
+is how fit one looks like so I'm saying
+that now remember there are some values
+which I consider to be zero because
+these guys are not significant like this
+is not lower than 05 this is not lower
+than 05 so I can consider this to be
+zero this to be zero this to be zero
+this to be zero so I am saying that if
+else if summary feet coefficients is
+less than five what is this this is
+nothing but the P values see the P
+values the P value of f 2 F 3 and okay
+sorry it is it should not be 2 to 4 it
+should be 2
+to6 and here also it should be 2 to6 so
+I will just run once more so what is
+this thing this is nothing
+but is nothing but the P values see
+check the P values the P values are 8713
+041
+16956 similarly 8713
+0405 08 so I will only consider such
+values I will only consider such values
+where these values are lower than 0 if
+they are lower than
+05 consider the coefficients as it is if
+they are not lower than 05 consider the
+coefficients to be zero so 2 2 7 2 3 4 5
+6 7 that means total seven things I am
+running this now so 2 to7 so in the
+actual file that will be given to you
+this will be edited 2 to7 and then I run
+this so I run this so once I done this
+The Matrix looks like this this is the
+Matrix that I got all the zeros means
+for customer 2 nothing was significant
+for customer 3 nothing was significant
+but there are some customers for whom
+some things were significant and
+corresponding weightages were written
+here for each of the customers it got
+populated now rest of the things is
+simple I will use this Matrix to run a
+cluster analysis so first I will convert
+this to a data frame called DF DF looks
+like this same thing now I will use this
+DF to run a cin kind of clustering so
+first I will plot the scre plot so this
+is the code that I have used there also
+I will just run
+it and this is how the plot comes up and
+I can see that the Kink is in two Kink
+is properly coming at two you can
+probably also use three or something
+like that so first I will use clusters
+is two if there are only two clusters
+what is the meaning I'm getting I will
+run that and I will see that there are
+two clusters the first cluster looks
+like this these are the average
+preference of first cluster and second
+cluster this is the average preference
+so first cluster guys they do not think
+petrol to be much more attractive than
+diesel diesel is the reference point f
+one is diesel which got dropped so these
+guys do not find petrol to be more
+attractive than diesel but they
+definitely find CNG to be less
+attractive now this gu is highly
+sensitive towards fuel they think they
+are very much I would
+say diesel consource anything which is
+petrol they don't like anything which is
+CNG they absolutely don't like so these
+guys are very much focused on diesel
+these guys are not much focused on
+diesel for them Diesel and petrol are
+not different the coefficient is zero
+and the coefficient for fuel3 which is
+CNG is negative but not that very
+big on the other hand this guy is also
+capacity sensitive so they want big car
+8 seater so if it is six seater they
+don't like if it is four- seater they
+don't like at all on the other hand this
+guy are also not not much sensitive
+eight and six seater is okay and for
+four seater they do not prefer for Seer
+but that preference difference is not
+much similarly these guys are price
+sensitive also so so in other words I
+can say that group two is heavily
+sensitive on all the three aspects and
+group one is not so much sensitive in
+any of the three as I can also find out
+if what if there were three clusters
+just
+check if there are three clusters then I
+can find out that okay this guy is
+absolutely not fuel sensitive they are
+not fuel sensitive at all but heavily
+capacity sensitive so the moment
+capacity drops below a level the they
+become very sensitive and the moment it
+becomes price goes up they become very
+sensitive this guys is like segment two
+in the previous one they are sensitive
+to everything on the other hand group
+three is highly Fel sensitive or
+moderately fuel sensitive and not
+sensitive to anything else so I can find
+out different groups who have different
+kind of sensitivity towards different
+kind of things and then if I have some
+demographic data I can try to see that
+what is the demographic data that
+predicts that whether you will be group
+one or group two or group three so is it
+some specific type of income group a
+specific type of gender or specific type
+of cultural background that leads to
+your price sensitivity or fuel
+sensitivity or everything sensitivity we
+can try to analyze that for that you
+have to use again multinomial kind of
+degration or LDA that we have done in
+the last video so that's all for
+for uh segmentation targeting
+positioning we have done quite a lot of
+thing thank you uh for being with me I
+will come back with a new module in the
+next video thank you

@@ -1,0 +1,628 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chat
+from uh V kakur who is taking this
+course uh we are in week 10 and this is
+session three we are discussing about
+text mining in the context of marketing
+so uh if you uh see the file there is
+something called basic TDM code. R I
+have to thank my friend uh Mr shapi
+sharar uh for sharing this this file
+with me the the uh actual file has been
+made by him but I'm using this for the
+course and I think he he has given me
+the permission
+so uh the first thing in this particular
+thing what in this particular class what
+we are trying to do is that we will with
+some Text data and this text data is
+available online uh freely available
+Text data and it is about Martin Luther
+King uh Martin Luther King I Have a
+Dream speech so uh that particular
+speech is what is there in the text and
+we will try to analyze
+that so to do that there are certain
+libraries that you require you record a
+library called TM then snowball C what
+cloud and uh our color bre we'll uh
+discuss about them one by one so first
+things we to check that whether these
+libraries are already installed or not
+so I can see probably TM Library if you
+can see here the TM library is not
+installed in my this thing so I will try
+to uh call this library and it will say
+that eror there is no package called TM
+so what I will go I'm going to do now in
+the next probably 2 3 minutes is to
+install all these packages so install do
+packages then
+TM comma so we have to install quite a
+few package so
+TM what else uh snowball C so S capital
+snow ball
+C and then the next one is what cloud so
+w
+cloud and then next one is R color bre R
+is capital c is also
+Capital
+color and then Brewer b r e w e
+r so let's just install these
+files so it might take some time
+depending on the internet connection so
+TM library is the classic library that
+we will be using and they have it has
+dependency called NLP and slam so it has
+downloaded that and the other ones have
+also been downloaded so if you see that
+NLP slam TM snowall what cloud and color
+BL all have been downloaded so if I now
+call these four libraries together I
+think they will work so some of them
+saying that was built under
+3.6.3 uh so TM build was 3.6.3 so you
+have to check whether your R version is
+compatible to this but one sign means
+it's okay we can go
+ahead so I have till now what I did is I
+installed certain
+libraries then what I will do then I
+will uh actually uh not set working
+directory so this I will delete and then
+I will set working directory to my
+source file location whatever this file
+is currently
+resding uh this code file and then I'm
+am putting this thing that file path is
+equal to this particular link so if I I
+just go to the
+link what does it look like let's just
+check that so if I just go to this
+link so in this link this whole text is
+there I can probably make it
+bigger and okay
+so and so even though we Face the
+difficulties of today and tomorrow I
+still have a dream it is a dream deeply
+rooted in in the American dream and so
+on so the Great American Dream Martin
+luar K's uh speech I Have a Dream that
+one day this nation will rise up and
+leave out the true meaning of its Creed
+blah blah blah is given that particular
+thing is written in this particular so
+we can read a text it could have been
+some other file also so there are
+different ways to read files from
+internet text we can directly do that so
+I can I have to give file path so file
+path is basically the link of this
+particular uh uh data
+that is my file path and the text is
+read lines read lines means line by line
+it will read so read lines file
+path and that gives if I now see the
+text it will see the line by line has it
+has written so the first line
+was
+blank and then so even though we Face
+the difficulties of today tomorrow I
+shall have a dream that comes in the
+second line third line was also blank
+because if you remember if you if you if
+you remember how the text was there you
+will see that the first line was blank
+and then second line onwards there was
+some text there here it was
+blank then some text then one blank then
+some texes then again blank then again T
+so one single line by line it will just
+try to read so whenever you press an
+enter in the text when whoever created
+this text document whenever he has
+pressed an enter another line got
+generated so if that line was nothing
+written in that then that line is blank
+and then you go to the next line so
+that's how we did this thing so I have
+some blanks and some text in this
+particular
+data next what next I will change this
+text data which is a character variable
+to a data frame so as data frame text
+text DF is equal to as data frame text
+it's nothing but one single observation
+the same things with some blank values
+and some text values are there why we do
+that because I can now save this so I
+will save this in my file wherever the
+files are stored I can save this so the
+next time by Chance the internet is off
+and I want to do the uh this thing once
+more I do not have to uh read the file
+again from internet once more because if
+internet is not there then there is a
+problem so this is how the data is now
+saved here textor
+DF okay
+so if you check it carefully here there
+is another uh column that has come up
+which is this 1 2 3 4 five thing things
+these things have come up so these are
+basically row names and there when there
+is no row names the serial numbers of
+the rows comes up if you don't want that
+if you don't want that you have to
+write write. csb text DF then CSV and
+then row names row. names is equal to
+false you can write this that
+comma row. names is equal to false it
+will just append the previous
+thing and now see there is no row names
+so 1 2 3 4 5 6 78 has gone so this is
+something that you can try to do
+now what I will be doing is that
+my text one I will I'm reading the text
+once more so text one is equal to read.
+CSV textor DF CSV I'm reading the text
+once more why I'm reading the text once
+more because now I can play with this
+text so this is the text document that I
+have
+got so if I just want to see what are
+the texts that are there that is
+basically text one dollar text is the
+column name so text one not found sorry
+uh text underscore
+one textor1 dollar text and that is this
+text this is what I will be playing
+with now once I have a column of data
+set there is something called Corpus
+Corpus is a special form like if you
+remember Factor was a special form of
+string variable where you can analyze
+the string data with with numerical
+representations similarly here uh this
+textor DF is one kind of a uh data set
+whose text I can convert to something
+called Corpus Corpus is a special form
+which can be worked with TM Library TM
+Library can easily Analyze This Corpus
+form of uh the data and this is
+generally Text data and Corpus can be
+formed from text files from CSV files
+from uh PDF files from folders if you
+put lots of folders inside lots of text
+uh documents inside a folder and then if
+you read a folder and then change that
+folders content into Corpus that can
+also create lots of text so it are
+basically a bunch of text put together
+in its very raw form is called
+Corpus why it is required because it
+reduces size and the moment it reduces
+size you can actually analyze the data
+with faster speed and lots of accuracy
+so I will first change this data to its
+Corpus corresponding so if it is Vector
+Source because my column there is a
+column of data when for other things
+this Vector Source things will change
+but now because they are in Vector in
+lot most of the situation in marketing
+you will get customer reviews let's say
+and customer reviews will be in a in a
+column or our blog reports will be in a
+column so that can be a vector and you
+can use Vector source as your uh
+function to convert the the vector wise
+spring data to a corpus data so this is
+what we are doing the first thing I am
+creating a Docs so if you check there
+are lots of things are there in docs so
+if I just inspect
+docs this is how it looks like and along
+this thing it will be very difficult to
+inspect the whole thing so docs has what
+docs is a metadata which is a corpus
+specific is equal to one document level
+zero so it is not index and the
+documents is 45 there 45 documents and
+if I inspect it's a fast 10 generally
+that's what we do because the Corpus in
+real life situation will be very long so
+then I say let's say 1 to 10 I get
+the
+uh oh sorry not this one so if I just
+write within
+docs yeah so I get the first 10
+documents in this thing fair enough so
+that is how we create the the the
+Corpus then there are lots of things
+that we have to do you have to
+understand that there are some some
+changes that we have to do so we are
+doing content transformation so content
+Transformer we're transforming some
+content how so it will be doing this
+thing that particular function is called
+two space what it will do it will be a
+basically a function of X and pattern
+where it will change a pattern with a
+blank whenever you give a source a
+pattern and a blank it will change that
+in that in this Source called X it will
+find out a pattern and corresponding
+pattern it will replace it with a blank
+space for example there is a function
+just a function that we have written for
+example let's say Doc I'm writing tmore
+map and then docs to space this and then
+this so whenever this particular sign
+comes up it will use this two space
+function here okay and that's how it
+will convert it so that means it will
+convert this whenever this particular
+backs slash is coming up it will convert
+it to a space so this is what I am
+writing so convert all this fun
+punctuations this
+one and then
+this
+one and probably this one also all of
+them to space that means that they will
+be blank spaces now if I try to inspect
+if I just try to
+inspect you will see that those kind of
+signs are probably removed from the data
+and there are space things that are
+still there so you have to check that
+when whenever this particular thing was
+there and now it has got
+removed so that is how we are slowly
+cleaning the data so that the data can
+be used for further
+analysis what
+next now there can be so many different
+kind of transformation why this
+transformation is
+needed let's say somebody says that
+there is uh Martin Luther
+and some other guys have written
+Martin
+Luther and there some other guys have
+written
+M
+Luther so ideally these three text will
+be
+different or am Luther might be should
+be different actually a I'm not saying
+or let's say this one so that M Luther
+will be different in any way uh but
+let's say
+Martin and
+Luther now how do you deal with this
+kind of a situation you think that see
+all these three are different and if you
+ask the guy to analyze it it will
+analyze it differently
+and you have a problem that you do not
+know that whether you should analyze
+them differently or not there are
+situations which where you want to
+analyze them differently there are
+situations where you don't want if you
+don't want then if you want to analyze
+them as a same thing then what you have
+to do basic thing you have to change all
+of them to their lower form so let's say
+I
+write all of them becomes Martin and
+then Luther something like that so to do
+that what I have to do is convert them
+to their lower form so that is something
+that I have to do as the fast so I am
+here if you check the text I am
+converting them to their lower form docs
+is equal to TM map docs content
+Transformer to to lower so this is
+something that I am doing for the first
+thing done if I now inspect my content
+so let's say
+docks if I inspect
+docs everything is in lower
+case everything all the text is in lower
+case there is nobody who are which is in
+upper case then what then there are
+certain things which are numbers so I
+will just check whether numbers are
+there or not in this particular text
+numbers is not there but number is
+probably very standard cleaning
+procedure that we have to follow because
+sometimes we have numbers I would say
+pretty often times we have numbers here
+we do not have numbers but still if you
+have to remove numbers the code is like
+this doc TM map docs is comma remove
+numbers so you pick up uh docks that
+particular Corpus find out the numbers
+remove them and then again save it in
+docs so that is what I'm
+doing then what then there is something
+called stop wordss and we are focusing
+on English language so stop forscore
+English stop within bracket English so I
+will just copy
+that i' paste it here so these are the
+stop words what are stop words stop
+words are basically unnecessary Words
+Words which have no
+contribution
+or more frequent
+less
+meaningful wordss are basically stop
+wordss so this we have to remove to
+reduce the baggage so if my data set has
+lots of baggage baggage means
+unnecessary words then what I feel is
+that I feel heavy I I I do not cannot
+analyze and sometimes the Insight
+generated are not so useful so we have
+to remove stop wordss now you can remove
+stop wordss by just mentioning that this
+some of the cases there can be certain
+wordss which it are stop for for example
+if you remember I told in a hotel review
+context in a hotel review context One
+Stop word itself is
+Hotel this itself is a stop part so if
+this itself is a stop part then that
+that particular thing has to be removed
+because hotel is very common if we do TF
+IDF the guys DF will be so
+high that TF IDF score will be much
+low so in such kind of a situation we
+have to remove them so this is something
+that I'm doing now these are my stop
+parts and if you want that okay there is
+one more stop part which is Hotel let's
+say so you say let say uh so so remove
+stop wordss is TM then docs is your X
+where from where you will remove the
+function is remove wordss and what will
+you remove stop words and then this
+English so if I just run this in the
+whole
+docs this particular words have been so
+thank you go Almighty free last uh free
+last free last uh Every Mountain Side
+Let Freedom Ring so there are certain
+words you can understand now Let Freedom
+Ring every heel so Let Freedom uh let uh
+Freedom beinging probably from every
+Hill was there uh to another to to Hill
+Mississippi or something like that that
+kind of two form the all the pronouns
+all the uh prepositions conjunctions has
+been removed let's say in this
+particular thing I also want to remove
+this late this late is coming very
+common and late has no meaning for my
+case so let let us remove late so how
+will I remove late I will just create
+dogs and here in instead of stop words I
+would
+write
+L let has got removed now in my instu
+Let Freedom Ring BL blah blah blah this
+has also gone away now let's say I want
+to remove two words instead of one word
+what will I so will let's a will will be
+free will be the day will be able to so
+will has nothing to do and then there is
+another word let's say which is uh uh
+let's
+say another word can be
+will is one word it is coming up pretty
+common a four will and four this is
+another word that I will be removing
+let's just say that so then what I will
+do is here I will
+write
+c
+will and then
+four now if I inspect the docs the will
+has gone away and the for has gone away
+so all of these things are so that is
+how you clean unnecessary wordss now
+after cleaning unnecessary words so see
+here you see that blah blah blah and
+blah blah two these words are not there
+but this is how you can remove it some
+example has been given here so then the
+remove
+punctuations so remove punctuation so
+you if you just run that and then if you
+inspect the document all the
+punctuations in this document has been
+removed so that is what we are doing and
+then there are white spaces also blank
+spaces so TM map doc strip white space
+so that will actually reduce remove all
+the white spaces not the not the enters
+but if you have given tabs in between
+let's say a tab B so a tab B will create
+a situation like this you write a and
+then a blank and then B so this blank
+will be removed by white space remove
+move wi
+space so after this cleaning this part
+after this part it is called
+pre-processing of the data after this
+preprocessing what we try to do is the
+first thing that I will do is we will
+create a document ter Matrix what is
+document ter Matrix document ter Matrix
+is something which looks like this let's
+say I have in my in my uh in the whole
+Corpus I have m
+unique
+words and
+in observations that means n number of
+variables M number of unique words and N
+number of observations so what we do in
+this case is a m by n Matrix where here
+each word is written what one what two
+what three up to word m so each word is
+given here and
+correspondingly we just see that in
+observation number one whether some of
+the word has occurred or not or how many
+time it has occurred so this has
+occurred two times let's say 0 0 1 0 0
+something zero and then in the second
+entry 0 0 2 1 0 0 0 in the third entry
+it is 0 0 0 1 1 1 0 and the fourth entry
+and so on these are basically
+frequencies so in this particular Matrix
+is called
+document term Matrix generally we do not
+convert this Matrix to visible Matrix
+form what we do is a special form of
+Matrix which is document of Matrix and I
+will tell you what that particular thing
+means so this is something and the
+purpose is also something that I will
+tell you so DTM converts is to D
+document term Matrix and DTM is this
+thing if I by chance convert DTM to its
+Matrix form M then the M will look like
+this see there are uh I so if you check
+here 163 unique text is there unique
+words are there and this 1 to 45 is the
+number of observations so sorry in in
+the other way it has done in the other
+way so 163 unique uh rows are unique
+words are uh there which are rows and 45
+columns are there and this particular
+column is particularly saying that in
+the first row which words are occurring
+so 1 1 1 3 one one one one one so which
+words are occurring so if I do the row
+sums of uh of this particular Matrix
+form that you are say seeing then what
+you will get is the uh whether this
+particular uh what is the total
+frequency of that particular word you
+will get that but actually in documentum
+Matrix if you see what is DTM DTM gives
+me the I the J and the V see remember if
+it is a if if there were M number of
+words with 45 observations I got 163
+unque wordss so now if I have let's say
+uh around a data set of
+uh 5,000 observations then how many
+unique word will I have I will have
+probably 10,000 15,000 un part so then
+5,000 into 10,000 Matrix will be so big
+a matrix that that analyzing that will
+be a difficult analyzing forget about
+analyzing reading that in your R will be
+a very hectic thing so then and also you
+have to remember that there will be lots
+of zeros you see that the you see this
+particular document of Matrix most of
+the words are not occurring in a
+particular observation in a particular
+column probably at Max 100 words will
+occur but you have 5,000 wats so in a
+particular observation maximums will be
+zero so if there are lots of zeros and
+some of the positions where these
+numbers are positive then why don't we
+do this so instead of let's say creating
+let's say I have a
+5x5
+Matrix 1 2 3 3 4 5 1 2 3 4 5 let's say
+this is 0 1 0 0 this is 1 1 0 0 0 0 1 0
+1 0 0 0 0 0 1 1 0 0 1 0 let's say this
+kind maximum zero if you want instead of
+writing this thing can I write that
+these are my I's these are my J's and
+these are values so I is equal to
+1 then I isal to 2
+2 then 3 3 then 4 and then 5 5 and J is
+equal to for the first one it is three
+then four then five then 2 then four
+then five then 1 then four and the V
+which is value is all one or let's say
+this is two so 1 one 2 1 one one one one
+what how do I read this these are three
+vectors how do I read this so the first
+ENT is I equal 1 Jal 3 value is equal to
+1 so First Row Third column the value
+will be one the second is second row
+fourth column value will be one so
+second row fourth column value is one
+second row fifth column value is two
+second row fifth column value is two and
+that is how you create the Matrix and
+exactly now this formation this
+formation of Matrix takes Les less space
+you have equally whatever information
+you have here you have the same
+information you have here but it takes
+leg space so to do that this kind of a
+document of matx you see i j and V that
+values I which uh so so that values are
+given and then you can calculate it so
+so that is what we have created
+now I have created The Matrix formation
+of this particular uh observation also
+in real life situation this Matrix will
+be so large that it will be not able to
+see like this so suggestion is you don't
+do do this conversion now the row sums
+will be the basically the as I told the
+row sums will be the the the the Valu so
+if I see that the most common this thing
+is freedom because Martin Luther King he
+will talk about Freedom right then ring
+then dream then day one day will come
+that day we will do this that day we
+will do that so they was so every
+morning will be very good and blah blah
+blah so these kind of words are coming
+at the
+top and then if I convert this to a data
+frame where frequency is equal to V and
+the data is equal to data the data frame
+d looks like this the vs and their
+corresponding frequency so this is
+called the document time frequency uh uh
+data set so we can create this data set
+the same thing we a in a much smaller
+code also I will show you at a later uh
+video that how to do it in a smaller
+code and now with this D what I will do
+is I will ask you to plot a simple bar
+plot which looks like this which is
+basically talking about which words are
+common and which wordss are not common
+so here what I have done till this point
+uh is actually we have r a data we
+cleaned the data pre-processing of the
+data has been done and we created a bar
+plot uh to show that which word is most
+common which one is less common how to
+find out the term frequency of the
+wordss we have found out in the next
+video we'll try to see that how this
+kind of Concepts can be done can be used
+for analyzing the data in a better way
+thank you for being with me I will see
+you in the next video

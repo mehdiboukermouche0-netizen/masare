@@ -1,0 +1,307 @@
+[music]
+to marketing analytics course. This is
+Dr. Shahut Chhattan Gi from Giat who is
+taking this course for you. We are in
+week 12 and we are in the last session
+and in this session I will discuss you I
+discuss with you uh uh something called
+a dashboard. So dashboard is something
+that we have uh [clears throat]
+learned uh in in in our uh college days.
+Sometimes probably uh in our while
+working in the organization also we have
+all seen dashboards but [clears throat]
+often times for to create interactive
+dashboard we have to uh take help of
+some tools and some BI tools or some
+other uh software that are available
+online
+like tab view or click view or powerbi
+[clears throat] in this class in this
+particular video I will be trying to
+show you how a simple dashboard can be
+made using Excel itself. So we
+[clears throat] generally have this kind
+of a data
+which I'm just opening the data.
+So this [clears throat] kind of a data
+we have. So here this data that you see
+uh here each row in the data is
+basically one order
+and uh in this order uh each we have
+various details about the order. We have
+the order ID.
+We have the order date.
+[cough and clears throat]
+We have the customer ID. We have the
+customer name, address, city and then we
+also have the salesperson name, the
+region of the saleserson.
+We have the shipper name, the shipping
+date and shipper name,
+the ship name. But we also have certain
+other details like the product category,
+product name, unit price, quantity,
+revenue and shipping fees.
+Now this [clears throat] kind of uh data
+set we generally download from SAP
+systems or uh CRM system that we have in
+our uh organization.
+Now [clears throat] once this data is
+downloaded we generally sometimes have
+to create regular
+dashboards or reports for our managers.
+Now this is some in this particular
+video we will be showing that how those
+reports without the help of MIS uh or IT
+team without the help of uh the BI tools
+how we can do this kind of reports using
+our Excel itself and [clears throat] we
+have to understand that
+that Excel can handle up to uh six lakhs
+data on and off six lakhs data points
+that mean data rows it can handle and
+when there is text data it becomes
+further more difficult for Excel to
+handle it. So we have to find out that
+what we can do to tackle this kind of
+problems in the Excel data set. Now the
+dashboard that I have developed here
+looks [clears throat] something like
+this
+where revenue my by months are there. Uh
+if I just uh re move this thing to this
+right side you can see probably better
+revenue by months are there revenue
+distribution that means the ticket size
+is there [clears throat] and this is the
+ticket size distribution so how many1 to
+uh dollars how many orders are there
+there are two 18 orders in there and
+then 85 orders are between 100 to 200
+see there's a 85 number coming as value.
+Then 200 to 300 there are 31 orders. So
+most orders are of low value and as we
+go ahead for the high volume orders high
+volume orders are much [clears throat]
+less frequent and this is something
+which is expected.
+This is the monthly revenue. Can you see
+certain the months where there is a jump
+where there's a spike?
+So I can see uh in October and December
+there is a spike
+and then also there's a spike in June.
+So [cough and clears throat] dashboard
+when you develop a dashboard the first
+important thing that you have to keep in
+mind is what is the purpose of
+dashboard. So in analytics we have done
+various kinds of tools and techniques.
+But in basic business analytics we knew
+certain terms which are called like uh
+exploratory analytics or descriptive
+analytics and then uh diagnostic
+analytics, predictive analytics and
+descriptive analytics.
+>> [cough and clears throat]
+>> Now the the descriptive analytics
+actually tries to
+find out how I can create certain
+insights from the data some basic
+insights which can be used in the
+diagnostic analytics to further
+[clears throat] create certain uh idea
+about the data or certain certain check
+certain hypothesis about the data. So
+that is where the discretive analytics
+comes in. So majorly to create
+hypothesis, create certain hunches, see
+create certain kind of [clears throat]
+thought processes inside the mind of the
+uh data brancher or data analyst so that
+you can further check further deep dive
+and check and find out what is the
+reason. For example, let's say
+[clears throat]
+uh you uh have come from let's say Italy
+and you are coughing like me right now.
+[cough and clears throat]
+Then what will happen? So the doctor
+will see you or somebody will screen you
+and then ask you to do take a test.
+Now why will he give you the test?
+because he has a hunch from the
+descriptive analytics for of the various
+people who are coming for the last few
+[clears throat] months they have
+observed them and they have a hunch that
+probably people coming [clears throat]
+from these kind of countries might have
+a uh corona virus. Now that is a
+hypothesis and they [clears throat] will
+check that hypothesis with you that
+whether you have a corona virus or not.
+The null hypothesis is that you don't
+have a corona virus. Alternative is you
+have a corona virus and then they will
+try to find out that whether you have it
+or not. So similar kind of things we
+also do. Now in this particular context
+why I'm saying this that you should also
+create charts which can lead to further
+problem
+and [clears throat] dashboard which is
+just uh made without any any any
+excitement without any further
+information further ask for further
+probing is a boring uh dashboard and
+those kind of dashboards are generally
+made in the uh industry which do not
+give any new information which is
+sometimes some things are known and
+[clears throat] we do which do not call
+for further new probing. So you have to
+create dashboards which have undulations
+which has curves curves are good you see
+so which has curves which have
+undulations which will trigger to
+inquisitiveness of the observer. So that
+is something that we have to make sure
+that happens. So in this context if you
+see
+uh we [clears throat] have a jump in
+October and in December. So if I ask you
+why so probably October is the festive
+season. December is also festive season
+in USA October is probably the
+Thanksgiving December is
+and probably uh the the holidays the
+winter holidays. So just check the
+Thanksgiving part.
+>> [clears throat]
+>> So, Thanksgiving
+date if I just search it.
+It's coming 26th November. So, so
+probably people start preparing from
+October. I'm not sure why what is there
+exactly in October. So let's just also
+search for October important days or
+October holidays. So that will be a
+better way of giving getting an idea
+that what is happening in October.
+So
+October.
+Just search this October
+holidays
+USA.
+So what holidays are there in October?
+So where is US [clears throat]
+indigenous people's day or Columbus day?
+I am not sure whether these are such
+important but we can see certain jump in
+October.
+>> [clears throat]
+>> And also in June June why June
+maybe summer is a season where people
+gets excited interested and so on. So we
+have to check that if summer is the one
+of the major reason of the jump in June.
+I can understand that these things are
+[clears throat and cough]
+related to sun festival but here there
+is a jump because uh of summer then
+where in which part of USA the summer
+will be more prominent do you think that
+the consumption pattern the consumption
+in uh let's say pre-summer in spring and
+summer or in winter and summer in
+January January and June June let's say
+[clears throat] the temperature
+difference between January and June will
+it be more prominent in the northern
+region or in the southern region. You
+can think about India also. The similar
+pattern will come up that in India also
+that summer becomes more prominent for
+consumption only in the northern region
+[clears throat] or in the winter
+oriented region where but it is cold in
+uh winter and in summer is pleasant. So
+that is when people go and travel there,
+people go and consume lots of things
+there. So I [clears throat] should be
+able to see a higher jump in June. If
+the hypothesis of summer is correct that
+summer is leading to this jump then I
+should be able to see a higher jump in
+north than in south. So that makes
+sense. So let's just so these are
+filters. If I just select north, the
+whole data set gets
+values only for north.
+So you will see that in north the jump
+is uh
+high but May and June both the jumps
+jumps are there but not very about
+south.
+[clears throat] In south I think the
+jump is pretty high that June, July,
+August. So
+I cannot probably say that in the south
+there is no jump. So probably scammer
+alone is not the only reason why this
+jump is happening. There might be other
+reasons which are related to the
+saleserson related to the your your uh
+people who are working and etc.
+[clears throat] Then I can also uh
+create filters based on saleserson.
+Let's say I want to see what Andrew is
+working with. So if I choose Andrew
+then I can find out that okay. So this
+is how Andrew works. Andrew also gives
+lots of sales in Jan, June and December
+and also in January
+[clears throat] which is there and most
+of Andrew's consumption is in the lower
+side but he also gets quite a few big uh
+ticket uh invoices as well and he works
+in east major [clears throat]
+on the other hand if I choose Jan codes
+he works in west if I choose Laura he
+works East. So let's just uh
+[clears throat] try to see that uh what
+happens if I select more than one guy.
+So Jan and Lord and Annie let's say I
+can select three also
+and also Anna is giving 93,000 L is
+giving 41,000 and I can only compare the
+situations. So basically these are
+filters and this is your graphs.
+Now I have given you some hunch of what
+kind of information can be created
+and [clears throat] you can select
+multiple regions or multiple sales
+parcels. You can bring in other filters
+also. In the next video I will be
+showing you how to actually create this
+particular dashboard from scratch. So I
+hope you have understood that why these
+kind of uh dashboards are important
+because ultimately they lead to certain
+kind of questions questions which are
+helpful to further helpful for further
+probing which in which which leads to
+further probing and uh that kind of
+information is needed to do predictive
+or diagnostic analytics that we have
+been doing in the last few sessions.
+or or probably the whole class itself.
+So before we go to that it we should
+start with this kind of a exploratory
+analysis and something that I want to
+show you and in the next video I will
+show you how to do it. Thank you very
+much. Thank you for being with me. See
+you in the next video.

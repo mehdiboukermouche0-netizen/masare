@@ -1,0 +1,598 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag CH from
+uh V Kapur who is taking this course we
+are in week 11 and this is the last
+video in week 11 this is regarding
+another paper which talks about drivers
+of helpful
+uh of online hotel reviews the sentiment
+and emotion mining approach so this is
+something that I also want to uh just
+copy here as I did for the last video
+and probably paste it
+here and you can again see uh this thing
+so all two versions you can see it in my
+uh in in the science direct and you can
+also see in the the same thing in the uh
+probably the research gate as I have
+shown so drivers of helpfulness of
+alline Hotel review so the highlights
+are basically these textual reviews and
+quantitative readings are used to
+explain review helpfulness what is a
+helpfulness we'll talk about uh text
+finding is done to find the polarity
+sentiment and emotions from the text
+this find something that found out
+econometric and machine learning
+techniques were used and contributes
+towards review performance literature
+and review management strategy so let's
+talk about what is
+review what what are the helpfulness so
+I will just delete this
+one
+okay so so online hotel reviews are
+basically again these are important in
+performance indicators they are second
+most trustworthy platform after
+recommendations from family and friends
+so the most important in a hotel choice
+is what your family and friends are
+suggesting but after that after taking
+into account your family and friends uh
+uh recommendations the next thing that
+you generally go for is the online
+review platforms and these are also
+source of information for prospective
+customers so online hotel reviews are
+basically important it's very very easy
+to understand that they are important
+source of information so if they are
+important source of
+information and if I a hotel uh person I
+have to also know that which reviews
+will be more contribut towards customers
+decision making and which reviews will
+be more less contributing towards
+customers decision making so in other
+words which reviews will be more helpful
+and which reviews will be less helpful
+now if I know this information that this
+review is more helpful and this review
+is less helpful then using that
+information I can probably find out that
+uh if that particular helpful review is
+a positive review I should probably
+boost it up further I should post spend
+money on that part particular review to
+so that it gets shown in various places
+through digital marketing or
+whatever on the other hand if there is a
+review which is negative and which is
+going to be very helpful for the
+customers that means which is decisive
+and negative then I have to do whatever
+I can do I can probably call that
+reviewer and say that why this happened
+why don't you change the review I will
+give you better service next time these
+that so some service recovery mechanisms
+we should take up so or if that
+particular customer is very adamant then
+I have to create certain digital
+marketing strategy so that that negative
+reviews does not po get very much viral
+or something like that so any any
+service recovery kind of strategy image
+recovery kind of strategy we have to
+take so be before we decide that which
+review but then there is a negative
+review let's say which is not going to
+be very helpful somebody said that this
+is very bad I don't like this hotel but
+that's all no reasoning nothing so that
+review might not be very helpful review
+so then there is no point on spending
+your time on that kind of a review so it
+is more important to find out which
+reviews are going to be vital and then
+if there are positive reviews make it
+vital more if there are negative reviews
+try to find out that what are the causes
+why these are negative review and try to
+find Rectify that and sometimes it can
+be in so messaging that particular uh
+Reviewer is also involved when I'm
+saying all of these things
+so why this study uh if we could
+correctly predict a potentially popular
+review as I was telling it could
+certainly help both the hotels and the
+consumers alike if I know that this
+particular review is going to be very
+popular it will help hotels because
+Hotel can take corrective measures how
+it will help the consumers then the
+consumers will know that if I want to
+want to have my voice listened by many
+customers what should I do that kind of
+an idea they should get moders will
+because review writing is a is a is a I
+would say business to today so you will
+know there are lots of influencer
+marketing guys who sometimes write
+positive review about a custom about a
+product some also negative reviews about
+some other products and paid get paid
+for it so that also becomes important of
+variable which uh ethical questions are
+keeping aside that whether this
+particular thing uh model that we are
+developing can be used in that context
+also to know that okay this r is going
+to be more helpful or more vital or more
+more decisive and that rev is less
+decisive so that kind of decisions can
+also be made so uh going ahead hotels
+will get genuine feedback uh which would
+lead them to enhance quality that is
+also important uh short listing of
+reviews is possible for customers which
+will help them for purchase decision
+making so that is also an important
+aspect hotels can motivate satisfied
+customers to write online reviews which
+will enhance their branding and value
+proposition and the last one is a
+reviewer could also know how to write
+good or helpful R there are various
+places where this particular thing can
+be
+applied so keeping that in mind we have
+created certain
+hypothesis for example we told that the
+higher the total sentiment content in
+the text of the review the more helpful
+the review is per what is total
+sentiment content I told that there is
+positive sentiment or negative sentiment
+both right now total sentiment is an
+addition of positive plus negative if
+you remember in the last class we did
+overall sentiment as positive minus
+negative I'm not saying positive minus
+negative count I'm saying positive plus
+negative count now so positive plus
+negative means if let's say if in a text
+I have 10 positive worded VAR positive
+words and 15 negative words then the
+total sentiment content is 25 that means
+anything that I'm expressing good or bad
+rather than being neutral I'm saying I'm
+putting my opinion in
+25 aspects or not in 25 different ways
+so that is something which I'm saying is
+helpful when people give very neutral
+diplomatic answers those are not
+decisive uh reports or decisive reviews
+when people give very very much it it
+might not be biased but very opinionated
+answers that might be decisive it might
+be positively biased negatively biased
+or neutral in overall sense overall
+sense let's say somebody is talking
+about very doing a critical analysis of
+this particular particular uh this thing
+particular uh um training program or
+this this course that we are doing they
+can say that okay this is very good all
+good good things which are positive
+which is also decisive
+all bad bad things which is negative
+which is also decisive but or probably
+balanced both positive and negative but
+he's not giving diplomatic answer he's
+not saying that it can be good or bad
+he's not saying that he is saying
+specifically okay so this part of these
+things are good this part of these
+things are bad when people specifically
+say all these things then overall
+sentiment content not the overall
+sentiment but the number of words which
+are related to any sentiments goes up as
+number of words which are related to any
+sentiment positive or negative goes up
+that particular review becomes more
+helpful because people want the readers
+want opinions these are want don't want
+your diplomacy in a review they want
+your opinion so as long as you're giving
+your opinion that is increasing the
+helpfulness of the review on the other
+hand if your opinion is very polar if
+your opinion is all the positive opinion
+that you all the opinions that you are
+giving is only in the positive side or
+only in the negative side very much
+biased opinion will create a less
+because then people know that okay you
+are probably paid or you are probably
+very angry with this particular service
+provider and and and vending out your
+anger here so all of these things might
+not be taken into account positively by
+a reader so that's why I'm saying that
+the higher the polarity of the text of
+the review the less helpful the review
+is per to be so that is also uh
+important so you have to write lots of
+positive and negative things but you
+cannot be biased you have to do a
+balanced in both of the way then what
+then obviously the interaction of these
+things has a negative relationship also
+so your positive reviews goes up the
+overall review content sentiment content
+goes up you become helpful your polarity
+goes up you become less helpful both of
+them is a comp is a so polarity is high
+and high sentiment that means you are
+using lots of only negative or only
+positive words it will be farther more
+negative so the interaction effect the
+multiplication of polarity and total
+sentiment content will have farther
+negative impact on the review
+helpfulness and the same applies for the
+title also so if whether it's a text or
+the title polarity is not good so that's
+obvious so these are the first four
+hypothesis that we are dealing
+with next part next I am saying that
+there are different kinds of emotions in
+the last class we discussed that there
+are eight kinds of emotions if you
+remember and these eight emotions are
+what there are four positives
+and four negative emotion now we break
+it into arousal
+high and low in this
+also so if you
+remember the positive one was anger
+anger is a high arousal
+negative disgust is a high AR negative
+you want to do something when you become
+angry you want to harm somebody when you
+become disgusted you want to shout loud
+so these are basically High arousal
+makes you to do something and a negative
+emotion on the other hand
+sadness is a low arousal emotion or fear
+fear is also higher you want to you want
+to run
+away discuss might be both it's a
+continue I'm not saying very so probably
+if I if I just put it in this way then
+discuss might be in the middle of this
+thing on the other hand when I talk
+about let's say joy joy is a high
+arousal
+okay and let's say trust is a low
+arousal positive anticipation is low
+arousal positive and sub price is also
+High
+arousal so we can break it in this way
+now here I'm saying that again this
+lower usal stuff and Le contributes
+towards a decision lower result stuff is
+very much personal it does not affect if
+I trust somebody does not mean that you
+should also Trust that person it's very
+personal feeling so on the other hand
+anger or Joy or surprise is very much
+action oriented and action is something
+which impacts other people as well so
+high arousal emotions might have higher
+impact than low arousal and also we have
+found out that high arousal negative
+reviews might have further bigger
+importance the higher the emotions
+associated with negative Valance and low
+arousal the more helpful the review is
+the higher the emotions associated with
+negative balance and higher Aral
+expressed okay so this is opposite I'm
+saying that when things are negative if
+it is a negative bance and high arousal
+that means like disgust fear anger we
+don't take it positively because as a
+reader I think that that is a personal
+experience this is not something that is
+actually very common on the other hand
+if by chance this particular review is
+is uh uh negative and lower as well like
+sadness sadness is more related to
+expectation disconfirmation theory that
+I expected something I didn't get that
+so that might be more helpful to to to
+understand something so that is how we
+can we can take a look that how emotions
+can impact the reviews review
+helpfulness and the last is the length
+of the review obviously the more of the
+length of the review
+uh it will have a positive impact the
+mode is the review helpfulness so I I we
+need VI description so the more you
+write the better as simple as that
+and so as I told length of the review
+has a positive relationship and the
+higher the overall quantitative rating
+is the more helpful is the so we
+generally have a positive bias
+positivity bias so the rating that you
+give the more it is higher the the more
+people read it so that's why they get
+more helpful fors so this is something
+and the last one is this is also
+important that the higher the time
+distance between the experience and
+review posting these are quantitative
+information till now the sentiment
+emotion polarity all were coming from
+review text but overall rating that I
+just told was coming from the
+quantitative this is also quantitative
+in a review I told in the last video if
+you remember there was a date of the
+review and the date of of the
+travel as this distance goes up so let's
+say you posted a review within two two
+two days of your travel versus you
+posted a review after two months of a
+travel which one will be more helpful so
+we as a reader know that fresh memories
+are more
+helpful so if the distance of the travel
+and the distance of the review is lower
+the the travel and the and the talk then
+it becomes a very important variable
+that okay so if it is lower then it
+might impact the uh helpfulness more so
+the higher the time distance between the
+experience and the review posting less
+helpful the review is perceived to be
+that is also important and the higher
+the past helpful votes received by the
+author is the more helpful the review so
+if the author is more uh trust worthy
+that means in past he has got lots of
+helpful vs then this particular thing
+will also be helpful so that is not a
+causal relationship that is just a
+correlation we have to control for that
+that this author is any way wrs
+good writes good uh I would say reviews
+so I have to control for his writing
+ability so how I can control for the
+writing ability of this particular
+person by checking that whether he is
+anywh gets Goods more helpful vs or not
+if he anyway gets more helpful ver then
+that will anyway have a impact on his
+current particular reviews number of
+helpful vs so that has to be controlled
+so these are various hypothesis that we
+have developed this is the overall these
+things so review helpfulness is our y
+variable and some things comes from text
+like total sentiment
+content content and Time title polarity
+and the interaction effect of that then
+negative Valance low arousal negative
+Valance High arousal both kind of
+emotions and the length these are all
+from text part the quantitative rating
+comes from the
+and then some reviewer characteristics
+and review characteristics reviewer
+characteristics is how many past helpful
+vots he has got and review
+characteristics is the distance the time
+distance between the review posting date
+and the travel date all of these things
+we have brought in the model and try to
+predict and explain review helpfulness
+so this is our basic
+model so
+uh the extra variable that is coming up
+in this particular thing is basically
+the interaction effect which is extra
+over and above the previous
+model so we use stre advisor.com there
+were 942 observations of 40 hotels in
+know one to 5 point scale we use text
+mining technique and as usual we used
+Ain to uh find out the uh sentiment and
+NX to find out the emotions and these
+are the eight emotions that we have got
+and these are the mean and standard
+deviation of the variable some
+descriptive statistics and this is how
+the regression works so we did Poison
+regression one because see this is Count
+variable right these are all count
+variable which is the number
+of helpful
+votes so for that we use poison
+regession and we have also used negative
+binomial negative binomial applicable
+applicable for count variable
+while lots of zeros are
+there so most of the reviews has not got
+any post so if you see that
+average uh helpful vots in this review
+the mean is 1.63 and standard deviation
+is 3.58 which is pretty high so I cannot
+probably should not do a poison
+regression here we should do a negative
+binomial regression and that is what I
+have done uh
+poison regression the mean and standard
+deviation are
+same and here what I found
+out by this analysis
+is that first of all
+the RC is what review content I just let
+me PL stands for polarity so polarity
+has a negative effect we are getting it
+here fan enough and
+then title polarity also have a negative
+effect we're getting it here and here
+also so H4 is supported H2 is supported
+overall sentiment does not have any
+impact so this is actally not
+significant and RC is the length that I
+will discussed about this thing this has
+a important RC means the length of the
+re review review count basically length
+of review how many words are there in
+the review that has negative significant
+we thought positive but it is negative
+so it is opposite not it's basically it
+is opposite of H7 is what we are getting
+so that I will discuss later and overall
+rating has a positivity bias fair enough
+supported now time distance has a
+negative impact very small negative
+impact but still
+supported DSG that means uh disgust
+disgust has a positive impact which is
+supported disgust is a uh probably what
+I can say
+uh is a is okay so this G is medium
+arousal so I cannot say h is supported
+or not but sadness I can say because it
+is actually low
+arousal on the other hand fear is
+negative and fear is high
+arousal High arousal negative Valance so
+this H5 and H6 is supported and the last
+was THV th V was uh I forgot that and
+and this is the this is basically the
+interaction effect interaction effect is
+also
+supporting and
+THV is supporting h10 let's see what is
+h10 the higher the okay past helpful
+review so past helpful reviews also has
+a positive impact that means as the guy
+is more helpful in general the number of
+helpful verce in this particular review
+will also go up so that is also
+supported so basically H1 is not
+supported out of all these things and H7
+is opposite so to be precise this
+H1 H1 is not supported this is not
+supported and this is negative why this
+is negative because this says that
+basically the now our understanding says
+that after doing this analysis whatever
+were hypothesis that we are testing
+hypothesis might not be true all always
+you have to check that whether true they
+are true or not so after doing that I
+found out that there's no point on
+writing a long
+review after you have told all of your
+information that you wanted to say you
+have expressed your emotions you have
+given the polarity and sentiment and Etc
+controlling for this just blabbering
+your experience has nothing to do that
+will not make this particular review
+helpful you have to give very much in
+very much lots of information opinions
+and informations which can lead to
+certain decision just writing a this
+much long
+review uh giving your experience nobody
+wants to know your experience nobody
+wants to know what you ate in the hotel
+uh why you slept in the hotel what you
+did in the hotel they want to know that
+whether the hotel stuff is good whether
+the food is good they don't want to know
+that what you ate and whether you
+whether you enjoy Chinese or Japanese or
+American which kind of food they want to
+know that whether those foods are
+available and what is the taste of those
+Foods so give the right information in
+the review don't give a travel there is
+a difference between a travel block and
+a review and a reviewer has to
+understand that so that is something
+that becomes important a polar title
+would lead to distrust and thereby
+making less helpful negative emotions
+and low arousal has in effect higher
+helpfulness scores the studies that
+overall quantitative rating has a
+positive and significant relationship
+time distance will have a negative and
+significant relationship the result
+suggest a significant positive
+relationship between past helpful for
+received by the author and review
+helpfulness and we also found that
+higher length of the review takes leads
+to lower healthfulness so some of this
+understanding we are getting from this
+particular we also tried to check
+using uh uh using poison and negative
+binomial to check that whether the
+results are what are the manag
+implications it gives an idea about
+predict idea how to predict potentially
+popular review so we can use this model
+we have used in this model actually in
+the predictive model also we have used
+random forest and decision Tre and
+normal regression to check that which
+one is doing better prediction and we
+have found that boosting or random
+Forest is G giving the best prediction
+but these are not very we have also used
+Ann but regression is not giving very
+bad result even in the predictive thing
+so that's okay we can go ahead with
+regression uh so by saying that I'm
+saying that I have created predictive
+model how to predict that which review
+will be high or low that predictive
+model was created by this particular
+equations that we have created and
+information about the drivers of review
+helpfulness is important for sellers
+this information will help them in
+review solitation solicitation process
+they want to know that and which they
+can use to promotee their business and
+drivers of review helpful are also
+important for a reviewer who can get
+information about how to write a good
+helpful review so it can help a reviewer
+and it can help a business so both it
+will help so that's all for how we can
+apply this thing in various contexts and
+uh we will be discussing about uh a
+brief a little bit brief about topic
+modeling uh in the the next video
+probably and then we'll go for week 12
+so thank you very much I will see you in
+the next video

@@ -1,0 +1,737 @@
+[Music]
+[Music]
+hello everybody Welcome to the session
+four uh session four of week one uh in
+marketing analytics course this is Dr
+shagi from V Kapur who will be taking
+this course for you so till the last uh
+video we have
+uh actually created a data set and we
+have saved and uh again read a data set
+from the
+computer in this particular session we
+will actually play with the data set a
+little bit so if you uh Open Session uh
+Week 1 S4 W1 s4r so Week 1 session 4. R
+file it looks like this again as usual
+we will actually clean our console clean
+our environment and uh so you can click
+on this brush sign to clean the
+environment here and control L to clean
+the console and then you can also click
+uh remove all other files that is open
+in R only W1 s4r this file should be
+open if you are at that stage then we
+can
+start so I will ask you to check line
+number 3 to six so quickly if you just
+run all this six lines uh I will not
+tell you what is happening because we
+have already discussed about them so can
+you just spend one minute on your time
+pause this particular video spend one
+minute of of your time and see that what
+has
+happened so what has happened is
+actually that uh I have created four
+variables and uh the company variable is
+the character variable if you see line
+number four I've created a company
+variable which has three PNG then three
+HL and then three Medico and I have also
+created FY which is financial year which
+is 9922 2001 repeated three
+times and then I have certain Revenue
+values certain margin values each of
+them has a size of nine so when I put
+all of this thing in a data frame in
+line number seven the data frame looks
+like this that there are 99 2201 repeats
+three times for each company there are
+three Financial year corresponding
+Revenue and margins are given something
+like that I
+create now I will play with this data
+set a little bit so there are lots of
+ways you can do many things for example
+the first thing that I want to do is
+probably uh calculate
+the uh calculate the uh actual profit
+I've been given the revenue and I given
+the margin and I want to calculate the
+actual profit so to do that what I will
+do is so data
+dollar and let's say profit so data
+dollar profit is not there right now and
+I am introducing data dollar profit as a
+new variable in this particular data set
+and I'm saying data profit is equal to
+what it is how it can be created it is
+actually Revenue into margin by 100
+that's all so data
+dollar
+Revenue into Data dollar
+margin divided by 100 so if I just run
+this line you will see in this
+particular thing there's a profit column
+that comes up so data do profit this
+particular column just come comes up so
+I can actually create new columns like
+this and later point of time I will show
+you very various other things that I can
+do now one very M very obvious things
+very common thing that we try to do is
+to find out let's say uh if in this data
+set how can I find out the for every
+uh let's say uh every company what is
+the highest margin and what is the
+lowest margin out of these three things
+so often times we do many things see we
+do like company wise average of sales
+company wise growth rate of sales and
+this and that so we break the data set
+in each company wise or sometimes each
+Financial year wise and try to create
+something like that so for that there is
+a library called DPL now what is a
+library a library is something something
+that has been written by uh various
+users which has been validated by other
+users and then stored in something
+called a repository of C called San
+where most of the libraries most of the
+common libraries
+are saved and we actually call those
+libraries so library is actually nothing
+but a set of functions kept together now
+this function should be uh of related
+topic like for example there is some
+Library which is related to all form of
+Time series analysis so all the
+functions which are related to time
+series analysis that has been written by
+the writer of that particular library is
+stored together similarly here there is
+a library called DP lyr and often times
+you will not know the library name you
+might also again go to so you have to go
+and search in Google that what you want
+to do and based on that you will find
+out the library and the code so the
+codes are not written by me I have taken
+from somewhere change it as per my need
+and then kept it here so that's what you
+have to also do so here in my next job
+what I will do is I will actually find
+out for each company what is the highest
+margin and what is the lowest margin for
+so if this is my data set so let's say
+the company PNG the highest margin of
+PNG is 13 the lowest margin is 11 for H
+the highest margin is 13 the lowest is
+12 for Mico the highest is 14 the lowest
+is 9 so company wise I will find this
+out and save it in a data set you can
+also do something else and I will tell
+you what to do so to do that the first
+thing that I will do is this Library DPL
+I have to call that now if it is not so
+the here's a packages tab here and the
+it's actually lists out all the
+libraries that are already there in your
+computer now if by chance DPL is not
+there or if by running this you get a
+error uh sign error error message then
+it will mean that that dplr package is
+not installed it is not installed in
+your computer so then you have to
+install you have to have a stps en
+enable computer secure uh internet
+connection uh so for that what you will
+to do is you can click on this install
+button and uh uh popup will come and
+here you have to write DPL
+yr so you can choose dplr the repository
+is San as I told and you have to click
+install and the installation is by
+default in your in the same folder where
+your R has been installed you can also
+write install packages in n t a l
+packages and within that with code DP L
+yr and sometimes if you want to install
+multiple uh uh these things multiple
+libraries together you you can actually
+write dplr comma something else comma
+something else and so on so here we will
+try to install DPL L if you press an
+enter right now I will not press because
+for me it is already installed but if
+you want to press and press and enter
+right now you will see here a red button
+will come up and then you will see that
+lots of downloads are happening
+continuously three four downloads or
+probably more probably 15 20 downloads
+will happening but there will be small
+files 1 MB 2 MB depending on the speed
+of your internet it will be pretty
+faster and I hope that you will be uh uh
+seeing the inter seeing this particular
+video in 4G connection kind of stuff so
+then it will be pretty fast and lots of
+files get will get
+installed when we install DPL generally
+one library is dependent on other librar
+so when people write their codes they
+actually say that okay this Library will
+only learn only run when other certain
+dependencies are also installed so all
+those dependencies will also will get
+installed and uh downloaded if by chance
+they are not already there in your
+computer so all of them gets downloaded
+and if you do not get an error message
+you are good in place so if you by
+chance get error message there are lots
+of different kinds of error that can
+happen and depending on what kind of
+error message is coming you can post the
+error message in the Forum and we'll try
+to solve that so once that is installed
+you have to call the library so I will
+just run this one and I I have called
+the library library DPL has been called
+that means all the uh functions which
+are in DPL can be used right now they
+are in a usable
+form
+now this is a syntax which is a little
+bit difficult and I would want you to
+focus on the syntax carefully so line
+number 13 it is saying that my results
+is equal to so something I do and then
+save it in my results so my results is
+equal
+to data that means this
+data so data and then a sign which is
+basically percentage greater than
+percentage that means it's a piping sign
+it says that data and then Group by
+company so within data there is a
+company fun company I would say column
+so for which is a categorical variable
+so whatever you write here has to be
+categorical so group by
+company and then
+you
+mutate there's two options one is mutate
+the next one another is summarize and I
+will tell you what these things are
+mutate highest margin is equal to Max of
+margin whatever is the margin find out
+the maximum of that put it in highest
+margin and whatever is margin find out
+the minimum of that and put it in lowest
+margin so what it does is something like
+this
+so so what it does is something like
+this so it will let's say this is my
+data set which is FY
+company and then there is
+margin so and some other things are also
+there and Company a a a is there and
+Company BBB is there and it is coming 12
+13 9 let's say and 13 15 17 let's say so
+the first thing this guy does here is
+that group by company that means it will
+group the data set based on company so
+this is one part this is one part it is
+grouping often times your data set will
+not have all the a sequentially all the
+B sequentially it can be a b a b a b and
+so on so it will group it all the A's
+together all the B's together
+irrespective of how a is and B's are
+written whether a are written in uh in
+one group or a are A and B are Hazard
+doesn't matter now it will find out
+that that what is the maximum of this
+margin maximum of this margin is 13 and
+maximum of this thing is 17 so when I
+write that mutate it will change the
+original data set so this was the
+original data set it will write write
+okay highest margin I think if I I'm not
+wrong this was highest margin is equal
+to maximum of margin so it will write
+highest
+margin and the value corresponding to
+that will be the maximum of margin so it
+will the maximum margin is 13 so for all
+of them it will be WR 13 the maximum of
+margin is 17 here for all of them it
+will write 17 similarly for the lowest
+margin it will write
+999 and in this case 13 13 13 so muted
+actually changes the original data set
+now if I write instead of mutate if I
+write something else so let's say if I
+write
+uh summarize in the next line what I
+have written is highest profit margin is
+equal to data group it by company and
+write summarize so summarize what we do
+it will in this particular case what it
+will do is let's say I again have had uh
+FY and then company and then the
+margin and it was a a a and then BBB and
+some values let's say 9 13 15 and 7 uh 6
+12 something like that the values were
+there the moment I summarize what it
+will do is it will group it first as
+usual and when I summarize it will
+create a new data set which will be a
+summary version of this data set where
+there will be company and Company will
+be a and b that's all and there will be
+a margin I think Bas margin or something
+like that if I'm not wrong just I will
+check the variable is best margin so it
+will create another variable called
+bested margin and that value will be in
+this case it will be 15 in the second
+case it will be 12 so it's a new data
+set that gets created so all I am trying
+to say here is that you can try out the
+mutate and these two things and you will
+be uh so one is mutate one is summarized
+and you will know what this is so I will
+run this
+line my results is gets created and my
+results you will see that highest margin
+is coming up which is 13 13 13 13 13 13
+for PNG because PNG siest is 13 H siest
+is also 13 so again another 313 and then
+this guy's highest is 14 so another 34s
+and then this is for lowest margin and
+if I do a
+summarize I get this particular thing
+which is a summary version of the data
+so somehow we can use DPL to summarize
+this data I will ask you or I will
+actually run you through if let's say I
+want to find out from the same data set
+what is
+the let's say what is
+the
+highest uh uh Revenue minus profit so
+highest costs so what in in which
+particular this thing in which
+particular uh what is the highest cost
+for PNG out of these three or let's say
+irrespective of PNG forget about PNG for
+FY for various FY what is the highest
+cost of
+fy9 1999 2000 and 2001 so what I do is
+first things first I will just create a
+in my data set data dollar cost which is
+a new variable I'm creating is data
+dollar Revenue minus data dollar profit
+that is the
+cost fan enough and then my let's say
+new data which is a trial version is
+data and
+then this
+sign and then I have to group
+by FY I have to group by FY because
+because for each Financial year I want
+to know what is the highest this thing
+so and
+then and then I want to I want to
+summarize summarize means I will create
+a new variable
+summarize
+highest uh this thing is let's say
+highest cost or lowest cost I want to
+know the lowest cost so lowest cost is
+equal to minimum
+of cost
+minimum of cost and C capital or small
+see this is case sensitive so if I run
+this there's an error
+comes so okay so Group by I think Group
+by FY that has to be
+Factor new data is equal to data this
+summarize minimum of cost cost is there
+C is small
+so I will just once more I will just
+probably copy here copy from here and
+paste it here so new
+data let's say new data is equal to data
+Group
+by as Factor
+FY
+and let's say lowest cost is minimum of
+cost yeah so it worked so new data is
+equal to this so lowest so it has to be
+lowest cost I uh typed it wrong oest
+cost I typed so whatever be the case now
+here what I'm I'm getting is as Factor 1
+1999 2000 and 2001 so these are the
+three guys so what did it happen so it
+see I told that not always the A's and
+B's will be in order so here 1999
+another 1999 is at this place and
+another 1999 is this place so these are
+the three 1999s called row number one
+row number four or number seven they
+joined it together grouped it together
+and the cost is lowest for here it is
+9,000 around 10,000 here it is uh 12,000
+close to 12,000 and here it is 8789 the
+lowest is 8789 so it has given 11 8789
+similarly for for 2000 here it is row
+number two and then row number five and
+then row number 8 and the corresponding
+value is 12,000 again 12,000 and here
+10,000 so the corresponding value is
+10,000 so that's how you can summarize a
+data set
+so we will do a little bit more we will
+learn something called a eels function
+so if Els is something like what you do
+in Excel so it's a IF function how does
+you write in if if function in Excel you
+write it like this way you write is
+equal to if and then there are three
+syntaxes basically so one is the check
+what do you want to check the the logic
+if the logic is true the result when
+true and this is the result when false
+that is how the IF function is written
+in Excel if you have tried it similar
+things we will do it here the only thing
+that becomes is it becomes if
+else so I will write it in this way if
+else function so let's say I want to say
+in this data tab if the margin is higher
+than 10 I will say that high high margin
+it is high margin so I will create a new
+column which is called margin high low
+and if the value of margin is higher
+than 10 I will say high if the margin is
+lower than 10 I will say low so w I will
+write that so I am saying data dollar
+margin high low that means it's a new
+variable called margin high low which is
+equal to if
+else and then if else there are three
+synx as I told so I will just put two
+commas so so that it becomes easier to
+write two commas I have written the
+first thing before the comma is the
+syntax that will check whether the
+margin is higher than 10 or not so my
+syntax is data
+dollar margin whether this guy is is
+higher than 10 or not the second syntax
+is what the second syntax is basically
+the high so this is high and the third
+synex is what when it is not greater
+than 10 then what result will come so
+I'm saying it is low see high and low I
+have written in quotes because these are
+text so data dollar margin high low I'm
+creating a new variable in my data set
+is equal to e Els if Els is the function
+it has three syntax first is the check
+second is is the the the value that
+comes when the check is right and the
+third is the when the value is false so
+if I just run this one I have created
+another column in data set see there are
+highs highs and some lows so this guy is
+coming low because this is the only guy
+who is s margin is nine Which is less
+than 10 you can also have multiple these
+things so let's say if it is greater
+than smaller than 10 or let's say
+greater than uh 50
+I will say very high but 10 to 15 I will
+say high and otherwise low so you can do
+all this uh ifs and whats and it whether
+it is greater than and low lower than
+you can have multiple things you can
+join them through and and or and Etc
+what we did in the previous V uh uh
+videos that you can do it here as
+well now I will learn try to teach
+another thing which is called a loop
+this is a important thing Loop means
+that it same things gets repeated
+continuously so let's say I am trying to
+do it some in this way that I will start
+from the fast row end at this last row
+and from from the fast low and this I
+will start from the first row end at the
+last row and I will say that every this
+thing how much jump has happened so how
+much was the revenue growth that has
+happened so Revenue growth for PNG is
+let's say from this to this so I will do
+it fast for only PNG let's make it
+simple so from this to this how much
+growth has happened in percentage term
+and from this to this how much growth
+has happened from percentage term so to
+do that for only PNG not anybody else
+the first thing that I will do is I will
+create a data set which is a subset of
+the data which has only PNG so data
+dollar
+company double is equal to PNG so those
+who have a little bit of knowledge about
+coding before you will know that for for
+for check of equality for check if you
+do not want to assign something but if
+you want to check of equality they you
+have to give double equal to instead so
+for greater than smaller than is checks
+whether it is higher and lower double
+equal to checks whether it is absolutely
+same or not now check what I have
+written here I have written that I I'm
+subsetting this data set called Data the
+name of the data set is data so I'm
+subsetting it I have written nothing
+after the comma that means all the
+column I'm taking but I have written
+something before the comma what did I
+write I wrote only this part if I just
+copy this part and paste it here I am
+getting first three values as true and
+the rest of the values as false because
+the first two guys are for PNG and the
+next three next six guys are false
+because they are not of PNG now if I put
+here and sub set it based on this then
+the first three rows will be taken and
+all other rows will be left aside and
+all the columns will be taken because
+nothing is written after the comma so if
+I run this I get a data set which has
+only PNG fair enough now I will
+create another column which is a growth
+rate and I will say that growth rate is
+nothing but the previous versus now
+divided by the previous so I will will
+write it this this way so let's say I'm
+writing data one
+dollar growth rate gr is equal to na a
+so I am introducing or is equal to zero
+let's say I'm introducing something
+which is currently zero and then I will
+replace this now I'm writing a loop now
+remember this Loop will start from two
+go up to three so I'm writing for I in 2
+23 just carefully see what I'm writing
+for I in 22 3 so I is an index which
+starts at two ends at
+three and then I write a bracket so you
+do not write it right now when you try
+to practice it by writing after you have
+written everything you just try to
+replicate that so for I into
+23 what happens
+I will first find out so the at the
+first when the loop starts I's value is
+two so I's value is two means then
+data
+dollar let's say if I write Revenue I
+that is what I's value is two so data
+dollar revenue is dat sorry not data
+dollar Revenue data $1 Revenue so data
+$1 revenue is what data $1 revenue is
+this particular column and here I is
+equal to 2 that means second entry so
+this is what I'm written so data dollar
+Revenue two
+minus data
+$1
+Revenue I minus one that means data V
+Revenue within third bracket one which
+is that this one so I've just written
+this minus
+this okay so that is the growth now I
+have to find out the growth rate
+so divided
+by divided by the previous so this was
+the
+previous F enough so current value minus
+the previous value divided by the
+previous value that is the growth rate
+so how much is the growth rate where
+will it be saved this will get saved in
+this value whatever written data one
+dollar G I that means when I is equal to
+2 2 - 1 by 1 will get saved in
+2 and when I is equal to 3 3 - 2 by 2
+will get saved into three the third
+entry so for this one 14 6 7 by 1 1 2 3
+4 divided by 1 1 2 3 4 will saved
+here and then next 15 698 by
+14567 divided by 14567 will get saved
+here so this is how I am calculating a
+loop now to run this Loop what do I have
+to do I have to select the whole thing
+you can see that there is a small drop
+down button coming up at 27 so it is
+saying that Loop starts and loop ends if
+you click on that 27 to 29 gets uh
+collapsed if you again click on that it
+comes up so all you have to do is
+Whatever Gets collapsed to together you
+have to run the whole thing together so
+I'm selecting the whole thing together
+and I'm running it and it has run and if
+I now want to see data one you see that
+the percentage changes or probably the
+point values are given so the first jump
+was 29% 29. 66% the second jump was 7.7%
+you can run try to run a loop on your
+own at a later point of time we will try
+to see what Loop is and the last uh part
+of this particular thing is called a
+function so we have written we have used
+lots of functions which has been already
+pre-built but we have to write a
+function if I write a function like this
+the function is something like this
+where there will be certain inputs it
+can be more than one inputs and there
+will be certain outputs again more than
+one outputs and there will be certain
+job that is done by this particular
+function so that is how a function works
+there will be some
+input and there will be some output and
+there will be certain jobs here so now
+the job that you define is irrespective
+of so you have to say that so function
+if you remember we write it f of x is a
+function so X is the input and f of x is
+the job that it does and gives something
+as an output which is y so so so so so
+that is how we will also write a
+function now X can be more than one
+items for example let's say if I ask you
+that do one thing write a function where
+it will take any column as its input and
+it will do one thing easily it will find
+out uh let's say
+the Z value of the column so those who
+have done statistics you I hope that uh
+you have an idea or it will give the
+normalized version of the column this is
+very very common that we do so what is
+normalized thing the normalizing thing
+is that if I have a old Z or if I have X
+the normalized form of X is nothing but
+I X is a variable let's say x has lots
+of values from 1 2 5 7 9 11 15 whatever
+and I want to compress those values
+between 0o and one in a linear order I
+will in I interpolate them with between
+0 and 1 so what I write is xal to x -
+minimum of X by maximum of x minus
+minimum of X something like this so this
+is something that we try to write and
+this is a function that I will write
+which will take any X and give this as
+an output so what will I write I have to
+first say that let's say
+normalize I do not know is equal to any
+name you can give any other name does
+doesn't matter is equal to a function of
+X this is a it is a FX remember in
+mathematics we write it like this way so
+Y is equal to
+FX such that it is five when X is
+greater than 2 is it e to the power x
+when X is less than two or something
+like that so this is how we write so
+what first we write a y is equal to f a
+function of X so similarly if there are
+if Y is a function of multiple values
+then I have to write Y is a function
+of so if Y is a function of multiple
+values then I have to write Y is
+function of X comma Z let's say so the
+moment I write two I know that there are
+two inputs that are to give if I write
+only FX I know that I have to give only
+one input similarly here depending on
+how many inputs you want to give you
+have to write X or X comma y or X comma
+whatever X1 comma X2 comma X3 and Etc so
+here I want only one input so normalize
+is equal to function of ax and then what
+do I want I
+want x minus minimum of x divided by Max
+of x minus minimum of X this is what I
+want and I want to save it let's say in
+some name some name AB BCD ABCD is equal
+to this and it is good practice when you
+write a function that because often
+times there can be situations where you
+have to line write multiple lines of
+codes within function it's not
+straightforward one liner you have to do
+this then that then this then that lots
+of things and then you get some value
+and you want to return that value so it
+is very important to say that what do
+you want to return so I want to return
+within bracket ABCD see here also like
+for Loop there is a drop- down thing has
+come up so it's a whole thing that is
+coming up so I will choose the whole
+stuff and run this the moment I run this
+you will see here there is a function
+called normalize get saved now this is a
+function which name is normalized I have
+saved this function but I have not used
+this function till now now if I want to
+use it let's say there is data
+dollar um
+profit is a profit and I want to
+normalize it between 0o and one so I
+will write
+normalize and within
+bracket data dollar profit so take this
+particular value and normalize them and
+this is the output see all the values
+are between 0o and one the lowest value
+is zero the highest value is one and
+other values are between zero and one
+and it is also important that it I have
+not PR I only printed I have not saved
+it somewhere so if you want to save it
+in the data set you have to write data
+dollar Norm Prof let's say normalized
+profit is nothing but this thing so then
+it gets
+saved in your data set so in the data
+set you get a nonp where it is zero and
+one so all I have done here in this
+particular video is to create a data set
+and then using Library DPL to create uh
+summary or mutate of the data set and
+then we use defs Loop and function these
+are very small small BAS B examples but
+we'll use a little bit of complex
+versions when we actually do and solve
+certain problems thank you very much for
+being patient in terms of hearing this
+particular video in terms of practicing
+video we'll meet you in the next video

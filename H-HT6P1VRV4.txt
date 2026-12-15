@@ -1,0 +1,204 @@
+- Are you tired of writing content that doesn't get read?
+Well, who wouldn't be?
+But, do you want to fix it?
+Of course you do and I'm going to teach you how.
+Hey everyone, I'm Neil Patel.
+And today, I'm going to break down
+why your content gets zero attention and traffic,
+even when it's fully SEO-optimized.
+(bright upbeat music)
+Now, before we get started,
+keep in mind I've been in the place that you've been in,
+and it's okay, we're going to solve that today.
+And of course, the other thing I want to talk to you about
+before we get started is subscribing to this channel.
+So, if you're on YouTube, click the alert notification.
+If you're on any other channel, just click Subscribe.
+A study by Ahrefs showed that 90.63%
+of content gets no traffic from Google.
+Think about that, that's one out of 10 pages
+that are getting traffic,
+nine out of 10 pages are getting no traffic.
+That's a lot of content that's getting no traffic,
+and there are a few reasons
+why your content is getting noticed.
+And there's a few reasons
+why your content isn't getting noticed.
+So, let's go into each of the reasons.
+Reason number one,
+you're targeting only head terms and keywords,
+because if you only target those big popular terms,
+you're not going to get that much traffic.
+Leave a comment below with
+when you're doing keyword research,
+and you're using tools like Ubersuggest,
+what are the keywords that you're targeting?
+Are you going after those head terms?
+If you are, let me know in the comments,
+if you prefer long tail terms,
+let me know that as well in the comments.
+I'm curious, what portion of my listeners or readers
+are going after head terms versus long tail terms.
+And there's no wrong or right answer,
+if you have a lot of authority,
+by all means go after the head term.
+If you don't know or you're just starting off,
+go after the long tail terms
+and then eventually when you build up your authority,
+you could then go after more head terms.
+Start targeting variations
+of these longer tail keywords as well.
+Great example of this is,
+how to get more followers on Instagram?
+How to get more Instagram followers?
+You see there?
+One was, how to get more Instagram followers?
+And one was, how to get more followers on Instagram?
+In other words, one variation had the word Instagram
+and followers switched over the other variation,
+but they both get searched different amount of times.
+It doesn't matter what the keyword research tool show you,
+they're searched different amount of times.
+So, when you do variations of these,
+and you build up those topic clusters or content clusters,
+to support your overall authority
+around those bigger topics and head terms,
+you're going to start ranking better,
+and that's how you compete with the Wikipedias of the world.
+Now, reason number two,
+optimizing for search engines instead of visitors.
+Look, no matter how much time you spend
+optimizing your on-page SEO,
+even making sure your content contains
+all the keywords that you're targeting,
+the long tail ones, the head terms, the variations of them,
+that just won't work if your content doesn't help people.
+You need a focus on discovering
+what the intend behind the searches for that keyword is,
+and then meet that search intent.
+For example, people searching for iPhone 13
+are unlikely going to have search intent met
+by long form content pieces.
+The search intent here is more likely transactional
+and people wanting to buy an iPhone 13.
+Sure, there may be a 14, 15 or 17,
+but they're looking for a 13.
+So, even if you put together
+the best content piece around the iPhone 13,
+and teaching people how to use it and all the features,
+that doesn't really mean you're going to get any traffic to it.
+People are just really looking in most cases
+to just buy iPhone 13.
+Reason number three,
+you're not doing contextual internal linking.
+When you write content in certain area,
+let's say you're blogging about marketing,
+chances are there are plenty of opportunities
+for you to internal link to other content piece
+on your website.
+Let's say for example that I'm writing an article
+about social media marketing,
+and you also have another page on Instagram marketing.
+The social media was just giving
+an overview of the landscape,
+then, I cross link it to that Instagram one,
+it will help that Instagram rank higher,
+especially if that social media marketing one
+is already doing well.
+In my content piece about social media marketing,
+I'm also probably going to write something about Instagram,
+nothing big, maybe a paragraph or a few sentences,
+and then that creates a perfect link opportunity.
+Now, if I had to fudge in Instagram marketing
+into my social media marketing article
+and it doesn't really fit, then I wouldn't do it,
+but you already know Instagram is social media,
+so it should fit.
+The important thing that you need to keep in mind
+and notice here is that you shouldn't overdo it,
+you should only link to another page
+when it benefits the user.
+I don't want to go read a article, or even better,
+let me ask you this,
+do you want to read an article on SEO,
+reading, reading, reading, you'd be like, huh?
+New link me to Shopify and setting up my Shopify store
+even though this article on SEO has nothing to do
+with e-commerce, you're like, no,
+why are you linking me here, Neil?
+You don't want to do that to people or else in the long run,
+it'll hurt your ranking.
+Reason four, your page doesn't have enough backlinks.
+Backlinks are still one of the most
+important ranking signals and Google takes it into account
+when serving users with search results.
+It's just like a presidential election,
+the more votes the president gets, the more likelier to win.
+The similar way happens with the web.
+Now there's other factors than just links,
+but if you get more links than your competitors,
+oh boy, you better be excited because you know what?
+Over time, you're probably going to rank higher,
+assuming all the other elements are there as well.
+And the same study I mentioned from Ahrefs,
+there's a clear correlation between content
+that gets no traffic and content
+that doesn't have any backlinks.
+In other words, the more backlinks the page has,
+the more organic traffic it gets from Google.
+You should focus on creating content that has the potential
+to naturally attract backlinks
+and keep working on your link building efforts over time.
+Reason five, your content isn't evergreen.
+Not every content piece should be evergreen,
+but the majority of your content should be.
+If you're going to write content
+that is only going to be relevant for a month in your new site,
+that's fine, but if it's a huge amount of effort
+to create that content,
+then why are you're really wasting it?
+Focus on long-term results.
+Yes, you may not get the short-term benefit,
+but that's okay, you win by playing the long game.
+Your content should be valuable for someone reading it
+in one year or five years
+and you should devote up to 40% of your content writing
+to refreshing old content.
+Check this out, I write four pieces of article a month.
+You know those posts you read on Neil Patel?
+Yes, I'm writing them, four a month.
+Really, like wait Neil, we see so many more than that.
+You know why you see a lot of the posts at the top?
+I've been blogging for over 10 years.
+My team updates over a hundred,
+keep in mind, that's 25 times more content than I'm writing,
+they're updating over a hundred of my older articles,
+keeping them relevant.
+Now, if your website isn't as old as mine,
+you don't need to spend that much time
+updating your old content.
+So, 40% is a good rule of thumb for a blog
+that's a few years old.
+You'll notice that most of the time,
+your content will generally climb up in the rankings
+and then start getting tons of traffic
+and then over time it starts dying down.
+But by updating it, boom,
+it breeds life into that content
+and then helps pop it back up over time.
+So, that's the solution,
+is to keep keeping your content up-to-date and fresh.
+Reason six, your page takes too long to load.
+It goes beyond just SEO, it goes all about experience.
+I don't care how many backlinks do you have
+or how good your SEO is, as a user,
+if I search and I click on your site
+and it takes like 10 seconds to load,
+do you think I'm going to be sticking around?
+No, unless you have like some crazy deal
+and you're selling me an Apple laptop
+that's brand new with no defects for a hundred dollars,
+I'm not going to wait 10 seconds.
+Now, no one wants to wait more than three seconds
+in general, before they're able to read your content.
+If someone clicks on your content on Google Search.

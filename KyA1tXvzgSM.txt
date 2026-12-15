@@ -1,0 +1,690 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagi from
+viur who is taking this course we're in
+week seven session three and we'll
+discuss about recommendation engine in
+this particular video I will do a
+Hands-On on item to item collaborative
+filtering so to do that there is this
+easy. R file that I have opened uh easy.
+because uh there is another file which
+has been taken from internet uh and that
+coding was very difficult to understand
+for a newcomer so I have changed that
+particular coding to a easier form and
+the data uh is about uh a move so the
+data looks like this so if I just open
+the
+data
+uh so this is a user these are if you if
+you see it
+carefully these are users and these are
+various I would say uh FM uh radio
+channels or radio uh songs and zero and
+one means whether one user has listened
+to one particular thing or not so this
+is something that you have to create the
+the user user in the left side the items
+in the uh in the column and zero and one
+is saying that whether something is seen
+or not seen by a group of users So based
+on that we are creating
+this and then the first thing is to read
+the data so we'll set working data to
+source file location and I will read the
+data so the data this one is a smaller
+version of that data so I have taken
+only 19 users and only 13 variables but
+this is based on this sample. CSV file
+which is a small file 1kb file but you
+can also do it with the bigger file so
+you can change it to let's say F uh Last
+FM Matrix Germany and you will get the
+bigger file and you can do the M uh all
+your calculation based on that but
+because I have a Time issue it it takes
+probably 3 4 minutes 5 minutes in the
+calculations if I do it with the bigger
+file so if I do it with bigger file it
+will have so just to give an example so
+last F
+dery uh rename copy so if I just read
+that
+you see there are
+1,257 observations of 286 variables mean
+286 people are there and 1 to 57
+observations are there the calculation
+will take some 1 minute 2 minute and I
+cannot sit idle in a video for 1 minute
+2 minute so that's why I'm using a small
+this thing you can use the bigger one as
+well if you like so to give to given
+that I have read this data 19
+observations of 13 variables and we'll
+start with this
+so the first thing that we will do in
+the various steps of this calculation we
+will create holder so let's draw it so
+what is the holder the first thing is
+see here we have M number of customers
+and N number of products this is what we
+have so product 1 2 3 up to up to
+capital n and customer 1 2 3 up to up to
+Small these are my
+users and these are my
+products so from item to item what do we
+do I find out this
+item and let's say this item what is the
+similarity between these two items let's
+a three and
+10 the similarity is calculated by this
+way let's say the item 3 is Professor X
+and item 10 is Professor y
+and these are the students and the
+students has rated Professor X as or in
+this case purchased so let's say uh
+student various students has taken the
+courses of Professor X and Professor y
+this guy has taken 1 1 0 0 1 1 0 let's
+say this is the case and in Professor
+10 guys are taken 0 1 0 1 0 1 1 0 and in
+professor 11 there another guy which has
+been taken 0 1 0
+0 1 0 01 this is the thing that he has
+taken can you tell me by saying that
+that which Professor is closer to which
+Professor who which two professors are
+more closer you will see that these two
+professors whoever taken Professor 3's
+class how many times they have also
+taken Professor 10's class so Professor
+3's class and Professor 10 class this is
+is a tick this is a tick this is a cross
+this is a cross this is matching
+matching matching matching so Professor
+3 and Professor Tim out of 1 2 3 4 5 6 7
+8 eight guys 6 by eight times the
+preferences matches Whoever has seen
+three has also uh taken classes of 10
+Whoever has not taken classes of three
+I've also take not taken the classes of
+10 that kind of matching has happened
+six times but here this is match this is
+match match this is not a match this is
+match this is not a match this is not a
+match this is not a match this is not a
+match so 3 by 8 times and that gives me
+an idea that 3 and 11 are closer than 3
+and 10 so that is how we will be going
+to create a similarity Matrix now I will
+use the cosine Matrix to do my
+calculations the cosine
+is cosine of
+3 comma 10 is basically the formula is
+summation of XY so coar so this is the
+formula that has been written uh I will
+come to that just one minute summ of H
+into K by summ of K so that is what we
+are trying to use so
+cosine just for a minute cosine
+is yeah so that is what I'm trying to
+create as my cosine Matrix and then
+we'll try to find out now to if I if I
+if I have to find out the similarity of
+cosine into 3 into 10 what is the cosine
+will be for 10 into 3 same thing
+whatever I get here because the formula
+is basically this
+Matrix into this matrix by so X into y
+summation of that divided by summation
+of X by summation of Y something like
+this so if that is my cosine then then I
+will get the similar thing here as well
+so if I get the similar thing here as
+well then the the the if I if I if I try
+to plot them in a uh if I try to convert
+it in a matrix how will it look
+like each item to each item so this will
+create n number of products
+here and in number of products
+here and this will be a similarity
+Matrix so n into n
+similarity Matrix gets created fair
+enough now what is the similarity of the
+diagonal elements it will be exactly one
+because I am absolutely fully similar to
+me what and then it will be a either
+upper triangular or lower triangular
+symmetric so whatever his value here
+comes here whatever value here comes
+here and so on so upper side and Lower
+Side is symmetric so one set of
+calculation you do other set of
+calculation you do not do it's okay so
+that is how we are reducing the number
+of calculations so this is what I will
+first try and find out how items are
+closer to another item so to create this
+Matrix to populate this Matrix I have to
+create the Matrix holder we are naming
+it as a a is a matrix where all the
+entries are zero number of row is 12
+number of column is 12 why because there
+are 13 variables now out of this 13
+variable the first variable is usern
+name so that's why we will not using the
+rest there are 12 items that's why 12 by
+12 Matrix I'm creating right now this a
+matrix is a blank matrix it's a it's a
+blank Matrix nothing is written here
+fair enough now I change to create I
+change it to a data
+frame and then what will be the name of
+the data frame remember this is the
+Matrix that looks like this the row
+names will be the row names far as first
+of all the column names of this Matrix
+will be similar to this values the
+column names of this Matrix and the
+column the row names will also be the
+same so the row names and column names
+both will be similar to the column names
+of the first original raw data set so
+call names of a is equal to Calles of
+data. Germany why minus one because
+first entry is user that I will not take
+so if I just take this part copy it and
+run it here it gives me 13 entries with
+the first name as user so this one I
+will not take this one I will not take
+so that's why I'm writing
+this and I'm not getting the user one
+the rest 12 is I'm getting I'm putting
+them as colum names of
+a and I'm also saying that row names of
+a and colum names of a is same that
+means the row names and column names are
+same now how does a looks like at this
+moment it looks like this all the
+entries are zero we'll do the
+calculations but these are the product
+names these are some product names fair
+enough now what I will do is I will
+calculate the cosine or here I have
+calculated the correlation so
+correlation is also fine I
+think so how to calculate the
+correlation so easy formula is
+correlation what is the so the higher
+the correlation the higher is my I would
+say uh the higher is is the uh
+similarity so for I is = to 1 to2 for J
+is equal to 1 to2 so this is something
+for I is equal to 1 to2 for J isal to 1
+to 12 a of i j that means I row J column
+is correlation of what correlation of
+data. German's I
++1 column and data plus German's J + one
+column why plus one because the First
+Column use the user column the First
+Column use user column so let's say to
+give an idea I want to populate in this
+a I want to populate this value let's
+say this value
+which is AC do DC and Abba in the column
+it is third column in the row it is the
+second row so what is the case the third
+column second row so I is equal to
+[Music]
+2 J is equal to
+3 fair enough then what is basically
+correlation I + 1 so what is this value
+this value is 0 0 1 0 0 0 1 0 0 1
+something like that which is basically
+the third column if you check carefully
+this is the third column 1 2 3 this
+column 0 0 0 1 0 0 0 1 and then 0 0 0 1
+and 0er this is what I'm populating here
+so this is the third column and with
+that J is equal to 3 that means the
+fourth column I will take a combination
+the fourth column looks like this fourth
+column looks like this what is the
+fourth column in the data J the fourth
+column is ACDC so these two columns
+correlation I trying to find out that's
+why I + 1 J + 1 and then after putting
+finding out I will put them into my a
+matrices or a data sets I comma J cell I
+will populate the value so that is what
+I'm trying to do and actually I should
+not have
+calculated 1 to 12 it's would have been
+better if I calculated from I is equal
+to 1 to I rather than 1 to 12 J is equal
+to 1 to I because C it is a matrix which
+is lower triangular Matrix or upper
+triangular Matrix the other things are
+same it's a symmetric so I could have
+calculated lower triangular Matrix and
+find out the Symmetry but I have not
+done that uh because it's a smaller size
+it will not take time so that's why I've
+done this so i a i j is equal to
+correlation of this and this so if I run
+these three lines
+together I get the all the correlation
+values see it is 13043 13043 it is
+symmetric to over the diagonal all the
+diagonal elements are
+one and the other correlation values are
+written here fair
+enough now this is something that I say
+save because this is something that I
+will use later if it is a huge data set
+it is better to save it now what will I
+do next I you remember that these
+correlations are between correlation
+values correlation values are between
+minus1 2 + 1 I am trying to make sure
+that all of them are scaled properly so
+they remain from 0 to 1 so what do I'm
+writing I writing it's called
+normalization we have done this before
+the normalization is done in this way so
+I'm saying that the new
+item the new
+item new
+value is x minus minimum of X but old
+value is
+X x- minimum of X by maximum of X by
+minimum of
+X let's say the minimum of
+X is -. 73 and maximum of X is all I
+know that one because one we are getting
+so then this value will be x minus -.
+73 / 1 - -73 or in other words x +. 73
+by
+1.73 fair enough this is the value that
+I get now let's say one particular value
+is one when it is one the new value will
+be one + 73 by 1 + 73 it will be 1 if
+the value is minus 73 then the numerator
+becomes zero this value becomes zero and
+the denominator stays so then I know
+that okay numerator becomes zero
+denominator stays so that means that
+that the minimum value is zero if if X's
+value is zero something in between then
+the value will be when X is equal to
+Z this new value will be 73 by 1.73 or
+something like that whatever value comes
+here so it is now covered between 0 and
+one so that is what I am trying to do
+here I am putting them into zero and
+one fair enough I'm putting them between
+0 and
+one now what next now I am trying to
+create a matrix which is a similarity M
+which is a recommendation Matrix which
+called R so I wrote R is equal to data
+Germany then R is equal to R minus r by
+running these two lines simply what I
+created is 19 these are my users these
+are my items okay sorry this is
+something that I probably have done
+wrong uh R isal to J Germany
+and then I would write
+R uh sorry 13 variables so uh 2
+to13 is equal
+to0 that is the right thing to do I'm
+sorry
+so if I run this then what do I get the
+users the items and currently all these
+items are zero so I will find out the
+recommendation scores for these items
+how do I do it now what did I do till
+now I created only a similarity Matrix
+if you remember I have created a
+similarity Matrix which is saying that
+the higher the value the more is a
+similarity the lower the value the less
+is the similarity so I started
+with M users in
+items from here I have created n byn
+similarity
+Matrix this what I have created now I
+have created recommendation Matrix which
+is currently blank which is M users and
+in
+items so now choose any one
+sale let's say for this cell the user
+number is three the item number is
+five now for the third
+user I
+will my recommendation decision the
+recommendation decision are 35 3 comma 5
+the recommendation decision will always
+be
+zero it respect of anything if if this
+is the purchase
+history the part purchase 3A 5 is 1 that
+means if I've already purchased it I
+will never recommend so the first thing
+that I will check is that whether this
+value is one in this case or not if it
+is one if it is one here it will always
+be zero here so that is what I have
+written here carefully you see that for
+I is equal to 1 to9 and for J is equal
+to 1 to 12 1 to 19 means the number of
+observations number of customers and J
+is = 1 to
+12 this happens only if data do Germany
+the original purchase data in that the
+value is zero if it is not equal to one
+then only happens otherwise it does not
+happen otherwise this calculation will
+not happen the value will remain zero
+the value in the recommendation will
+remain zero if by chance this is one
+this is not equal to have written by
+chance this value is equal to one that
+means in the purchase data Third
+customer has seen fifth product then I
+will not recommend that product anymore
+if Third customer has not seen the fifth
+product then I may recommend based on
+the calculations that we are going to do
+but if he has already seen I will never
+recommend so that's why this
+thing now if he has not seen then what
+is the question then what if by chance
+let's say this guy has not seen
+it so then if he has not
+seen then what do I do I
+simply find out that okay item number
+M if this is the item which are the top
+similar items so let's say I find out
+outter number M has similar items from
+this Matrix I will get actually this
+information right item number 6 9 11 13
+and 17 these five items are most similar
+items to item number
+five now I will recommend item number
+five to user three listen to this
+carefully I will recommend Muna
+to my
+friend here we're doing item to item
+collaborative filtering so all the
+similarity is measured based on items so
+I will recommend mahuna to one of my
+friend only if I have
+seen that my friend has also seen
+similar movies like
+mahuna listen to this carefully once
+more I will recommend one movie mahuna
+to my friend or anybody if I know that
+that somebody has also seen movies which
+are similar to
+mahuna fair enough so which are similar
+to mahuna if mahuna is item five then
+item 6 9 11 13 and 17 and similar to
+mahuna now for this 6 9 11 13 and 17
+whether they have seen it from which
+Matrix I will get from this Matrix that
+whether user number three has seen it so
+user number three has seen the sixth
+item will come from here this cell but
+this is six this is three has six the
+ninth
+item this is nine this is three has seen
+the 11th item this is 11 this is three
+that's how I will find out whether this
+guy has seen these items and I see that
+okay this guy has seen this not seen
+this this this and
+this fair enough then is
+net net similar it score is
+basically
+one basically similarity of six plus
+similarity of 11 plus similarity of
+13 let's say six similarity is 73 means
+similarity of item number six with item
+number five is 73 item number 11 with
+item number five is uh 42 and item
+number 13 to item number five
+is33 so this is his net similarity
+score for product three on the other
+hand let's say in another situation I
+see that this guy has seen not seen this
+this this this this the rest four he has
+seen okay and if the rest four he has
+seen corresponding values are coming
+let's say
+62
+42 32 and 29
+in the second case this is in the second
+case so you will see in the first case
+the total value is 73 +42 that means
+1.15
++33
+1.48 and in the second case it is coming
+more than
+1.48 so in the second case the
+recommendation chances of recommending
+item five will be much higher though he
+has not seen the most closest
+movie so this is something that's what
+we are doing so what I'm doing carefully
+you see what I do I do K is equal
+to sort a comma J what is a comma J J is
+the product so I will just quickly check
+this let's
+say I isal to 3 and J is equal to
+5 data. Germany I J + 1 what is the
+value zero so I can go ahead he has not
+seen before now what is
+this a comma J that means a that
+similarity Matrix jth column these are
+the similarity of jth product that means
+fifth product with other products you
+see the fifth product similarity with
+fifth product is one is similarity with
+him itself is one and these are the rest
+of the thing now if I find try to find
+out which product is the most similar I
+have to sort this
+out fair enough so that's what I'm doing
+sorting I'm sorting it out and it comes
+to be the first item to be one because I
+most similar to myself but it has no
+meaning the next five item similarity is
+like
+this fair enough so that's why I take
+from 2 to 6 so K is equal to sort a J2
+to6 so K is basically the top five items
+item number five whichever the whichever
+other items are closest to item number
+five corresponding similarity scores are
+this and if I want to find out order
+order means the serial number serial
+number of minus AJ will give me the
+order fifth item is most similar to
+fifth item then fourth item then ninth
+item then first item then third item and
+so on so these are the order this is not
+the similarity score this is the order
+of the similarity score so that 2 to6 if
+I put it in
+L this gives what identity so fourth 9th
+first third and sixth items are the top
+most similar items to item number five
+and and corresponding similarity scores
+are this so K stores the similarity
+scores l stores the similar items now I
+have to check out of this whatever items
+has been stored in L whichever has been
+seen by the ith customer in this case
+the second customer or Third customer I
+equal to 3 the Third customer whether he
+has seen it or not so what how will I
+know this data German I comma a + one
+plus one because the first column in the
+data. Germany data set is the users so
+this is my history the history is says H
+is 000000 0 so he has not seen any of
+these movies then how much will be the
+probability zero because zero is my
+history into the similarity score by the
+sum of the similarity score so that is
+something that we calculate and and put
+it in r i + 1 so the value becomes zero
+this particular value will still become
+zero because all my H items are
+zero if by chance one of them were one
+any one of them were one corresponding
+value would have been calculated now
+this is the operation that I do for all
+my products and all my
+users if you didn't understand this
+please stop the video go back and
+understand it properly so I run that
+now I've have created the r Matrix some
+of the values are coming zero zero can
+come for two reasons one is this guy has
+already seen the movie before that's why
+it is coming zero or this guy has seen
+no similar movie we have taken the top
+five no similar top five movies that's
+why the value is coming zero these are
+the two reasons why these values can
+come zero whenever you have seen at
+least one similar movie then some value
+will come here now
+what I do
+is what I do is next I will create the
+recommendation so these are the
+recommendations scores I need actual
+names of the movies so what I create is
+I create a recommendation Matrix which
+has 19 rows and five columns right five
+columns because top five recommendation
+will come in normal case in Netflix and
+Etc five recommendations come so top
+five
+the row names will be the usern names so
+that is how the usern names are coming
+here these are the usern names and V1 V2
+V3 V4 V5 will be the name of the so the
+names are REO one REO 2 REO 3 Recco four
+REO 5 the five recommendations for this
+users and what will be the
+recommendations for I equal to 1 to9
+carefully see for I equal to 1 to 19
+what do I do
+I first
+I find out the corresponding entry of R
+carefully you see let's say I'm trying
+to find out
+the first guys
+recommendation so this is what I have
+created before the recommendation Matrix
+so if I just find
+out what is the first
+row this is the user forget about it and
+then these are all the values now this
+is all zero so this will not help me
+these are all values are zero but let's
+say the second guy it's I equal to
+two so then then what is
+RI the usern name is 33 and he has6
+value here 38 value here and. 59 value
+here so his chances of seeing Alex is on
+fire is the highest then comes ac. DC
+and then comes a perfect circle so these
+should be the recommendations for me
+fair enough so what how will I do that I
+will order this I will order this
+basically so what I'm doing here is
+order IHL and 222 because first entry is
+user so that I'm ordering in a reverse
+that means in a decreasing order so this
+is my when I is equal to 2 this is how
+it looks like nine this Alex on fire was
+nth ninth entry then third entry then
+first entry and so on then this + one
+why I'm doing plus one because I'm
+trying to find out the names of this
+movies from the original data set the
+original data set First Column was user
+that's why plus one so
+10th 10th sale 11th uh fourth 10th
+column fourth column second column third
+column and fifth column will give me the
+that those columns names will give me
+the
+corresponding movie names so then what
+do I do I'm saying
+that if the call names of
+this that means these are the cols
+Alexon fire AC CDC A Perfect Circle and
+then ABA and girl these are this have
+been taken these are all zeros this has
+been taken randomly so these three
+matters basically and then I'm taking
+the top five only one to five because I
+am giving five suggestions only so the
+last two suggestions are random the the
+first three suggestions in this case
+because there was some positive value
+I'm getting some suggestions so these
+are my suggestions so now if I run it
+for all of these guys that
+populates suggestions for each of these
+people so for 33 this will be the
+suggestions for 42 this this will be the
+suggestions for 62 this will be the
+suggestions and so on so that is how I
+create a item to item collaborative
+filtering so once more what did I do
+what are the steps first I had this I
+will just do once
+more first I
+had M
+items sorry M users and N
+items purchase data 01 purchase data
+from there I calculated a n byn
+similarity
+Matrix then I calculated a this is
+purchase data this is recommendation
+Matrix of M users n
+items here the values are the
+recommendation scotes how the strength
+of the
+recommendation and based on that for
+each M users we suggested top R1 to R5
+top five recommendations based on the
+scores whichever score is higher will be
+the first recommendation whichever
+scores is lower will be the second
+recommendation so on so these are the
+steps that I have created in item to
+item collaborative filtering so we have
+done it for a smaller data set there's a
+bigger data set called lstm FM Matrix
+Germany is available in uh publicly
+available data set you can use it and uh
+you can try and find out that whether
+you can create a recommendation Engine
+with the all
+1,257 OB uh uh these things and 286
+users and
+1,257 items you can create a it will
+take some time same thing it will take
+some time but you will get a result for
+that so thank you very much I will come
+back with user to user or user based
+collaborative filtering thank you

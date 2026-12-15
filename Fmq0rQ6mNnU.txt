@@ -1,0 +1,592 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is uh Dr shagi
+from vti kakur who is taking this course
+we are in week seven and we are
+discussing recommendation engine so in
+this video and probably in the next
+video video also we will discuss certain
+examples of recommendation engine uh and
+their applications with real Val data so
+in this particular data set here we have
+movie ratings and where people have
+given ratings for movies and I also have
+genre of the movies and I want to find
+out how I can recommend certain movies B
+one is genre and B one is uh I would say
+interest towards those genre uh data is
+being collected from let's say uh flip
+card the IMDb or let's say Netflix or
+something like that so here the data set
+if I just read the data
+set the data set looks like this there
+are two data sets which we will March
+one is called movies data set where the
+movie ID the title of the movie and the
+Jers are written here and then the
+ratings data set were basically around
+one lakh ratings of the 1 lakh 5,000
+ratings are there uh user ID movie ID
+rating and time stamp at what time point
+this guy has given the rating so I will
+actually find out the uh so there are
+basically if I'm not wrong uh
+ratings dollar uh user ID if I am trying
+to find out and then find out the unique
+of them so how many unique users are
+there if I'm not wrong there are 668
+unique users yeah so there are 1 to 668
+unique users are there and how many
+movies basically there are
+10,329 movies so that is what I have so
+now based on that I have to find out so
+which movie should be recommended now if
+somebody has already dated a movie then
+he will not see the movie anymore so
+then I have to find out he similar movie
+which he might like and likeness data
+whether he will like or not dislike a
+data uh a movie will come from basically
+the uh the the rating that this guy has
+provided so I will ask for a library
+called recommender lab and GG plot two
+recommender lab whatever we did before
+the item based and user based
+collaborative filtering this guy will do
+it on its own quickly for bigger data it
+helps so recommender L and ggplot 2 is
+two libraries that I'm calling if you
+have not installed it you have to first
+install it and then and how to install
+it you can write install packages and
+then the package name or you can go here
+and install and write the package name
+here and then that will install the
+package so I have installed the package
+beforehand and I am just running this
+thing here so the first thing is
+processing of the data I will break the
+data into joners so for that what I'm
+doing is I am creating a joners column
+so which is a Jor column only the joners
+of the of of my data set and then I'm
+using a library called data. table and
+then in with this Library I am breaking
+the Jor with C there is called string
+split so T spring split will actually
+split the string based of the Jor comma
+one that means J's First Column based on
+this particular sign whenever this sign
+occurs it will just split it and then
+strings as factor is equal to false and
+it will create a data set so Jonas 2
+gets what it does it is actually
+breaking if you check joners if it is
+adventure animation children comedy and
+fantasy so adventure
+animation children comedy children
+comedy and fantasy so that is how it has
+broken and the rest of them are blank so
+we have created and if I just column
+names of geners to if I make it 1 to 10
+now it will be clearly seen that I'm
+actually breaking the joners of each
+column in into separate separate column
+so these are my various geners and if I
+find out the unique of these geners in
+whatever there in this 1, uh 3,00 uh
+10,329 observations of 10 variables you
+will basically get
+668 uh sorry 18 different kinds of Jor
+so these are 18 different kind of Jor
+that is coming up so that is a Jor list
+that I we have and based on this journal
+list I will create a matching so
+whether whether what is the code for
+this particular genner so if if this is
+the first particular movies genre so
+then I will create a matrix in such a
+way such that that Matrix will have
+number of movies is 10,329 so 10,329
+rows and 18 columns 18 columns is each
+of one Jor and the value will be zero if
+that particular movie Falls in that JRE
+and that data will come from this
+particular
+uh Matrix and if it is not in that J
+then zero if it is in that J then one so
+that is what I'm going to create now so
+what I'm doing is that I'm creating see
+there's a matrix of zero with
+10,330 that me first row will be the
+column name and
+18 columns so that is what I'm creating
+the first row General Matrix one the
+first row is basically the journal list
+the column names and then column names
+of joural Matrix is basically the
+journal l so that is what I'm doing here
+so if you check the joural matrix right
+now it is basically all zeros okay and
+then what I'm doing is for I I is equal
+to 1 to in row of joners 2 that means
+10,100 330 and then c equal to 1 to in
+Call of Jon 2 that means 1 to 18 what
+will I do if it is matching then one
+otherwise zero so if I just run this
+thing
+quickly and then drop the First Column
+first row see first row I'm dropping
+here if I just drop the first
+row what do I get in jom Matrix 2 I'm
+getting genetrix 2 like this so the
+first movie is action animation children
+comedy the second m is Adventure
+children and fantasy and so on now this
+part you can do it in different way if
+you have a better algo for that you can
+do it in your way the this part is
+similar so I have to create this this is
+something that I want to know that which
+movie and which gen I'm creating a
+mapping for that now next
+is for C1 to 18 n call of genetrix 2 is
+18 so C is 1 to 18 the genetrix for each
+column I'm changing it to their integer
+values so if I just run this it is doing
+nothing but changing all the values to
+their integer
+values now what will I do I will check a
+create a search for a movie by Jor so
+this is a off topic but this is
+something that helps me in developing
+further so I'm creating a data frame
+called ear which is the mobile movie
+title so years is equal to as data frame
+movie title strings as false so ears
+looks like this so this is the movie
+title uh column basically and then I am
+using Library called data table to what
+to do to substring so I am saying that
+substring right is a function which will
+substring from left to right so this is
+what I'm doing substring function and
+using this subing function from here I
+will only take the ear this 1995 this
+1995 this 1995 I will scrape so you can
+do WR how much from from right side it's
+like the right function if you have used
+Excel it's the right function from the
+right it is the second 2 1 2 3 4 Fifth
+Fifth so it should start from Two end at
+five so from right side that is what I'm
+doing so years is equal to you see that
+1A 4 basically is something that it is
+doing it is
+substracting creating a subset and that
+ear is getting me all these year values
+of this particular thing so again you
+can do it in Excel if you want but I am
+doing it here next is I will create the
+same thing with a movie so I'm creating
+a search Matrix which is binding movies
+data First Column that means movie ID
+next is substring of movies one to so
+the movie name basically only the movie
+name then the ear and then the genre
+Matrix so when
+I put this and then put the whole column
+names this is the search Matrix that I
+get the movie ID the title the year and
+then the
+JRE ID Matrix so this is what I have
+created from this I save this so that I
+can use it for later purpose so this is
+how it looks like basically the search
+Matrix will look
+like movie ID title year and the overall
+genre of the movies so you can create a
+pivot in this particular Matrix or you
+can create you can search like this
+subset search Matrix action is equal to
+one that means it's a movie action and
+year is equal to 1995 what is the title
+of that if I find out so these are the
+movies which are which come out in 1995
+under action movies so if you want
+further more let's say I want action is
+equal to one and comedy is equal to
+1 and 1995 so these are the movies which
+are action and comedy so you can create
+those kind of
+search now what I will do next is I will
+create a binary rating so create a user
+profile is what is my next objective so
+I'm creating binary ratings anything
+four and five is High 3 2 1 is low so
+that is what I'm creating here so binary
+ratings equal to ratings and then for if
+the value is greater than three then put
+it one if it is smaller than three then
+minus one so that is what I'm am just
+trying to do likes means one dislikes
+means minus one so it will runs for some
+time and let's see how much time it runs
+so I in want to inro Binary ratings
+binary ratings is one lakh so it will
+take quite a bit of time to totally find
+out so I will see it is now a
+28,000 and what I'm trying to do here
+basically it will go up to one lakh what
+I'm going to do is that sometimes it
+does not matter if there are multiple
+gaps let's say 1 2 3 4 5 multiple levels
+of ratings creating similarity becomes
+very difficult sometimes so 1 minus one
+is basically are more or less I would
+say dichotomous so if you like one if
+you dislike minus one and why did I take
+greater than equal to 4 four or five
+because often times we have seen that
+the reviews are a little bit positively
+skewed in nowadays so if it is
+positively skewed so 1 2 3 is considered
+to be low and four and five is
+considered to be high and we are
+actually trying to do that we are in
+98,000 uh 1 lakh 5,000 will take okay so
+it is over so I have created a binary
+rating so how does the binary ratings
+look like the binary ratings look like
+this basic thing one or minus one
+nothing else so you can so this code is
+actually bad you could have done a eals
+simple eals would have taken much lesser
+time anyways so then what I do is
+convert this binary dating so what I
+will do is I will convert binting Matrix
+to a correct format so the format is
+like this vanting two which I run and it
+will create a minary ratings 2 which is
+the movie ID and then correspondingly
+there are lots of people 669 variables
+means 669 observations all these NS
+means nobody has giving review for that
+and if they have given some review
+either it is positive or negative one
+means positive minus one means negative
+so that is what I have got so basically
+10,325 movies and 669 users I will got a
+01 Matrix for that so it's a large
+Matrix actually and then so if by chance
+if there is nothing there then if there
+is a na then put a zero there basically
+so I am putting zero for all the values
+where it is any and then remove the
+movie ID column so that means I'm
+getting a
+10,325 observations which is the movies
+668 observations which are the uh users
+and 0 1 and minus one these are the
+three values that are there zero means
+there was no rating one means he liked
+it minus one means he basically disliked
+it so that is a binary rating formula
+that I have created now remove rows that
+are not rated from movies data set so
+there are certain movies which are
+absolutely not rated by anybody so if
+they're not rated by anybody why should
+I use them so we are doing
+that and then movies row that are not
+rated for General Matrix 2 also so any
+movies which has been not rated you have
+to remove that from Jon Matrix 2 also
+that's how I'm creating Jon Matrix 3 so
+J Matrix 2 to 3 the there are four
+movies which were not rated
+10,329
+10,225 so that means there are four
+movies which were not R we remove them
+similarly movies to basically have
+10,325 there are four movies which were
+not traded by anybody we remov them fair
+enough that's how we are reducing the
+data set so the calculation takes less
+time then what calculate the dot product
+of the Jor Matrix and the ratings Matrix
+and obtain the user profile so
+understand what is the Jor Matrix Jor
+Matrix
+is
+10,325 of
+18 Jers whether this movie is belonging
+to this genre and then what is my rating
+Matrix rating Matrix is basically
+10,325 of of various people giving a
+rating now if I want to find out that
+whether this user is fond of Comedy then
+what will I do I have seen that this
+user this 6 68 from this binary Matrix
+this one if I just click on this
+one let's say user number one let it
+come and then I will say let's say user
+number one whether he so user one number
+one if you say that 10 ,325 or let's use
+the number two because the data data is
+showing here he has seen this movie he
+has not liked this movie he has not
+liked this movie and if you come down
+further he has liked this movie so some
+movies user number two liked some movies
+user number two didn't like and then all
+these movies like movie number 14 if I
+go to Jor Matrix I know that movie
+number 14 is basically a movie number 14
+14 basically is a drama movie which he
+liked and then it's also it's only a
+drama probably then let's say this one
+which he didn't like which one was that
+that was movie number three or movie
+number five he didn't like so in the J
+Matrix I know movie number three is
+basically a comedy movie number five is
+also a
+comedy and movie number three is nothing
+else probably romance also movie number
+five is not Romance so mov number three
+and five both are comedy which the user
+number two didn't like so from this
+information I can find out what is the
+his net liking the overall liking of a
+genre how will I do that which movies he
+has seen which gen it is from there I
+will find out how much is rated for them
+plus one or minus one so that is what
+I'm going to do here in the next set of
+calculations so I am creating a result
+which is 18 comma 668 by 18 that means
+18 rows 668 columns each column is one
+consumer or one user and I am seeing
+that whether he has so it's basically a
+sum of ones and minus ones whether he
+has seen a movie in a particular J if
+you like one if you dislike minus one if
+the net sum is positive then overall he
+is liking if the net sum is negative
+then overall is disliking that genre so
+that is what I am populating here
+quickly so result yeah forgot I got this
+result column so now if I just see this
+Matrix carefully what I get is user
+number
+two don't user user number one likes the
+first Jer most 28 then sixth Jer the
+eighth
+Jor and probably 16th Jer these are the
+J that user number one likes user number
+two probably this one sec second Jer
+ninth Jer now if by chance see there are
+two guys who are this is number one is a
+movie buff he like he watches more movie
+so the one who which one he dislikes
+like say nine is still much higher than
+the most
+liked one for the second user which is
+nine here so he is nine and this nine
+has two different meaning for the user
+to this nine means that he like likes
+the eighth genor most but he does not
+watch movie much on the other hand this
+line means that he watches movie very
+much nine rating is actually in
+comparison to 28 27 27 they are very
+very small so it is not his favorite Jor
+though the overall rating is nine so how
+to check that situation I have to
+normalize that so I am doing that first
+of all convert the okay so I'm
+converting them to zero and one if it is
+smaller than zero zero if it is greater
+than zero
+one now I'm creating the data set which
+will be used by this recommended engine
+the recommended lab library to create
+the recommendation engine so what I will
+do is I will create a rating mat the
+library called
+reshape and rating mat is getting
+created nting Matrix is a large Matrix
+which looks like this let me just put it
+up here which is nothing but a reshaped
+version of of the data set that we have
+created till
+now let it come so if you check it
+carefully it is saying user ID to movie
+ID and the value is rating user ID movie
+ID and the value is rating that is what
+is getting uh plotted here and the
+rating Matrix all these ones are
+basically the user IDs in x-axis and y-
+axis is movie movie IDs okay so it is
+taking a little bit higher
+time uh okay so the view is not coming
+properly I will not focus on that and
+then the method is usbf see similarity
+calculation method of cosine similarity
+that is what we are doing nearest
+neighbors remember there we took five
+neighbors here we are taking up to 30
+neighbors the library is recommended lab
+the rating Matrix is we are converting
+it to a recommended lab sparse Matrix so
+these are B basically spe specific to
+this particular Library you have to use
+this you have no choice and then the
+similarity basically similarity of the
+users is similarity rating m 1 12 4
+method is cosine which is user so I'm
+doing a user to user similarity Matrix
+and if I try to find out the similarity
+score for the first four guys this is
+how it looks like so you have taken
+first four you can take the whole 1 to
+668 it will give 1 to 668 I have taken
+the first four for the Simplicity of
+calculation and this is what I am
+getting the image the similarity Matrix
+so the yellowish it is the better uh
+that is the image that we are getting so
+this one is not coming as to be good we
+have to check the red colors again once
+more then I can also find out the
+computer similarity between the first
+four movies so I can do it for the movie
+by movie similarity also so for the
+first four movie if I try to find out
+the similarity this is the similarity
+see 9.95 .91 so the first four movies
+are very similar probably with each
+other now explore the value for Ratings
+so this is where I am actually trying to
+find out the the the ratings the value
+of ratings so Vector ratings is equal to
+as Vector rating mat dollar data uh
+sorry at theate data so this is a
+different format for sparse Matrix and
+unique of vector ratings these are the
+various vector ratings that you got 5 4
+3 4.5 1.2 and so on and I'm creating a
+table for
+that and it will just show me what is
+the tabular ratings so Vector ratings is
+this are the what how many Vector
+ratings that you have got is something
+that has been listed here now Vector
+ratings is not equal to zero I will only
+take why it is not equal to Z because
+zeros are n if you remember so I am
+taking that and making them
+factored and then if I am plotting them
+by chance it is basically a histogram
+plot that how many different kind of
+ratings that I am getting here then if I
+explore the viewing Behavior with the
+similar way I will get I will I will not
+spend time on this you will just check
+it I get the viewing behavior of the top
+five movies also so these are the top
+five movies viewing behavior and then if
+I visualize the Matrix
+uh I should visualize this one the heat
+map so the heat map of the first rows
+and columns so this is the user rows and
+these are item columns the darker it is
+the more is his preference towards that
+based on
+the data set that we have got now what I
+will do is I will that rating mat if you
+remember the rating mat this is where I
+I'm coming back once more the rating Mac
+data set uh this is actually the one
+that I will use in my uh
+in my ucbf the recommended lab uh
+Library so I am normalizing it
+first and after normalization this is
+the values that you are getting the item
+columns and the user rows and all these
+ones are basically how the heat map how
+is the similarity level 2 to minus two
+various items and various R how close it
+is how is the chance of seeing this
+particular thing and then I use UCB ubcf
+ubcf means user based collaborative
+filtering and nearest number is equal to
+30 cosine is equal to method isal to
+cosine you can change this cosine to
+correlation and Etc so that is how you
+get the model and you find out the
+details of the data so the more details
+of the data says that there are 668 and
+10,35 rating Matrix of class real rating
+Matrix with this many datings has been
+used and these have normalized using
+Center of rows now if I want to find out
+the recommendation the top 10
+recommendation so for the first person
+I'm taking rating ma one if we change
+this to two or 1 to 10 you will get the
+recommendations for all the 10 guys so
+recommendations for 10 it is the top 10
+list for one user is something that is
+been saved here in recom so if you check
+the recom basically the items and the
+ratings and the item levels have been
+written here so the next part
+is basically if you want to see the
+recom this is the recom list so recom
+uncore list is basically the first
+person the ID of the various movies and
+obtain the recommendations based on this
+recom link if I just try to find out the
+names then recom
+result will give me the names of the
+movies for the fast guy so that is how
+Bas on ubcf you can check the code
+properly uh we are doing it now you have
+to evaluate and if I'm evaluate with n
+isal to one is equal to three see one
+nearest neigh third three nearest neigh
+let's say five uh these are the three
+things that we are checking let's say 3
+5 10 and 20 5 10 20 these are the three
+guys I will check then how will I run it
+I will just run it like
+this so good rating is equal to five bad
+rating so run
+this the first raing is taking five
+nearest neighbor then it will take 10
+nearest neighbor and then it will take
+20 nearest neighbor and what is the
+evaluation score and Etc is something
+that we will see right
+now so okay so if I check the eval eval
+results
+you will get it here so this is the eval
+results for 5 10 and 20 corresponding
+true positive two negative rates and Etc
+are giving here so the reference is this
+particular link you can get a better
+discussion about about the about this
+particular thing in this link I have
+taken the code from that link and
+probably the uh data set has been was
+publicly available and this is how we
+create the recommendation Engine with
+rating data set with bigger data set in
+the next video I will show you how to
+create a recommendation engine with a
+smaller data set which can still be
+handleable thank you very much I will
+see you in the next video

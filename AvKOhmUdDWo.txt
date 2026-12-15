@@ -1,0 +1,309 @@
+[Music]
+[Music]
+hello everybody Welcome to uh marketing
+analytics course this is Dr shag from V
+Kapur who is taking this course we are
+in week five and we are discussing about
+pricing and in this particular video in
+details we'll talk about uh price based
+segmentation we also call uh it as price
+discrimination sometimes and we'll see
+how that is applied in multiple
+situations so price discrimination is
+something which is in economics 101 you
+have probably studied and there is first
+order and second order price
+discrimination which is heavily used in
+the market uh heavily used by let's say
+uh airplanes where for the same uh seat
+uh in the airplane you you get charged
+at different time different money for
+example if you pay if you if you book it
+early you have to pay less if you book
+close to the travel date you have to pay
+more that is one type of price price
+discrimination another type of price
+discrimination is for uh for different
+for the same type of people coming in
+the same at the same time period you
+give them okay some better services at a
+better price and some lower services at
+lower price like business class and
+economic class so business class and
+economic class people coming at the same
+time period both are buying let's say
+two year two months earlier than than
+the travel date will pay different
+because the facilities giving is
+different that is also one type of uh
+price discrimination so we will talk
+about uh price discrimination in this
+particular uh in this particular uh the
+Excel file and let's say what we do is
+we actually as I told for a long period
+of time I told that there is something
+called willingness to pay that you have
+to find out when you are dealing with
+price now willingness to pay is found
+out how uh in the if you remember in
+your conjure analysis case we told that
+we we show people options and ask them
+that how much you are willing to pay in
+monetary term they actually give that
+and now you cannot ask every customer in
+your whole um whole market so you
+actually ask around 2% of the market uh
+you do stratified sampling sometimes
+stratified sampling means you actually
+break the whole population into certain
+uh demographic profiles and from each
+profile based on the proportion of the
+overall population you actually create
+the similar proportion in your sample
+and based on that you would collect the
+data so that is part of marketing
+research uh if you have done marketing
+research course you will know uh how
+this is done which I will not focus on
+in this particular class but let's say
+from a marketing research uh background
+or whatever you got certain data which
+looks like this that there are 10
+customers and these are the willingness
+to pay expressed by these 10 customers
+which is written here now now what I do
+I want to know that but what price how
+much demand I will get so I put this
+prices here and then the demand is
+nothing but this formula so count if
+count if in what in E5 to e14 so it will
+count within this particular column E5
+to e14 and what will it count it will
+count if that particular value is
+greater than equal to E18 that means 320
+so whatever values are higher than
+320 that value will be counted so how
+many values are higher than 320 higher
+than equal to so the first value is this
+one is yes this one is yes this one is
+also yes and then probably this one is
+also yes so four and the last one five
+so that's why the value here coming up
+to be five so when the price is 320 the
+demand is five and so on it has been
+done for all of the other cases now this
+is the price this is the demand with
+that I plot I have plotted this
+particular curve and I have plot Ed in
+the in the in the basic pricing uh
+introduction to pricing or basic pricing
+slide we told how to find out a trend
+line so we found the trend line and the
+formula
+is 563 - .37 into X so basically the the
+formula is price equal to uh this one is
+uh sorry this one is which one is price
+this is price this is demand so price is
+equal to 5050 - 37 into demand so this
+is wrong actually this is demand so p is
+equal to 563 - 50q then what is q q is
+basically 563 minus P by 50 so that is
+the formula and I can actually ignore
+this by 50 so if I if I take the in 50s
+this is the formula so let's say this is
+a easier formula to remember so I will
+go ahead with this one so this is my
+demand card so now I have found out my
+demand card and I will show you how
+price discrimination works so similar to
+my
+previous uh Excel files I will do
+something which is
+uh uh which is
+basically wait a
+minute basically single price uh
+optimization and then I will do it for
+multiple segmented prices so let's say
+if this is the price then how much is
+the demand it is 563 minus this price
+this is my demand and how much is the
+revenue this is demand into price this
+is my revenue and I will try to maximize
+this in my data tab maximize G1 by
+changing G8 where G8 is positive that
+means G8 the lowest value G8 can take is
+zero so I will use G nonlinear and I got
+this value and remember this values this
+is
+$79,000 or something which if you have
+only one single price monopolistic
+situation you will get this but in real
+life situation there are multiple prices
+for multiple group of people and that is
+what the segmentation is here I'm doing
+segmentation based on price so let's say
+there if I can find out there are
+certain people who are when let's say
+when it's high demand and low demand
+there are two time periods and I have to
+keep this thing for high demand and low
+demand there are two time periods for in
+when it is high demand I will charge
+more when there is low demand I will
+charge lowest as simple as that so here
+what do do I'm saying that there are two
+price 300 and 200 these are my starting
+values and when the price is $300 how
+many people are buying the number of
+people who are buying is 563 minus F10
+F10 is the high price and when the low
+when I price it low see first what will
+I do first I will I will actually sell
+all the products whoever is trying to
+buy it at a high price I will sell them
+off whatever is remaining I will sell it
+in a lower prices so this happens
+probably for uh uh for all those cases
+where where you have certain number of
+seats and seats you can book the seats
+the demand is high and the supply is low
+in such kind of situation this applies
+that you actually sell at a higher price
+early and then for late Commerce F the
+high price high demand is taken care of
+for the lagard for the late commers you
+charge lower
+prices so so here also let's say this
+263 and then lower price is 563 minus
+f11 minus F12 so 563 minus f11 is the
+demand when the price is low but of of
+that particular demand F12 number of
+people that means 263 number of people
+have already bought at a higher price so
+that's why the one that is left is only
+100 so 563 minus 200 comes to be 3 63
+this part this is the demand when the
+price is
+low but there are people who are willing
+to pay more than that more than $200
+they have already bought at a higher
+price how many those people F12 number
+of those people who have already bought
+at a higher price so these people will
+not buy once more so this is the 560 f11
+minus F12 is the demand at a lower price
+that you get then what is high Revenue
+high price into high demand what is low
+Revenue low price into low demand and
+what is the total revenue this plus this
+now your catch is that how I will price
+in a such a way such that I accumulate
+maximum amount of money at the high
+Revenue but still I get good amount of
+money in the low Revenue so together I
+will do a balance so all customers who
+are greater than is equal to high who
+are high demand charge them high then
+whoever is left charge them low for
+example
+to give an example let's say sometimes
+we have uh op we have
+certain VAR various institutes have
+certain kind of programs now in certain
+kind of programs we first what we do is
+we those for those kind of programs the
+seats are limited let's say there are 50
+seats or in this one there is no
+capacity limit but initially we charge
+it high and then we give discounts for
+to to fill up the last of the seats so
+that is something that also happens here
+so now if given this situation if I try
+to solve it what I'm doing here I'm
+doing maximize F16 by changing F10 and
+f11 and F10 and f11 is this the high
+price and low price these are the two
+values which are variables all other
+values are dependent on this and you
+have to do a unconstant variable non-
+negative and I try to solve this and it
+quickly solves and gives me this is the
+price now check one easy check is that
+the revenue is higher than this it is
+almost I would say 50 out of 70 that
+means almost 70% higher than the
+previous one so which is a big jump the
+moment I get this now often times there
+are capacity constraints as well so you
+do not know uh you might have a number
+of seats which are limited let's say
+let's say airplane where the number of
+seats are limited so let's say if you
+have capacity constant so everything
+remains same whatever I did there
+remains same so this is like this and
+etc etc but I added up a total buying so
+I will just copy here let's say 300 and
+200 and okay so not 300 and 200 let's
+say 350 and
+250 I would say 300 okay now this value
+is 263 lower than the capacity what is
+this value this value is actually high
+demand plus low demand that one extra
+variable which has been taken high
+demand plus loow of demand which is your
+total buying currently and your capacity
+is 300 so you have to make sure that
+whatever pricing you do your demand does
+not shoot off above the capacity you
+have to make sure that it remains within
+the capacity so you do the pricing in
+such a way such that people who are in
+high demand will actually pay high
+people who are in low demand will
+actually pay low but the capacity is
+something like this so capacity constant
+is taken care of so I will go to solver
+the same thing whatever we did here the
+extra thing that is given here is that
+F16 is smaller than equal to h16 so that
+means this particular value 263 is
+smaller than is equal to 300 and then I
+try to solve and I get 101 40 it is
+still higher than the fast single price
+now I have a small question at this
+point can you tell me that why this
+particular value which is
+$100,000
+$111,000 is lower than $15,000 here so
+here I am getting
+$15,000 here I am getting $11,000 why
+this is smaller can you tell
+me this is smaller because there is
+capacity constant that means when this
+guy is doing optimization he has already
+considered this situation but if I just
+put this 43 and
+263 this value will be so in this case
+if you check the high demand and low
+demand this value is higher than the
+capacity which was not there so 375 the
+capacity is 300 so that capacity
+constant is not there in this particular
+case and that's why the revenue that is
+getting generated is higher than
+expected Revenue when there is capacity
+constraint similar things are applicable
+for for allocation of your uh of your uh
+resources for high demand people and low
+demand people for for as I told
+airplanes for for seats in a movie Halls
+how many seats will be of 500 rupees how
+many will be 1,000 rupees one will be of
+200 rupees gold silver uh probably uh
+Platinum something like that so all of
+these things come into this picture by
+focusing on the demand so thank you very
+much I will meet you in the in the next
+video with some other problems of
+pricing thank you

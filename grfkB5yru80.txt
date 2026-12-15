@@ -1,0 +1,645 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr Shak Chi
+from vinod Gupta School of Management I
+Kapur who will be taking this course for
+you we are in module three now and we
+are discussing segmentation targeting
+and positioning so in the last uh video
+we have discussed at length about what
+is segmentation how to do it what is
+targeting and what are the utility of
+targeting and how to position your
+product when you target a market so here
+in this presentation we will go ahead
+from whatever we have done in the last
+class so first things that we will
+discuss about the steps of segmentation
+targeting and positioning and these are
+the five steps that are there uh
+Behavior of consumer uh and we do it
+through factor analysis that is the
+first step and then we do some so and
+the factor analysis will have this kind
+of uh methods uh sorry uh this this is
+the second step this is cluster analysis
+step so first we do factor analysis and
+then what why we do factor analysis
+because there are lots of behavior that
+are involved and sometimes those
+Behavior Uh has to be clapped together
+so that some similar kind of behavior
+comes up and the second step is cluster
+analysis where based on the behavior of
+the customers we try to find out which
+customers have similar kind of behavior
+and which customers do not have similar
+kind of behavior and some of the classic
+methods that we apply to see that which
+kind of customers are climbing close to
+each other and which type of customers
+are coming away from each other we used
+these are the some of the methods like
+hierarchical clustering wordss is one of
+the uh part of hierarchical clustering
+method and then there is another
+algorith called kmin algorithm and there
+are model based algorithms as well so
+second step is so first step is to
+combine the behaviors to find out
+certain Behavior which is for example
+let's say price sensitivity price
+sensitivity is a Behavior now or or
+probably sometimes the attitude of the
+customer towards the price now that can
+be re seen as the behavior you cannot
+actually ask all the customers what is
+their price sensitivity but you can
+capture that okay this is a customer who
+only buys during the sales season or he
+buys only when there is a particular uh
+some amount of offs or going on or he
+always uses coupon he cuts down coupon
+from from newspapers and probably
+certain kind of coupon codes from
+different sources and he spends time on
+that finding out the sources of coupons
+and Etc and then he makes the purchase
+or he is not very happy to give uh let's
+say delivery charges in a in a
+e-commerce setup he actually looks look
+for options how to uh get away with the
+delivery charges now all of these
+Behavior sometimes are related to a
+similar pattern of that particular
+consumer or similar attitude of that
+particular consumer which is expressed
+in their behavior which is let's say
+price sensitivity in the other case
+there can be let's say brand awareness
+so a guy who only purchases Major Brands
+and who search for those brands or who
+generally even when the sales promotion
+of a non-branded product is going on or
+some other brand is going on he will be
+loyal to that particular brand so all of
+these things might come together as some
+single Behavior as well so there can be
+so many behaviors a consumer makes so
+many behaviors in the in a retail store
+or in e-commerce setup or different
+places so we have to do first factor
+analysis and we will discuss about that
+in a different uh part of the course how
+to combine them and create certain uh
+certain meaning meaningful
+characteristics of the customer now
+after we found out meaningful
+characteristics of those customer we
+trying to Club those customers based on
+whether the meaningful characteristics
+are matching with each other or not or
+if they match with each other if
+customer a and customer B have similar
+meaningful C characteristics then they
+will be close to each other and they
+will be kept in the same bucket and if
+this one one set of customers one bucket
+of customers are very aware from another
+bucket of customers
+then that is a good segmentation that
+that is something that we try to achieve
+and the methods are Hier clustering
+wordss method K means and the other
+methods also and a combination of them
+so once you have created now still now
+you remember that we have not talked
+about demographics we have created all
+these clusters based on similar
+characteristics which is behaviorial
+characteristics so we are not talking
+about demographics now but you have to
+once you created two segments three
+segments you have to name them you have
+to name what that segment is so let's
+say I found out there are certain people
+who are let's say price aware or price
+consors and then there are certain
+people who are like some other kind of
+behavior comes up now who are they what
+is this person if if he comes if a new
+customer comes in in my retail store how
+will I identify that whether this guy is
+segment a or segment b or segment C so
+for that we have to name the segments so
+for that we use something called Define
+in the segments that is the third step
+defining the segments which is the third
+step and then rather than defining we
+actually try to find out how I can
+predict the segments and generally we
+use methods such as uh let's say we use
+methods such as LDA linear discriminant
+analysis and there is a method called
+multinomial regression so at this moment
+if you are with me we will be discussing
+various methods but you can go go pause
+the video and probably search and I will
+share certain links also you will be
+finding it in the in the the description
+uh or or additional materials where
+certain uh links will be given where you
+can read about what factor analysis in
+general is what uh uh linear
+discriminant analysis in general is or
+what multinomial regression is so these
+are the kinds of topics which will be
+covered in a which should be covered in
+a business analytics kind of course so
+I'm not govering the Integrity of the
+topics what these things are what is the
+algorithm what are the findings and Etc
+but the part that we will be needing in
+our uh analysis we will cover that so
+now given
+that uh given that what we'll do LDA and
+multinomial regression is nothing but
+trying to predict the segment of a
+customer based on certain demographics
+so this is the first part where
+demographics comes in when you are
+trying to Target when you are trying to
+create a profile create a name create a
+identity of a particular segment you are
+creating a human being's uh how the
+human being will look like that is when
+you are trying to create a segment and
+that is where the demographics comes in
+so what you do you use age gender uh
+income probably domicile and various
+other places various other things as
+your X variable as your IND dependent
+variable and Y variable is a
+categorical variable which is like it
+can be two category segment a and
+segment B for that you can directly use
+uh logistic
+regression binomial logistic regression
+if there are more number of segments
+segment a b c d we use something called
+multinomial Regis regation multinomial
+means there are multiple names binomial
+mean there are two names so we use
+multinomial logistic regation and and uh
+we can also use linear discriminant
+analysis which is uh another method uh
+which by which we can probably predict
+that whether a customer will be in
+segment a and segment b or segment C
+based on the demographic factors now
+based on that I will create my product
+features and Etc and I will Target
+certain Market rather than targeting the
+all the customers so this is something
+that is important so here in the today's
+class what we'll do is we'll not do the
+factor analysis but let's say we will
+have some data points and based on that
+we will create segments and using those
+segments we will also try to Target
+those segments using the uh multinomial
+regression method so I will also give
+certain uh inputs or certain information
+about how to on the same data set how to
+use LDA uh linear discriminant analysis
+and what is the meaning of that in a
+different uh class so today we'll talk
+about customer segmentation so the five
+these are the three steps that I talked
+about uh the the four steps hierarchical
+clustering one of them is vs method and
+Kine and model based so we'll majorly
+focus on the first three uh hierarchical
+vs method and
+Kine so hierarchical clustering looks
+like this so let's say you have five
+people a b c d e and you start from
+below so the at the at the bottom if you
+see that a b c d e every body e are uh a
+b c d e are all separate so all the five
+people are in five separate segments
+then what is my job my job is join them
+to create to reduce the number of
+segments and to join them to put them in
+a same segment so I find out let's say A
+and B are very close so I join a and b
+and in step two I have four segments
+instead of five AB gets joined and CDE e
+now for forther analysis I have to find
+the distance of CDE e with the joint AB
+as a segment rather than a individually
+or B
+individually okay so next I see probably
+CD are the guys who should be joined so
+I join CD in the third step I have three
+segments and then again I join CD and E
+and then I join AB BC D so I slowly go
+on joining so if I keep on joining the
+maximum possible number of segments is
+all five where each of segment consist
+only one customer so all five has only
+one customer each so that is the maximum
+possible number of segments what is the
+minimum possible number of
+segments yes everybody is in the same
+segment so there is only one segment
+available so you can do many thing you
+can either start from the bottom and go
+to the top that we call as agglomerative
+clustering and I can also do the
+opposite one I can start from the top
+and go to the bottom which we call as
+divisive clustering both of them is Hier
+hierarchical clustering because they are
+creating an hierarchy of that and how to
+do that so there are several methods of
+finding out the distance between two
+groups or two people and Etc so let's
+say a b uh CDE e f g I have uh in this
+case seven customers and I have created
+two major variable which is brand
+awareness and price sensitivity and
+these are the scores given for brand
+awareness and price sensitivity so what
+happens is that I find try to find out
+ukian distance between person a and
+person B so what is an ukian distance so
+the ukian distance formula will
+be let's say if a has five brand
+awareness and price sensitivity has 5
+and 7 and for B it is let's say three
+and four so the distance between A and B
+is 5 -
+3² + 7 - 4
+S and then square root of that that is
+an ukian distance so we can try to find
+out an ukian distance so what is the
+ukan distances formula the ukan
+distances formula is is something like
+this so the formula is like this that if
+a
+has X1 X2 up to XK number of
+characteristics so person one rather
+than a and person two
+has so X11
+x21 xk1 number of characteristics and
+person two has X12 x22 X K2 number of
+characteristics then what is the person
+I I person has X1 I X2 i x Ki number of
+characteristics so let's say there are
+two persons I and J the distance between
+I and J is
+basically
+XM
+I - x
+MJ square of
+that now M varies
+from
+1 to
+K and then I take
+a square root so that can be the formula
+of the ukian distance so each of the two
+same characteristics you take it up
+there's a brand awareness of a brand
+awareness of B you take it up find out
+the distance Square it up then again you
+find out price sensitivity a c it's of a
+and it's of B you do a substraction and
+square it up and then let's say
+something else let's say brand uh
+loyalty of a loyalty of
+B substract it and square it up and then
+you join them add them up and take as
+square root so that is how ukian
+distance is calculated so once we
+calculate the ukian distance
+we can we can calculate actually 7 C2
+number of ukian distance so each of the
+guys will have a ukian distance with
+each of the people so that is there and
+then what we do is see the diagonal
+elements are all zero and it is only a
+triangular Matrix that means nothing
+above the top why because whatever is
+above the top above the diagonal is
+actually same to whatever is below the
+diagonal so if the distance between A
+and B is three the distance between b
+and a is also three so that's why we
+only focus on any one part of the whole
+Matrix now you will see which two guys
+are of least distance in this
+particular uh in in in this particular
+dist in the in the in the Matrix that
+you can see here but which one has the
+least distance so you can see that the
+least distance is coming up for c and e
+and for B and C so C is the person who
+has the least distance with both B and E
+so if that is the case then what will
+you do so if that is the case then you
+can either join B and C or can join c
+and e so any two guys you can join so I
+randomly started I started with joining
+B and C now BC becomes one single
+segment now there are different ways to
+find out how I can find out the distance
+from B and C to a b and c to D B and C
+to e and so on so which one so that by
+so that is how the single linkage
+complete linkage average linkage and
+Cent linkage are different so uh you
+either find out the average of this two
+and then find out the distance of that
+from each of the observations so you
+find out the center Tri or sometimes you
+find out the uh complete linkage so you
+take each of them's distance from so
+let's say BC is your segment and in
+complete linkage you might find out B's
+distance of with everybody C's distance
+with everybody and then take an average
+of that so there are different ways of
+calculating the distance the easiest way
+of calculating the distance is actually
+taking the mean so I would suggest that
+if that is the case if there you have
+two guys let's say B and C got joined so
+B is let's say let's say 3A 2 and this
+guy is 1A 5 then BC when they go join
+the corresponding value becomes 2 which
+is the mean of 3A 1 comma 5 2 + 2 7 by 2
+3.5 so you take this the M value the
+average value of the two guys and then
+you go ahead and try to find out the
+distances so you find out the distance
+and
+then the next distance which one is
+lowest the lowest is BC with
+e so here I think they have not taken
+the average you have they have taken the
+single linkage which is the lowest
+distance so BC and E so BC and E is
+still
+1.414 so then if I join them it becomes
+a so right now you have how many five
+segments now I have five segments I can
+still join which one I will join the
+lowest distance is a and d so I join a
+and d now which one will I join I will
+join okay I will join either ad with f
+or ad with BC so let's say join ad with
+BC because the size of the segment goes
+up by doing that and then what will I
+join I will join ad a c uh ABCDE e with
+f so AB bcde e f i join so I can keep on
+joining and the last one will be
+everybody will be in the same segment
+now this does not make any sense I if I
+keep everybody in separate segments it
+does not make any sense because I cannot
+create products for each of the people
+individually and if I join them
+everybody in One segment that also
+doesn't make sense because as we
+discussed that not everybody likes larm
+milk larm uh tea some Wes likes hot tea
+some likes some people will like uh C Cy
+and you have to find out which one will
+you Target you cannot actually create a
+lty so putting all of them in one
+segment doesn't matter so then there has
+to be a point when I will stop so should
+I stop at four segments three segments
+two segments why will I stop that is
+something that is important so to do
+that what we do is we plot so we see
+that when we started with from six
+clusters from 7 to six we jumped so
+initially everybody was in separate
+clusters or segment so when we uh when
+we jump from 7 to six the distance
+covered was
+1.414 and then when we jump from 6 to 5
+we again distance covered was 1.414 the
+lowest distance was
+1.414 and then when we covered from five
+5 to four the lowest distance the
+distance covered was two from 4 to 3 it
+was 2.2 36 and from 3 to 2 it was also
+2. 236 so if I not that generally what
+we find is a kink a kink what is a kink
+means it's it's a it's a elbow like
+situation what is this elbow like
+situation not always you will get such
+good-looking elbow like situation what
+is situation that means that before that
+if you actually uh further increase the
+number of segments you do not get much
+information but before that the
+information extra information that you
+are getting is much higher so this you
+can assume as a measurement of
+information that you get and this is
+where the the the elbow suggest that
+after that further breaking doesn't
+matter doesn't make any sense so in this
+case we have found five as our classic
+segment so we can actually choice this
+one a d f and g are in separate segments
+and b c e are in same segment so that is
+how you do now this is called
+hierarchical method here we have taken
+ukian distance as our measurement
+W's method is agative clustering so that
+means it is a hierarchical method and
+does not consider distance Matrix it
+does not consider distance Matrix not
+applicable for uh sorry it's mostly
+applicable for quantitative variables
+and gives almost equal size clusters if
+there is no outlier so this is some of
+the characteristics of WS method which
+is a special type of
+uh High clustering so here they actually
+measure the AR Square so how much is the
+instead of distance they measure the r
+squ and it say that which one I will
+join that will actually improve the R
+square and what is R square R square is
+similar to what we measure in case of
+regression if you remember the multiple
+R squ is similar so if you see that the
+first one the ESS is the error that is
+still left so x i j k what is that thing
+that thing is that so so for all the
+group so for all
+people who are in i group so I group so
+all for all the people I find out the
+mean of that group and then divide it
+from that particular group's individual
+observations and then add them up so
+that is one one part which is the still
+error that is left and TSS is when I had
+no segment when I'm all only one segment
+everybody was put in one segment what
+was the the situation so that why that
+is TSS and r² just nothing but it
+actually tries to find out whom I will
+put in which segment such that this r
+squ maximizes that means TSS minus esss
+by TSS maximizes so it is similar to so
+TSS minus TSS is what which is the part
+of the variance that has been explained
+TSS is when there was no model what was
+the error left esss was when there is
+some kind IDE of clustering what is the
+method error left now that means TSS
+minus esss is what the the numerator of
+this R square is what the percentage or
+the amount of variance not percentage
+the amount of variance that has been
+explained by these clusters so if I want
+to see in percentage form that by TSS
+gives me the percentage of the variance
+that has been explained by these
+clusters and as our Square goes High We
+join people so we find try to find out
+whom to join such that the rcare
+improves so that is something that is
+also a agglomerative clustering that
+means you start from all of them at
+separate segment and then you try to
+keep on joining and here we measure we
+actually plot this within sum of square
+as the uh as as the measurement when we
+are measuring this so we also plot a
+scre plot we call it a scre plot here so
+we also plot something like this but the
+instead of distance covered we measur
+the within sum of
+square that is whats
+method and the third method that is very
+easy probably is something called K
+means method so K means method so once
+you have decid it through wordss method
+or hierarch or hierarchical clustering
+method that how much will be the how
+many segments you want and Etc you try
+to do something like let's say you
+decided that I want to have three
+segments now you will try to use cines
+to give a better application sometimes
+kin work better than the hierarchical
+classing methods to find out that who
+will fall in which segment whether the
+segment is stable enough or not so what
+they will do is let's say I have two
+observations here also so in a
+two-dimensional plane you plot the
+points so that for example let's say if
+you
+remember a was 3 3A 7 so brand awareness
+and price sensitivity 3 comma 7 so what
+we did here is a here you see a is this
+is zero so 1 2 3 and then this is 7 so 3
+comma 7 is a similarly for every point I
+position them in the in the in in this
+XY uh plane if it is a
+multidimensional observation if there
+was let's say instead of price awareness
+I had uh uh I had uh some other
+variables so the next method we'll talk
+about is hierarchical clustering method
+so
+sometimes uh in comparison to wordss
+method or in comparison to the uh sorry
+High clustering method and wordss Method
+sometimes the cin method works better so
+the next topic is cin method what
+happens let's say through words method
+and hierarchical clustering method you
+decided that we should have through the
+scrip plot we decided that we should
+have two segments or three segments so
+what we do is then we put the individual
+values like let's say here we had a b c
+d e f g there were seven observations
+and a was 3 comma 7 if you check a was
+brand awareness three and I think price
+sensitivity is seven so you plot a here
+you plot in xaxis you have plotted a as
+uh brand awareness in the x-axis and in
+the y axis this it is price sensitivity
+if there were more number of variables
+then you create a multi-dimensional
+space right you one axis is brand
+awareness another axis is something else
+so sometimes we cannot visualize a
+multi-dimensional space for Simplicity
+that's why I have used a two-dimensional
+plane but in the multidimensional space
+what you do is you actually put this
+points and then you close your eye and
+randomly put two points in the plane and
+see that how this two points because you
+have two means K means that means two
+clusters will have two means if you have
+more clusters then more number of means
+and how many clusters will come from the
+wordss method or the hierarchical
+clustering method so you find out okay I
+will have three or four clusters and you
+put those means and whoever he has
+lesser ukan distance from the cluster
+mean you just put that in that
+particular segment so that is the first
+job so what we do I have uh position CC1
+and cc2 two means and okay so a b and c
+were close to CC1 then cc2 so I put them
+in cluster one and the rest DFG are
+close to cc2 then CC1 so I put them in
+cluster two but who says that this is
+something that then we have to check
+that how much these clusters are stable
+so I shift CC1 and cc2 a little bit
+Delta X in each of the uh each of the
+lines I would say each of each of my
+uh Dimensions so I shift shift CC1 cc2
+to new position CC1 Dash and cc2 dash
+and now I see that with the number of
+segments and the and the I would say
+where the segment fals are same or not
+and I see that all of a sudden this e
+guy has come to CC1 instead of
+cc2 so that is something that is that is
+something that I generally keep on
+repeating and I I check that why it will
+become
+stable the place where it becomes stable
+that is my final segmentation method so
+if I keep on doing that keep on doing
+that at some point of time I will reach
+stability and that will be my segments
+now a segment will be a good
+segment only when it is stable over all
+these three methods that we have
+discussed with so we will continue on
+this particular video in the next uh
+part where we'll do the coding with the
+data set and we'll use these three
+methods of clustering and then we will
+try to see that how targeting can be
+done thank you very much I will see you
+in the next video

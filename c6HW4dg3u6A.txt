@@ -1,0 +1,568 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag CH from
+vti kakur we are in week 10 and session
+two and we were discussing text mining
+natural language processing and
+basically tokenization
+so as I told in the last video in the
+last slide for the last video that
+tokenization severely limits the context
+so that is true what is tokenization
+that means that I first from the text
+Data if you see here from the text data
+we convert the text to token
+sets but before doing that I I I I
+actually remove various kinds of stop
+bars the punctuations and then after
+removing all of these and probably
+sometimes staming also and after
+removing all of these things we convert
+each unique word to a particular token
+and now what we do we can find out which
+token is most frequent which token is
+least frequent and so on now tokens has
+a term called time frequency and
+inverted document frequency which tells
+me that which which token which word is
+more important let's just assume that I
+am analyzing customer reviews on
+hotels can you tell me when I am
+analyzing customer reviews of hotels and
+there are let's say 10,000 reviews each
+row is one review I have a excel's file
+review one review two review three
+review four that is a serial number then
+the text of the reviews are there and
+with those text of the reviews I remove
+the stop word remove this that etc
+etc after that can you tell me that
+which word in a in a in a review of
+hotels will be most frequent which word
+will be most
+used just think about
+it so that if you do that if you
+sometime do that and we'll do that later
+probably the word which will be most
+frequent is Hotel
+the hotel h o t l Hotel this word
+because we are ring hotels so everybody
+will say that this hotel is good this
+hotel is this this is that so the word
+Hotel will be the most common one the
+question is that whether this word is
+Meaningful enough or not how I can say
+that some word is Meaningful in creating
+information and some word is not
+meaningful in creating information so
+that is what this TF IDF context comes
+in just think about TF IDF so if there
+is a um if there is my review one review
+two review three review Four review five
+and review six let's say and some text
+some text is there this is one text text
+two text three text four text five text
+six if a word occurs most of amount of
+time the
+more
+award
+occurs
+within a
+text the
+more important
+the W
+is that makes sense the more a word
+occurs the more important that
+particular word is just one
+minute on the other
+hand if the
+word is actually occurring here also
+here also here also here also here also
+here also then that particular part is
+less important so
+the
+more
+award occurs in different
+text the
+less it is important
+so this is something that we try to make
+sure so for
+example when you when somebody says
+about a particular term quite a lot in
+part in a particular text that means
+within that text that particular term is
+important but if I say that term every
+time I
+speak so I remember in our childhood I
+should not say probably in our childhood
+there was a teacher who used to say some
+word let's say got it got it got it this
+got it he used to say a lot when he is
+teaching so let's say he's teaching that
+abar did this that that and Etc and then
+probably Ashok did this this this got it
+okay and then this one this one this one
+XY XY Z XY Z then got it so this got it
+term was his problem of speech probably
+he used to use this particular term
+quite a lot now in every term if this
+got it got it got it comes in then he is
+actually
+not this got it has no meaning that
+means in all the documents that he is
+creating the speech documents that he is
+creating this Gotti term is common so
+the more of word occurs in different
+text the less is its important that
+particular got does not meaning that you
+he's actually is more concerned about
+whether you have understood or not he
+that is his way of teaching and saying
+got it uh is something that is very very
+very common for him on the other hand in
+within a text let's say he is not
+commonly says got it but in a particular
+type of text he says got it a lot let's
+while he's teaching only then he says
+got it a lot in other kind of
+conversations he do not say got it so if
+then that is that particular got it is
+more concerned about more important in
+this particular text so similarly
+The Words which are more commonly
+occurring in one particular document
+here document means this is one document
+so one particular document that is most
+important to that document so that is
+time
+frequency inverse document frequency
+means the more it occurs in all various
+kinds of documents the less it is
+important that's why it is inverse to
+document frequency so this is
+called okay sorry
+this is called time
+frequency and this one is called
+document
+frequency so that is what is also
+something that we are trying to
+discuss what is a term frequency a term
+frequency dfig is a measure of
+importance of term I in document J so
+that is what a term frequency is it's a
+measure of importance of term I in
+document J so inverse document frequency
+is a measure of the general importance
+of the term so that is something that
+also is Meaningful so what is term
+frequency term frequency is the measure
+of importance of term I in document J
+and then inverse document frequency is
+the measure of General importance of
+this particular term so high term
+frequency for apple means that apple is
+a important word in this specific
+document but High document frequency for
+Apple given a particular set of document
+means that apple is not at all that
+important it is occurring everywhere so
+since it is in all the documents this is
+a topic about probably apples only and
+that's why apple is coming up nobody is
+focusing on Apple a lot it's just common
+so that is is for time frequency and
+inverse document frequency is so inverse
+document frequency has been measured in
+like this log of mod of
+d by DJ where DJ is occurring within D
+so the the log of count how many
+documents are there that comes in the
+numerator and the denominator is the
+number of documents in the master
+collection divided by the number of
+those documents that contains the term
+fair enough
+so that is and TF and IDF is nothing but
+the multiplication of that TF of i
+product in J document into the total IDF
+is the importance of that particular
+term within that document so a
+background collection of documents has
+to be given and a specific order list of
+terms is given we can encode any
+document as a vector of tfidf numbers
+where I entry is the vector for document
+J is
+so that is something that we can do so
+let me just show you an example what I
+am talking
+about let it open
+okay what this tfidf
+is let me
+just make it
+bigger so let's say I have these four TS
+I eat fish and
+vegetables fish are pets my kitten eats
+fish kitten is a lovable pet this four
+lines are there so each of this line is
+one
+document so first job is removing full
+stop you can remove other things also so
+I eat fish and vegetables Fish and pets
+my kitten eats fish and kitten is a
+lovable pet this is something
+the next job is to split them tokenize
+them so I eat fish and vegetables is
+something that I
+create and fish are pets my kitten eats
+fish are separate wordss and kitten is a
+lovable pit all these things I am
+converting them to separate WS that is
+the second step
+then what I'm doing I'm picking up each
+of the these things here so we will be
+calculating
+tfidf so the entire document has like
+this I eat fish and
+vegetables take then fish are love fish
+are fish are pets fish are pets so fish
+is occurring here so fish has already
+been taken into account then that's why
+our pits this is
+there then my kitten
+its and then fish is here
+again
+then Kitt then kitten is a kitten is a
+lovable pet so kitten is again occurring
+so that's why two is a lovable pit now
+here you see that there is pets and pit
+so I I should have before I have done
+anything I should have lzed it because
+that otherwise it is considering PES and
+pit as to be two different word so if I
+consider pets and pet to be two
+different word then corresponding time
+frequency corresponding inverse document
+frequency will be
+different because if in the same text if
+I am saying p and PES both then the time
+frequency should go up but I'm not
+considering that if there is two
+different document where in one document
+p is occurring in another document Petes
+are occurring if that is happening and
+I'm not considering them to be same word
+then the document frequency is coming
+down because when I'm calculating pit
+I'm not considering pets when I'm
+calculating pets I'm not considering pit
+so two different document frequency I'm
+getting which is lower than the combined
+document frequency so that kind of
+problem comes up if you do not lze so I
+should have lzed it e is a I should have
+removed them because these are stop fors
+but I am not doing it because I'm just
+showing you a small
+example fair enough so now what I do is
+I find out for each document what is the
+document
+frequency so you see that in document
+one I this is my key that me document
+one and I so doc this and this basically
+comes up to be this you see a A5 which
+is Doc one and the word num I A7 this is
+occurring
+once this is occurring this is occurring
+this is occurring this is occurring but
+these guys are not occuring so in Doc
+one these particular words are not there
+so that's why counts are one one one one
+one total count is five that time
+frequency for each word
+is2 fair enough the same thing I have
+done for the next one so in document two
+fish are paid so fish is occurring so
+document to fish is there document to R
+is there document to pets are there the
+total frequency is three time frequency
+is3
+2323 makees sense similarly third third
+one and fourth one you just check here
+there are four words that's why 025 no
+word is repeating also you have to
+understand that and here there are
+five four words again so this five
+wordss this and this
+five so I got the time frequences so
+correspondingly I have written here that
+doc one I doc one e do one fish
+corresponding term frequencies I have
+written here fair enough now how will I
+find out
+the the the the inverse document
+frequency you have to find understand in
+the inverse document frequency is if you
+remember the
+formula the formula is log of total
+number of documents divided by documents
+where a particular word is
+occurring so here the total number of
+documents is four so log of 4 divided by
+count if you count
+whether the Q7 that means this
+particular
+word is occurring in a y7 to
+a23 so ay7 to
+a23 this is my
+documents here it is how many times it
+is occurring so the occurrences are
+there and we are taken a log of two the
+base has been taken as
+two doesn't matter actually but L this
+particular in this particular case the
+log of two is something that we are
+taking and correspondingly I am getting
+the inverse document frequencies
+for each of the word just check the
+formula and TF IDF is nothing but the
+multiplication of these two so this is a
+score to decide that how important award
+is we can put a cut off and then only
+create a subset for example you can
+clearly see that there can be certain
+words which are less important for
+example fish we this is talking about
+fish only I eat fees K eat fees fees are
+paid so fees is the most common word
+that's why the IDF is very low and
+that's why fees is not something that is
+important here in this particular text
+so we have to find out which one is
+important which one is not important
+using this DF IDF
+analysis can we do the same thing for
+this suchin is Creator Roger
+plac and suchin Ms Roger so let's just
+do this for this particular word once
+more
+so if I have to break it
+suchin
+is
+cricketer
+Roger
+plays
+tennis and suchin mits
+Roger
+suchin
+BS Roger these are the
+wordss so then what is the list of the
+word basically
+suchin is
+cricketer suchin is
+cricketer Roger plays
+tennis now here sain meets Raj sain has
+already occurred Raj has already
+occurred so only Ms will come fair
+enough now what is the Tom frequency see
+this is
+occurring so the term
+frequency of a word these are the the
+word list these are the list of words I
+will just copy it and paste it here
+these are my list of words so then what
+are the documents document one has three
+words document one document one document
+one then doc two
+doc two do two and then doc three do
+three do three if I have these
+things these are
+my these are my word list these are my
+document list this is my word list so
+what is term frequency the term
+frequency for this guy is basically
+1x3 this is also 1 by3 Roger play
+10is and suchin Ms Roger so time
+frequencies are in all the cases 1 by3
+what is inverse document frequency so
+how many documents are
+there how many documents are there there
+are three documents three divided by log
+of 3 divided
+sorry how many documents suchin is
+occurring in how many
+documents two documents so
+two then if I just drag it just tell me
+that is is occurring in how many
+documents
+one Creek is occuring in how many
+documents
+one Roger is occuring in two documents
+pleas is
+one 10 is
+one
+suchin
+two Ms one Roger and
+two so then what is TF
+IDF it's nothing but this multiplied by
+this nothing but this multiply by this
+and if I just drag them I got the tfidf
+score so I can say here the most
+important one were tennis or plays or
+cricketer so is should have removed
+cricketer or Ms so there these are the
+words which are most common most
+important in this particular text so
+that is how we try to find out PF
+IDF so now going ahead
+so we can also use from wikas plot
+summary meod string string search we can
+find out that what is the summary of the
+text so Natasha is convinced that she
+loves ANL and Etc and this kind of Tes
+question is that what is the summary of
+the plot we can do that that is where we
+can also so total time is 29 minutes
+since creation of w Cloud 17 minutes
+since creation of Pier Natasha Andre
+chart including making this slides for
+you so speed reading with v clouds what
+we can do is we can create a quickly as
+this kind of a work Cloud this says that
+which are the word which are most common
+word most used word so we can quickly
+know that okay this is uh there is some
+Prince there there is also princess
+there probably they n is pier and
+Natasha and they said something to each
+other this n can be Andrew also and this
+is is said in the con context of Moscow
+so I can clearly quickly tell that what
+is the context of this
+particular particular
+text training topics that is also form
+of summarization so we can see that in
+which part of the world which kind of
+topic is more coming common usually come
+done in Twitter so in Twitter there is
+the geoc code which is also kept in the
+Twitter tag so if you want to know that
+in which kind of which part of the world
+which text is becoming more common then
+I can know that whether the numer is
+spreading why it is spreading this and
+that we can also use this kind of work
+Cloud generator workloud can be
+generated using your software of
+interace like r or python so we will be
+using R other than that there is
+something called what clouds.com which
+you can also use to create work clouds
+that is also one option
+then comes another interesting thing
+called dependency
+parsing so automatic reads dependency
+parsing is what it is another method of
+using natural language processing where
+you read the text and automatically
+understand the dependency dependency
+means what how one word is dependent on
+other so let's say if I say that I am
+eating breakfast who is the subject here
+I who is the object here breakfast what
+is the verb here
+eating so this kind of relationship who
+is subject who is doing the job what is
+the job's name and what he is doing with
+this job all of these things the subject
+object predicate verb can be found out
+using this dependency personing that
+helps to understand the text it is not
+one single text on only in in a in a
+single text context the overall overall
+context is lost but independency person
+the context is still
+there it helps to build generalized
+rules set after studying sample and it
+there can be some of the packages in
+Python iSpy and python which is used in
+R also we can do that we'll try to do
+that so dependency passing is like let's
+say I want to upgrade my data package so
+you have to understand that what is the
+Verve here The Verve here is want or
+upgrade so key verb is want want to what
+who who wants who is the subject the
+subject is I which is a pronoun so the
+first job is to find out verbs and then
+you have to find out that whether one
+verb is a component verb of another verb
+so I want to upgrade this is the verb
+component total and want is the major
+verb and the want what to upgrade the
+second verb is upgrade which is a
+component verb of the initial verb and
+two is just an
+auxiliary then want to upgrade what want
+to upgrade my data package so my my data
+package the package is the noun data
+package is actually compound now this is
+what I want to upgrade and my is a
+basically a uh adjective which is whose
+data package my data package so this
+kind of a relationship building if you
+can find out this relationship you know
+that what this by guys is doing why it
+is applicable in let's say in the text I
+want to cancel my flight they know that
+okay want to cancel one is the major
+thing cancel is the then cancel what
+cancel my
+flight flight means my ticket whose
+ticket my ticket so this kind of answers
+can be done by dependency passing who is
+one I want if I write my wife wants to
+uh upgrade her seat then who wants he
+then he will ask the the automator will
+ask that can you tell me the passenger
+name or can you tell me your wife's name
+but if you say that I want to do this
+then it will automatically say can you
+tell me your name so this kind of
+answers can only be given if you
+understand the dependency passing
+properly so that is something which also
+comes under the domain of natural
+language processing another example I
+need to change address in records so
+what do you what do you want what is the
+measure need to change need is the
+measure ofb change is the uh adjoining
+verb and two is just auxiliary who wants
+who needs to change I so I is my subject
+what address the address is my object
+why in records so in records is
+basically the possib the the the further
+uh things further details about this
+particular object that we want to change
+so this kind of information can be done
+by dependency passing another thing is
+topic modeling we will discussed at the
+right time topic modeling is basically
+from a huge text if you can find out
+which part of the text is talking about
+what what kind of words comes together
+when you creating topics that can also
+be done under the natural language
+processing
+so that's all for this particular video
+we will do the time frequency inverse
+document frequency and what clouds in
+the next video then we will do something
+on spam detection in the next video in
+the next uh week early next week we'll
+do tapic modeling also and dependency
+parsing also so let's see how it goes
+thank you for being with me I will meet
+you in the next video thanks

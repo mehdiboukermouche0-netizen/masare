@@ -1,0 +1,553 @@
+[Music]
+[Music]
+hello everybody Welcome to week two
+session four of marketing analytics this
+is Dr shag chatarji from V Kapur who is
+taking this course we were discussing
+about uh the conjoint analysis the
+application of conjoint analysis in the
+last video we are we'll continue on that
+so in the last video we have talked
+about something called uh pricing
+decisions how pricing can be done
+through uh conent analysis so there are
+lots of other pricing models we will
+discuss about all of those things in
+details when we go to uh the pricing
+part of our uh marketing analytics
+course in a different module but in this
+module I'm just giving a hint that
+pricing can be done also through
+conjoint analysis so another thing is
+brand premium so another major variable
+is brand premium it's very easy brand
+premium how will you find out so first
+of all what is brand premium a brand
+premium is nothing but uh basically the
+extra money that you are willing to pay
+just because there is a brand written on
+that so for example let's say this is a
+water bottle which is non-branded water
+bottle now for this non-banded water
+bottle how much money you are willing to
+pay that is your the the the money that
+you are willing to pay for this water
+bottle is basically the the for for a
+for a non-branded product whatever you
+willing to now just imagine on the top
+of this water bottle it is written that
+this is bis lady everything remains same
+you do not know what what kind of water
+is there inside you do not know what
+kind whether the plastic is good or bad
+and Etc so the only simple thing that is
+written on the top is bis now for that
+keeping everything same one is the same
+water bottle without any tag any name
+anything written and you have not tested
+the water or whatever the water is there
+but you have not checked quality of the
+water the other thing is that there is a
+name written there so brand comes with
+certain kind of promises brand comes
+with certain kind of trust brand comes
+with certain kind of I would I would say
+quality expectations so all of these
+things for all of these things you are
+willing to pay a little bit more money
+so for a non-branded bottle of water
+which I have just shown you can probably
+pay how much one lit bottle for 5 Rupees
+at
+Max but the moment it gets branded you
+are willing to pit probably for one lit
+bottle 15 rupes 20 rupees probably more
+than that so depending on the brand the
+the value of that particular water
+changes it's a very commodity it's a
+basic thing that we have but still you
+are willing to pay more so that extra
+money that you are willing to pay more
+over and above something which is
+non-branded is something called brand
+premium so we can also find out the
+brand premium or that consumers are
+willing to pay or or probably preference
+of the brands over one brand a versus
+brand B when we talk
+about uh Pro this Con analysis how let's
+say in this particular table instead of
+fuel if by chance it was
+brand a b and c some Brands let's say a
+is let's say maruti B is let's say uh
+some something else sta Motors and then
+see somebody else some other make I
+don't know Ford probably so so the
+moment it becomes a b and c I know that
+brand a is
+least prefer most preferred brand B is
+leaste lesser preferred than brand a the
+difference between preference is minus
+2.66 and Brand C is the least preferred
+out of these three brands and the
+preference is minus 4.33 the difference
+between the brand preference of a and
+brand preference of C is minus
+4.33 and by chance if instead of rating
+you I told in the pricing decision you
+can also ask willingness to pay so by
+chance if you have asked willingness to
+pay and then you did the regression and
+got this result then it does not talk
+this three values does not talk about
+brand Preference they directly talk
+about brand premium how much extra money
+you are willing to pay so you are
+willing to pay
+4.33 lakhs rupees let's say if it the
+unit is in LHS 4.33 lakhs rupees more
+when you get brand a versus Brand C so
+instead of Brand C if I give you brand a
+keeping every other things same you are
+willing to pay 4.33 lakhs more so
+keeping every other thing same instead
+of B if I give a you are willing to pay
+2.66 lakhs more so that is something
+that is brand premium so you can also
+say a b and unbranded and you can
+directly get the brand premium so this
+is relative the moment one of these
+things are unbranded that becomes the
+absolute band premium the quick question
+can you say that what is If instead of
+if I give B how much more or less you
+are willing to pay if I say that instead
+of C if I give B if I if I give you B in
+terms of the brand then how much extra
+you are willing to pay so it is
+basically for c will pay minus 4.33 for
+B will pay 2.66 so if I instead of C if
+you if I give you B you will actually
+pay me more how much more this much more
+oh sorry 4. 66
+4.33 minus 2.66 this much more so that
+is the value of the brand premium of B
+in comparison to C so something like
+that we can also find out through uh
+this thing so I will just go back to the
+old
+thing yeah so that is how I can also
+find out brand premium that is number
+one that is the second application of
+this joint analysis there are other
+applications as well now the third and
+which is one of the most important
+application is called the market share
+modeling so see conj analysis is used to
+check that what kind of product
+combination so prefer after knowing the
+preference what will you do let's say
+you come to know that okay this is the
+customer's preference so what this so
+what part becomes very important in
+marketing analytics so we are not data
+scientist I will not just give you some
+data and say that do whatever you want
+with this data I will want always ask
+you so what so I have to be a business
+guy I do not only have to be a number
+crer so here I'm asking you so what so I
+giving you certain preference what will
+you do with that now comes you have to
+put on your marketing cap and you have
+to say that okay with this preference I
+will create a new product so I will say
+so what you will create a new product
+How will I know that this product will
+work or not work how much should be the
+price how much should be the after you
+launch how much should be the success
+rate and Etc so you say wait wait wait
+wait wait don't worry I will give you
+that if I launch this much what will be
+the expected market share of this
+product how much revenue it will
+generate how much profit it will
+generate I will give you all those story
+okay how we say just be with me I will
+show you so to do that the first thing
+that you have to show do is find out how
+conent analysis can be used to find out
+market share so let's
+say I will do that so let's say I have
+three options in the market right now I
+have three products three competitors in
+the market who are already there so
+don't worry about this part right now
+just focus on this part so let's say
+that first option is diesel with six
+capacity and 12 lak price second is
+petrol four capacity 8 lak price and so
+on now my based on my equation that I
+have created I find out their scores
+what is the score that or preference
+score that or rating that the customer
+is giving if they have got this
+particular combinations so this is you
+would just take 10 is the intercept and
+then for each of them you are taking the
+values so just correct me if I'm wrong
+probably I'm right so 10 - 2.4 is 7.6
+5.34 and 4.47 correct me if I'm wrong or
+if you do it your do your own
+calculations but these are the expected
+ratings that the customers will give if
+the competitor 1 2 3 are presented in
+front of them so this is something that
+I get now we make an assumption here so
+our assumption is that that the that is
+the rating so I say that utility
+of so utility is utility of this thing
+is basically rating to the power sum
+Alpha so so rating to the power some
+Alpha is something that I think is the
+utility that you get and Alpha is a
+coefficient I do not know what that
+value
+is and I also say so basically utility
+and waiting are related to each other
+and I also say that probability that you
+will choose ith
+product is utility of ith product
+divided by summation of utility of all
+the products for all I so this is
+something that is an assumption you can
+make many other assumptions you can take
+no it will follow a logistic formula so
+it will follow e to the power UI by
+whatever to the power UI and so on
+that's also okay so it's as per your
+assumption you'll see that this will
+this will all fall in place so UI
+divided by summation of UI is something
+that I will do and what is UI which is
+wrting to the power Alpha so in this
+particular thing what I do is I assume
+an Al Alpha I do not know what is the
+value of alpha so for that I find out
+that this is the coefficient value that
+I've taken and let's say the coefficient
+value is five to start with okay five I
+randomly have written five so then what
+is the market share
+here the actual market share is 45 35
+and 20 that I get from from some market
+research and if that value is five what
+is if and all my equations and Etc if if
+if the equation that I've written here
+is correct if I assume that it is to be
+correct and the value of alpha is
+five then the calculated market share
+comes up to be like this then the
+calculated market share is basically for
+the first one you will see carefully E2
+that means 7.6 to the power N2 means 5
+so 7.6 to ^ 5 divided by 7.6 to ^ 5 +
+5.34 ^ 5 + 4.47 to^ 5 into 100 because
+we are putting it in a percentage term
+so 7.6 is the rating r Alpha R to the
+power Alpha that means 7.6 to ^ 5
+divided by summation of all the r to the
+power Alphas so 7.6 to ^ 5 plus E3 means
+5.34 5.34 to the^ 5 plus E4 means 4.47
+4.47 to the^ 5 I find out out the
+predicted market share I find out for
+this one also and I find out for this
+one also the only thing changes is the
+new numerator the denominator remains
+same for all the three cases so this is
+my predicted market share this is my
+actual market share and they are
+different as per current form how
+different I just find out the square
+error so I should not have written error
+it is square error so F2 - G2 Square
+similarly here F3 - G3 squ A4 - G4 squ
+and this is the RMS which is average of
+this three and then square root of that
+root mean Square RoR so I calculate the
+square RoR take a mean of them and then
+take a square root of them I get
+25.2 now you see in in the whole story
+that I've created the only variable here
+ratings are given rating is not variable
+the only variable here is Alpha so I
+have to find out the best possible Alpha
+which will reduce this rmsc that means
+which will make sure that the actual and
+predicted values are very close to each
+other then my this equations are correct
+if I find out the best possible Alpha
+why this predicted market shares and the
+actual market shares are closer then my
+equation is okay to go ahead with to do
+further analysis so for that I will go
+and do a solver so here see the solver
+in the data tab in Excel the solver
+thing is not there so for that that what
+I have to do I have to go to
+files
+options
+addins and here there is a Excel addin
+so I will click on that and I will just
+click on solver adding and then press
+check solver adding press okay so
+carefully see what I have done it and
+then you see that here solver comes so
+if you have could not follow me pause go
+back to probably four five uh or 10
+seconds 15 seconds and you will know
+that what I have done and this solver is
+there right now so what I do is I go to
+solver and I say that solver you have to
+set an objective here so I say solver
+make minimize this
+H5 so H5 I've selected here minimize
+this by changing what N2 by changing N2
+and make in most probably your solver it
+will be checked make unconstraint
+variables non- negative what is
+unconstant variable what is variable
+here N2 is the only variable that
+changes so you make it non- negative if
+you check it it will be always positive
+I do not want to do that I want to want
+Alpha to take any value positive
+negative any value so let it be so I
+just ask it to solve and the moment it
+solves it gives me 1.221 something like
+that 1.22 09 which gives me rmsc very CL
+low and these values are more or less
+similar not exactly similar but more or
+less similar right now so
+1.221 is something based on which now if
+something else happens if you find out
+some other competitor then I can find
+out how how the market share calculation
+can be done using the similar formulas
+that has been reported here that is
+number one so market share modeling is
+done now if you do a new product
+introduction I was asking you that I
+will always ask you so what so if you do
+a new product introduction what will you
+do so let's say you have these three
+competitors again I will come back to
+this
+thing you have the same three
+competitors same three scores and
+instead of instead of uh uh five I've
+used 1.221 as my Alpha value directly
+and if I calculate 1.221 it is coming
+46.2 20
+9.91 and
+24.73 market shares of competitor 1
+competitor 2 competitor three as per the
+formula
+currently now I as a competing company
+where computer 1 2 3 are my competition
+I have three options in my hand I can
+either come up with this either come up
+with two or come up with three
+corresponding scores are given now you
+can directly say that okay this score is
+high I should go for this score
+obviously because as scores goes up your
+market share goes up so you should go
+with this scod why we are doing the all
+the maths because as I told you before
+that scores are related to so if you if
+you remember scores are related what we
+are trying to do the customer is trying
+to do this customer is trying to do
+maximize V minus
+P something like that and what I'm
+trying to do I trying to do
+maximize D of P that means demand as a
+function of price into basically price
+Minus cost so I will not always choose
+that option where the V is the highest
+because for that V this cost is a
+function of v actually how much V I am
+trying to produce them so if I if V goes
+up my cost also goes up so that will
+reduce all the whole kah so we have to
+find out that what is my optimal and
+using lots of things I have to consider
+cost I have to consider the the probably
+how much extra benefit that I can give
+how I can change something that I have
+available with me what will be the
+demand function and etc etc all of many
+things together will actually decide
+that which options but one step of that
+the first step of that is to find find
+out the market share share for option
+one market share for option two and
+market share for option three because at
+least I will know the demand by doing
+that then I have to optimize lots of
+stuff cost part we are not bringing in
+right now so we'll bring it later we are
+just trying to find out that how to
+maximize the how to find out which one
+give the how much market share that's
+all that is my job here the rest of the
+part uh which one considering the cost
+considering the Innovation Etc ET ET is
+a different ball game it's a another
+mathematics we have to do which is
+beyond conj analysis but you should do
+that at a later point of time as I was
+telling that it is any marketing
+decision is actually a combination of
+lots of marketing decisions taken or
+lots of small small analytics done
+sequentially or parall sometimes so this
+is one part then you find out the cost
+part how what is the cost when you give
+this what is the cost when you give this
+and so on and then you combine the
+market share and the cost and the price
+together and run optimization which is
+another analytics to find out which is
+your best option right now we are not
+going up to that level we are just
+asking you that how much will be the
+demand if I option go for option two
+option three option four so I do the
+same thing the same maths but in the
+denominator in the when I so this G
+column is about when option one is
+introduced roduced H column is when
+option two is introduced and I column is
+when option three is introduced and I'm
+not introducing all the three things or
+more than one options
+together so when I in introduce option
+one only the only thing that comes extra
+is this part so E8 that is 10 into 10
+the^ 1.221 in the whole story and I
+calculate the market share for this this
+this and this and similarly I do it for
+option two these three guys and this and
+these three guys and this so I can
+clearly see obviously for 10.2 the
+market share will be the highest
+39.73 for 10 it is also pretty cool and
+6.14 it is smaller that is okay that is
+obvious what I also want to find want to
+mention is just see that who is getting
+affected most you will see that the guy
+who is probably getting affected most in
+this case in the in in in in in this
+case where pet all 44 6.14 I'm getting
+26 for all of these case I am actually
+taking up
+46.2 so here from here it is coming up
+to be 28 here it is coming up to be 27
+so almost a drop of 20
+1820 per market share but here this guy
+is dropping probably only 10% or 11% and
+here not even that 7% so the jump the
+whenever you come up with something
+which of a higher score the the most Pro
+the the the biggest guy the the highest
+most guy will get affected and that is
+something that we are trying to
+represent here and then based on many
+other factors we will try to find out
+that which combination is some better
+than other one so till now we have
+talked about for a rating based what
+kind of works you can do so there are
+other kinds of conon analysis also in
+the last class we discussed about that a
+little bit there is something called
+Choice based conjoint and there is
+something that I have not discussed
+which is called adaptive or hybrid
+conjoint so Choice based conjoint is
+different from this conjoint because
+there you do not give all the options 27
+options or nine options 10 options
+together and ask them to rate rather
+than in Choice Bas op conun you give
+three four options in each set Choice
+set and then so we also do this kind of
+decision making if you remember in
+marketing there was awareness set
+consideration set Choice set and then
+choice so before you make a choice you
+create a choice set so here I'm giving
+you the choice set so if the choice set
+is like this which one will you choose
+so I give you 10 15 Choice sets
+depending on the overall number of
+options available and you choose now
+that is a one zero decision or or
+probably multinomial decision Choice one
+choice two Choice 3 Choice 4 and we do
+conditional logic we'll talk about that
+conditional logit is given this Choice
+which one you will choose that kind of a
+logic function we try to optim uh
+estimate that and find out the options
+so that is number one that is something
+that we'll do in the next video and then
+we will also talk about basically I'm
+not going to detail of that uh but there
+is adaptive uh uh conent where it says
+that not all options are very distant
+from each other some options are
+actually very close to each other and
+some options are very differentiating so
+it is very important to find out that
+which of the options are differentiating
+from each other so remember in in G exam
+or many other online exams the questions
+that comes up are actually trying to
+find out that they adaptive in nature as
+you give good answers they try try to
+give you more hard questions or
+something like that so that they find
+out in the util in the whole normal C
+where you are fitting exactly so here
+it's similar kind of uh operations are
+done where based on your responses that
+you are giving I try to find out the
+minute details between uh between
+probably category a and category B and
+the more you give the results the the
+responses which are closer to each other
+I try an Adaptive mechanism to give you
+certain options which are closer and ask
+you to differentiate them so that that
+is an Adaptive mechanism which is used
+in a on only this can be used probably
+successfully in an online environment in
+offline environment it does not work
+because you cannot do that maths like
+this so that is one thing that is uh
+that is another option that you can
+adopt so these are all about conjo
+analysis in the next video we'll talk
+about uh the choice based conjoint and
+we talk we'll talk about a little bit of
+choice modeling first and how to solve a
+choice based conent hope you have
+enjoyed this particular video where I
+have shown lots of applications of uh
+conent analysis in marketing problems
+we'll continue in the next video thank
+you

@@ -1,0 +1,750 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytic course this is week uh three
+session four and I will be discussing
+about segmentation targeting and
+positioning this is Dr shag chat from
+viom I kakur who will be taking this
+course for you so till the last uh
+presentation we have discussed about how
+to do segmentation targeting positioning
+using uh clustering methods so here
+we'll actually work on a particular
+problem so if you have seen the uh in
+your files there is a customer. CSV data
+set and the data set looks like this so
+the data set has serial number age of a
+customer male or female male means one
+means male and means fale it's a damy
+variable the income of the
+customers uh the distance of the retail
+store so it is a retail data let's say
+and the distance of the retail store
+from the address so how do I know the
+address of the
+customer I actually come to know about
+the address of the customer when they
+fills it up so this this customer data
+has been tracked through the loyalty
+card they have so whenever you you
+actually buy something to gain points
+you swipe your Lo loyalty card and when
+you swipe your loyalty card I come to
+know about your uh data so so I while
+you actually registered for that loyalty
+card what we had was your address and I
+know that the zip code of your address
+or not the ZIP code sometimes we know
+the Google location of the address as
+well at least the lens location and from
+my detail store I can find out using
+Google Maps certain distance so this is
+the part which will be done by a coder
+and this is not something that you as
+you uh probably have to do you might
+have certain business analysts and Etc
+if you are doing for academic purposes
+sometimes you have to do it on your own
+but some other expert can do it using
+Google Map so that is number one
+distance and then I have certain
+behavioral data so column B CDE e are
+all demographic data of the people
+persons and I will not use that for my
+segmentation I will focus on the
+behavior of the people
+so F column is shopping experience G
+column is inov that means number of
+visits not shopping experience sorry
+shopping expenditure F column was
+shopping expenditure in lacks or in
+thousands per month uh noov was number
+of visits in in units and
+then P grow P grow is actually how many
+uh so so how how what percentage of your
+purchase is in grocery what percentage
+of your purchasing is in food and
+beverage FNB what percentage is in fmcg
+and what percentage is in apparl and
+there can be another various kinds of uh
+observations that you can find out
+behaviors you can find out but I am
+focusing on this six so based on this
+six we'll do our cluster analysis and
+then we try to find out what kind of
+customers they are so the first thing
+that I will do is I will set working
+directory to source file location so a
+W3 s3. r or actually S4 uh it should be
+s4r that is the file that we are working
+on and uh your global environment should
+be empty your console should be empty in
+that position we are calling this
+particular data so I am calling this
+data this data has 537 observations of
+11 variables and the structure of the
+data looks like this that all of the
+below ones are integer variables so
+they're numeric so I do not have any
+issue I do I do not have to change
+anything so then I create a subset of
+the data because I will work on the last
+six columns I create the subset of the
+data and I create a data which is 537
+observations of six variables which are
+basically the B varial variables and
+then the first thing that I do is I
+create a hierarchical cluster so to do
+that I create a distance Matrix so the
+function is dist d s and what is the
+input input is data and what is the
+method method is ukan so it will create
+a distance Matrix for every person to
+every person 537 to 537 it will create a
+distance Matrix and that is what has
+been created here so D is equal to D and
+then if I run this I get a d which is a
+large distance Matrix use using this
+Matrix which you can print here but 537
+to 537 is very huge you there's no point
+on printing if you want to save it you
+can save it by right uh write. CSV and
+change this Z2 data frame and then save
+it but I don't want to do that I create
+a hierarchical clustering the formula is
+simple H class is the code H class and
+then the input is D and the method I'm
+saying I'm asking is use V method you
+can use some other method as well so if
+you just search for H
+clus here they will say that okay method
+is equal to complete or method is equal
+to single or method is equal to average
+which one will you want you can choose
+any one of these things you can choose
+so I am saying that let's say method is
+equal to instead of complete or whatever
+I want this method is equal to let's say
+cide
+or let's complete only complete method
+is equal to complete so complete means
+it will find out every distance so if I
+just run
+that I got this and then if I want to
+plot
+it it gives me a plot and I want to show
+that so the Below on is a
+dendogram study the dendogram carefully
+so the all these small small small
+things I have 537 observations and they
+have come together that's why it is so
+uh so clumsy uh but all of these things
+are each of these lines at the bottom is
+one single person and then they join two
+persons they join two persons in one
+group and when they join these two
+persons in one group they actually
+achieve some distance so either you can
+start looking from the top and from the
+bottom so at the bottom when everybody
+is in one segment you will see that
+these segments are so close to each
+other that you can't even think that
+they are very different from each other
+so it does not make any sense to you so
+why does it make sense so you will
+carefully see that these are the guys
+sorry these are the guys who are in one
+segment and all these guys are in
+another segment so there are two trees
+that is coming up at the top one is this
+people and another is this set of people
+so that means this small group are very
+different from the other group now
+remember this is the data that has been
+created for for to have this kind of a
+data set now then out of this huge group
+the next jump comes here that this
+people this
+people are very different from this set
+of people so there are I can see three
+segments one is
+this another is probably from here to
+here
+this segment and then a small segment at
+the back so there are three segments
+that I can see which is properly V
+visible so when there are three segments
+which which are there we can actually
+run for the rest of the thing so what we
+can do so I I will say that cut the
+three in three segments so I will say
+groups cut three into three run and
+then border them and we will get the
+borders properly so here okay so here
+there is one more segment that is coming
+up here very strictly and I will talk
+about that segment probably so if I just
+clear this
+up clear this up and break it into four
+segments of three segments if I run it
+into four segments then I probably will
+have a better view so I plot this once
+more and then I break it into four
+segments and now carefully see that each
+segment has some meaning this is one
+segment this is segment number two which
+is a big one and segment three and
+segment four are very small but they are
+have some meaning that's why they're
+coming up like that segments and we'll
+discuss about that the next step is
+cine so to game in I told you that you
+have to decide what how many segments
+you do you want so one thing is I told
+that okay you can have four segments
+using this other thing I will actually
+run that so what I'm doing I'm writing
+so when there is no model when there is
+absolutely no clusters everybody is in
+the same thing then what is the what
+what is the net uh I would say what is a
+segment I would say so if you remember
+the
+formula the formula was like this the
+formula of
+each when everybody were in different
+segments
+the formula was like this that so what I
+will do I will say that X person so I
+ith person's jth x value so let's say
+ith person is let's say X11 X12 up to X1
+K okay so I
+person
+J
+characteristics I person's J character
+characteristics
+minus the mean of J
+characteristics Square them
+up Square them
+up that is what that is the mean of the
+distance of I person from the mean and
+then sum that up so what will I do once
+more once more carefully see what I'm
+writing so let's say
+let's say there are first person whose
+observations are X11
+x21
+X31 X K1 okay the second person which is
+x22 sorry
+X12 x22
+X32
+xk2 then there will be n number of
+persons which is X
+1 n X2 n X3 n XK
+n and there will be in between a jth
+person ith person who is X1 I X2 I X3 I
+up to x k i so total number of pup is n
+and when I denote any one person iot it
+with
+I now if I take a mean what is is the
+mean observation the mean observation is
+actually the mean of this then the mean
+of this then the mean of this so each
+one will have one me X1 Dash X2 Dash X3
+Dash and x k Das everyone will have
+every parameter so this is brand
+awareness this is price sensitivity this
+is brand loyalty this is something else
+everything will have a mean I write when
+they are all in different segments so so
+sorry probably when they are all in in
+one segment or in that case how much is
+the error when when I I cannot explain
+anything of the model so I will find out
+how one is distance from this how two is
+distance from this how three is distance
+from this and so on so I will find out
+all of that thing so what is that so how
+one is dist from this mean that is
+X11 - x1- s + x21 - X2 d 2 + X31 - X3 d
+s and plus one this is the distance of
+one guy number one with the mean so what
+is the distance of I person with the
+mean X1 I X2 I X3 I and so on so can I
+write it like this that x m i - x-
+m² summation M varies from 1 to K I can
+write that so I can write this part
+carefully see I can
+write so I will just drop this off so
+that we can understand it
+properly so this is the partner that I'm
+focusing on so I can write the equation
+that has been written
+below this
+equation as this I can write it like
+this so that is what I'm writing and
+that is the distance and then so that's
+why what I'm doing here in this code in
+this code is I'm wrri
+apply data to V what does this do apply
+data to V if I just run this much it
+will actually give the variance of each
+of the column one at a time each of the
+columns whole data say variance now what
+is variance variance of a single column
+can be written like this just check
+variance of a single
+column can can be written like
+this variance of a single column can it
+not be written like
+this so if it is MTH
+column then corresponding this thing is
+individual observations minus the mean
+of that particular guy summation of that
+by n minus one number of observations
+minus one that this
+variance the root over of this
+is root over of this is standard
+deviation so if that is variance then
+can I not write that this one is nothing
+but n minus one into variance of my MTH
+column if I can write that properly then
+you see that this is what I'm writing so
+apply data to variance so these are the
+VAR
+then multiply with n row of data n row
+of data means 537 minus one so multiply
+with it in minus one and then add them
+up sum it up so this is the distance the
+within sum of squares when there is no
+clusters so when there is only one
+segment if no not more than one segment
+now when there are more than one
+segments I will actually find out the
+within sum of square using a function
+called K means K means and the I will
+vary from 2 to 15 means I am varying the
+number of clusters from 2 to 15 so when
+cluster number is two let's say when
+cluster number is two what does cin will
+give cin will say that this is cin what
+does cin do cin will say okay say enters
+is equal to two that means it will do
+create uh read the data and create
+segments with two segments now I do not
+need the segments right now because I do
+not know how many segments I have but I
+want to know when there are two segments
+what is the within SS within sum of
+squares so if I break the data set into
+two segments and for each segment I find
+out the sum of square how much sum of
+square total I get and that value is
+when I centers is equal to two Okay so
+sum of that
+sorry so okay so within N I have not
+written correctly within n w so this is
+the two sum of squares of two segments
+if there are three then each of the guy
+will have three different sum of squares
+some squares means the distance between
+each of the observations from the
+centroid of that particular segment from
+the mean of that particular segment so I
+find out the distance so the these are
+the three distance when there are three
+segments when there are four
+segments these are the distance and then
+add them up I join them and add them up
+that that's why a sum
+sign so then I put those summation so
+summation of these two and say that when
+segment is two this much will be the
+total within s when when within SS that
+means within some of squares when there
+is three segments if I add these three
+guys this one will be the total with in
+sum of squares if I add this four guys
+up this one will be the total within sum
+of square I save that in this WSS thing
+so if I run this I get a WSS which is
+nothing but basically 15 observations
+this is the observation when there was
+only one segment this is the observation
+which is there were there are two
+segments which is nothing but summation
+of these two this is when there is three
+segments so see slowly the within sum of
+square is going down when there is one
+segment you put bananas and oranges and
+apples everybody in one group that's why
+the distance between the group mean from
+from the group mean individual guys
+distance is very high now when you have
+two groups the bananas come in one group
+and apples and oranges comes in the
+second group but because Menin are there
+in one group the distance of individual
+bananas with the group mean of banana is
+zero or very low so that is why the
+distance comes goes down though oranges
+and appes are still which who are in the
+same segment who are they are still
+different but the overall distance has
+come down now when I you further break
+you break apples and oranges also into
+two different groups the within sum
+squares further comes down so slowly it
+comes down if you see now I plot it and
+I want to see that how that plot comes
+down so here there's a jump but I can
+say that okay up to four or five I will
+take as a four or three it's a it's a
+call you can take the number of segments
+so let's say K1 is equal to 4 I decided
+so using this method I decided that K1 I
+will take as
+four now if the number of K1 means the
+number of means number of segments I
+take will take as four four so then what
+will be the observations I will just run
+this line which will break the data set
+into four clusters and if I want to see
+how these clusters are I'm done I have
+already done the work now I am doing the
+third part if you remember the third
+part is creating the segments uh uh
+parameters the the identification of the
+segment the identification of the
+segment will look like this so I have
+done the aggregation so I will just plot
+it once more the aggregate is like this
+check it carefully that serial number
+one so the serial number does not make
+any meaning segment one in terms of
+behavior if I try to only focus on
+behavior and nothing else and I will
+probably run once
+more oops
+sorry yeah so if I want to plot that
+once more in terms of the behavior you
+will see that segment one has 49 parts
+49,000 per month shopping experience
+shopping expenditure so their
+expenditure is 49,000 per month in one
+ril store on the other hand other guys
+are 6,000 6,000 or 7 6.6 6.8 and 10 so I
+can say 6 half and then 7 and 11
+something like that is the shopping
+expenditure so group one is high
+expenditure guys that is number one
+but group five visits very low amount of
+time only twice in a month and these
+guys average is five almost five so
+group one is totally different from
+other guys they visit for limited number
+of times two times a month and purchase
+a
+lot their major purchase is grocer and
+apparel also grossery and apparel is the
+major process fmcg and food and beverage
+is not something that they purchase a
+lot what is the distance the distance is
+not very different from each other
+distance for all the groups are same
+these guys income is a little bit higher
+than the other group they are
+predominantly male
+875 is male and middle-aged these guys
+are further younger 33 32 and 36 this gu
+is 45 so middle-aged
+men so middle-aged men
+so if they're middle-aged men who are
+these persons can you can you imagine so
+there is a middle-aged
+men comes
+twice in your shop only twice not more
+than that probably very low amount of
+time they come but they bulk in the
+purchase in bulk
+49,000 uh average shopping expenditure
+means or probably total shopping
+expenditure that means 25,000 in one
+shopping expenditure means they purchase
+in Buy and what do they buy they buy
+Grocery and apparal
+items probably there so you do not buy
+25,000 worth grocery or 25% worth
+apparel every month so normal customer
+cannot buy and if that is not the case
+then probably these guys are B2B
+customers that means they're small
+retail stores they come and buy from
+this big retail store and sell it in the
+small retail store they can be resellers
+they they can be small K stores or
+something like that so that is what a
+segment which is coming up which is very
+prominent what are the other segments
+the other three segments are they are
+shopping expenditure is 6 six and 10 so
+they are not B2B there
+b2c now both all of them visits around
+five times so they are weekly visitors
+so that is okay they are not very
+different about that but segment two if
+you carefully see or probably segment
+for if you carefully see the fmcg is 40%
+of their purchase which is majorly they
+come to buy fmcg on so who are these
+people they are 5050 male female more
+more female than so more male than
+female and their age is a little bit
+higher than the other group and their
+income is also a little bit higher than
+the other group so these guys who are a
+little bit higher income will focus more
+on fmcg and they are ready to come from
+a long distance also so they are coming
+4.25 kilm away from there also on the
+other hand there is another group whose
+major purchases apparently will see 35
+and these guys are youngest
+32 and they are also more or less more
+female are there than the other groups
+and then their distan is the shortest
+3.78 so see the closest guys are
+obviously the B2B guys and then these
+guys who come to buy appal they can they
+also want to want to have a lower
+distance and then group two majorly
+buys fmcg 36% also so okay so we have to
+check now that how group two and group
+four are different group two also buys
+36% fmcg group four also buys 40% fmcg
+group two also makes five visits group
+four also makes around five visits group
+two shopping expenditure is six but this
+guy's shopping expenditure is 11 so
+there is some difference in terms of
+shopping expenditure and what does that
+come from that come from probably from
+income this guy's income is 5.8 it is
+seven so one lakh extra income that
+should not impact the shopping
+expenditure so much there is any other
+difference okay these guys actually make
+expenditure on food and beverage also
+these guys have very low expenditure on
+food and beverage only 12% versus 22% so
+th group two I can say that group two
+are mainly
+male who are of age average age of
+33 and their income is around 6 lakhs
+perom they leave close by Within 3 kilm
+or 4 kilm distance from the uh from the
+retail store and their average shopping
+expenditure is around 6 and 12,000 per
+visit or per month and majorly they buy
+both FNB that means food and beverage
+and fmcg fmcg is the primary but they
+also buy significant amount of food and
+beverage material on the other hand
+group four have all of these things
+similar but their shopping expenditure
+is around 10,000 their income is around
+7 lakhs and they only focus on fmcg they
+do not focus on the rest of the thing
+probably they focus on groceries also
+fmcg and groceries so one group probably
+focus on food and beverage which is
+packaged another group dosser means they
+food and beverage which is not packaged
+which is so so the focus is different
+the age is also a little bit higher for
+group four so I can probably assume that
+these guys an age income is higher
+distance they are coming from a little
+bit longer distance so I can imagine
+that these four group is a family person
+while the third group is not a family
+person or if fourth group might have a
+larger family might have a car because
+he coming larger distance and Etc so
+these are giving my some idea about what
+the segment is from the demographics and
+from the experience and now at the last
+stage what I will do I have to create a
+targeting mechanism I have to find out
+that if a new customer comes up and
+registers with me how will I know
+whether he is in segment one or segment
+two or segment three or segment
+4 so what I do
+is I
+put another data set where I quate my
+data one where I
+actually have put the cluster numbers
+the CL who are in which guy is in which
+cluster I have did that so if I just
+write my data
+$1 fit CL claser and then trying to find
+out a table of
+that divided by 537 into 100 in
+percentage term I know in segment one
+has only 3% people so though they are
+very prominent they are in number in
+numbers they are very small makes sense
+because B2B buyers will be small how
+many kir stores will be there in a
+locality 20 50 but in know in there will
+be probably 10,000 customers and 50
+retail stores so B2B purchases will be
+less so that's why 3% and the other one
+is 30% 25% 40% so they are fairly well
+sized now I have in my my data if you
+remember I have this as
+my positions of the persons and this as
+my age male income distance these are
+the four demographic variables that I
+have so using these demographic
+variables I will try to predict whether
+he is now 1 2 3 4 there are four
+categories there are there and this is
+not a linear regression because all
+these four categories are different so I
+change them to factor variable as
+factor and then I run a multinomial
+logistic regression so for that I will
+Rec a library called net and then I will
+call this model so I will run multin
+instead of LM I have written multin
+that's the only difference then fit dot
+cluster is my y variable age male income
+and distance is my X variable and data
+is equal to my data 1 and if I just run
+this
+one and if I just see the summary of the
+model I get this thing so the summary of
+the model what it gives me it takes one
+as the the the what the the observation
+one as the base point so observation one
+is zero observation 2 is The Intercept
+is 15 for each age increases so when age
+increases from 0 to one or for unit AG
+in increase the chances that you will be
+in group two is least or probably not
+group three is least so age increases
+your chances of being in group one
+increases and if you are a male then
+also the chances of in group two three
+and four decreases the highest chances
+in group a so these are all negative
+income if your income increases your
+chances of being in group 2 3 4 is also
+lower and probably lowest is in three
+and probably in comparison to that four
+is much better and as distance increases
+the chances of being in group four is
+highest and these are the corresponding
+standard ERS so what how do we find out
+uh the how whether they are significant
+or not we do the coefficient by the
+standard that will give us the T
+statistic or Z statistics so we find out
+that Z values the Z values are for all
+of them probably this one is marginal
+and this gu distance is not significant
+the Z value is84 7. 1.08 so remember it
+has to be higher than the mod value of
+the Z has should be higher than 1.96 so
+for distance are not significant then
+but the others are significant probably
+this one is also not significant we can
+find out the prob probility exact
+probability values and the P scores okay
+so other than distance which are all
+higher than 05 the rest of the four
+things intercept age male and income for
+all the observations they are
+significant so that means that I can
+probably run this thing I can probably
+run this thing
+using not using
+distance and then run and this is the
+right score so how to interpret it if
+somebody comes as an age of if somebody
+comes with this observation let's say if
+some somebody comes with the observation
+of let's say his age is of 30
+years and he is a
+male and his income is of six lakhs
+then what is the observation the
+probability that he will be in group
+two first of all it
+is the U or whatever I do not know so
+let's say a of group two is
+basically
+1637 - 2
+1637 -24
+into
+30 -
+1.7 into male -45 - 1.7 into male
+because 1 -45 into 6 so this is the
+probability that he will be in A1 A2 not
+probability this is the measurement and
+similarly I find out A3 A4 also what is
+the values and a 1 is equal to0 so
+probability that this guy will be in
+group two is basically e to ^
+A2 Pi / e to the power a I where I
+values from 1 to 4 in other words e to
+the power A2 by one one by E the power
+A1 is e to the^ 0 that means 1 plus e
+the power A2 + e the power A3 plus e to
+the power A4 so something like that will
+actually give me the probability that
+this guy will be in group two and group
+three and group four and whenever
+whichever segments probability is higher
+I will put that person in that
+particular segment similar thing we can
+do with LDA also and I will not do that
+we can also break the model and see that
+how is the predictive model so I have
+broken the data set in training and
+testing created the model with the
+training data predict it with the
+testing data and finding out the
+confusion Matrix a similar job that we
+have done for logistic regression you
+can try out that and here if I run these
+four lines together this is the
+confusion Matrix gets created you can
+see that there are lots of of diagonal
+elements the overall accuracy is
+basically 50 + 3 53 and another 17 so
+around 70 so 53 + 17 70 out of how many
+out of 150 or what uh just one minute so
+training data is out of 150 70 out of
+150 is less than 50% which is bad so you
+have to find out some other demographic
+variables which explains the data set
+better and you have to try to improve
+your predictive modeling so once you
+predict better predict the uh
+segmentation which segment they will
+fall the targeting becomes much easier
+so that is what we will have done about
+uh logistic regation multi logistic
+regation we can discuss more about LDA
+in the next class with a small example
+on this data set itself I will share uh
+through three lines of code and we'll
+discuss that and we'll go ahead with the
+next module from the next videos thank
+you very much for being with me uh we
+will meet you in the next video once
+more thank you

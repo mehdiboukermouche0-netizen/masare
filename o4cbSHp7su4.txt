@@ -1,0 +1,661 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chat
+from VI mati kakur who is taking this
+course we have come a long path and we
+are now in week 10 and uh on this week
+and in the next week actually in two
+weeks we will be discussing about text M
+and various applications of text Mining
+and natural language processing in the
+context of analytics uh in the context
+of marketing analytics so text mining in
+the context of marketing analytics is
+applied in majorly applied uh because
+that uh with the with the uh I would say
+internate availability of people and
+information and digital uh Technologies
+being spread all over the world every
+person can express their feelings six pH
+their information so that's why
+information is getting generated from
+various corners of the world and often
+those uh information is unstructured so
+what is structured data and what is
+unstructured data that is something that
+we have to understand uh from an
+analytics perspective uh structured data
+are those kind of data which are uh kept
+in a tabular form which is well uh well
+put and I would say the various kind
+kind of statistical analysis can be done
+ready made that the data is ready made
+for any kind of statistical analysis on
+the other hand unstructured data is
+something which is not been given a form
+that can be used for data analytics yet
+so that is something that is a problem
+for a analytics person what he has to do
+is he has to convert the unstructured
+data to some form of structural format
+and then with that structural format he
+can do statistical analysis one of the
+examples of unstructured data is this
+text data so consumers or individuals
+create text data in the context of
+marketing quite a lot for example uh
+customers write
+reviews they can WR write reviews in
+let's say e.com or or trep advisor.com
+or various e-commerce websites they
+write reviews now these reviews text
+they are unstructured data you do not
+have a proper tabular format for this
+particular data to analyze this data you
+have to convert this unstructured data
+in some form of structural format and
+then you have to analyze another example
+will be pictures for example again
+various in influencer marketing it is
+very well used that people post pictures
+and you have to understand that whether
+the picture what what the picture is
+saying or what kind of uh brands are
+more prominent on those pictures and
+what is the level of prominence of the
+brand so all of these things will
+contribute towards the uh brand image
+when influencer marketers are actually
+posting their pictures so that is
+something uh that that excites uh
+marketing professionals and that is also
+one kind of unstructured data other type
+of unstructured data can be videos or
+audios so video and audio both are
+unstructured data where people take a
+decision that how I will actually what
+what this particular video is saying
+whether this video is uh uh uh saying
+some action or video is saying some
+product whether I can find out what kind
+of action is happening from this
+particular video and so on so there can
+be so many different types of insights
+that you can generate from this
+unstructured data and the whole world is
+filled with more unstructured data than
+structured data so structured data will
+only be created when we forcefully
+captured the data and put it in a
+tabular form but there if you capture
+10% of the world's data you are not
+capturing probably 90% of the world's
+data and that data is still lying ideal
+in various parts all you have to do is
+you to capture them change them in some
+way and create a structure data so that
+is something which even in the marketing
+context we have to do so customer
+reviews is one such unstructured data
+text where text is involved and we will
+do natural language processing and text
+mining to do that another places where
+the text comes up is blogs consumer
+rights blogs travel logs are created
+blogs are created whether these blogs
+are working well or blogs are good or
+blogs are bad that kind of thing makes
+sense and the classic application of of
+marketing of text mining in the context
+of marketing and text mining is is is
+let's say clickbait if you have heard
+about clickbait what is a clickbait have
+you heard about this kind of posts uh
+where people say that five ways to uh
+kill mosquitoes without using any kind
+of mosquito deant or 10 ways to become
+successful in the world without doing
+anything so these kind of posts are
+actually called bits where they are bits
+they are driving you towards them so
+that you click on them what happens is
+when you click on them you go to a
+website and then that website is filled
+with various kinds of advertisements the
+only purpose of this sck base is to
+attract traffic towards them and the
+moment traffic comes to that particular
+website they make some money that's all
+is their purpose now various uh uh
+various platforms like Facebook and ET
+Etc is trying to stop these clickbaits
+that how I can identify the
+clickbaits ahead ahead of time and then
+I can block them so that people do not
+click them or my the the the content uh
+I would say the the content that is
+being shared in Facebook the quality of
+the content does not go bad or often
+times violence identification if it is a
+picture or let's say new D
+identification if it is a picture all of
+these things can be done using various
+kinds of unstructured data mining text
+mining is done for clickbait Tex mining
+is done for sentiment mining for spam
+detection and various other stuff so
+here in the in the in the next few uh
+hours we will discuss about how we can
+use natural language processing and text
+finding techniques to to implement it in
+the in the real world situation now
+there is a difference between text
+Mining and natural language processing
+what is natural language processing it
+is a at the area of uh of uh computer
+science or Linguistics you can say where
+people try to find out how we talk how
+we
+write based on that information they
+will process some text in general text
+mining is the broad idea any text you
+mind that whether that has been made by
+human being whether that has been
+created by machines whether that has
+been created by some some some website
+writers any kind of mining of any text
+is text Mining and there are certain
+processor for that when you do the same
+thing text mining keeping in the mind of
+linguistic characteristics of the text
+that whether the guy is for example when
+I write I write my written text you will
+see that they are often grammatically
+correct when I'm speaking I'm not even
+completing a sentence
+sometimes I stay that okay this this
+this this this and then after some time
+I break the sentence and go on in a
+different context Al together so the
+sentences are also not full when we go
+and say something even for this
+particular course if you go and see the
+transcript of the course I think there
+are transcripts being created by nptl
+office so you go and see the transcripts
+of the text and not only my transcripts
+you can see any other prophet's
+transcript you will see that the
+transcript are not full sentences now
+that is a text that is getting created
+from the linguistic characteristics of
+verbal
+communication the same thing will be
+absolutely different when you just
+analyze the my emails my formal emails
+my smss my informal chats the type of
+linguistic characteristics that can will
+come up from this kind of text will be
+very different now when you do text
+mining keeping these kind of
+characteristics in mind it is actually
+natural language processing so how
+naturally we create language or we use
+language how that knowledge can be used
+while you are doing text mining to
+create insights about the text that
+particular domain is natural language
+processing now we have come up a long
+path in natural language processing but
+there are lots of other things that has
+to be done in natural language
+processing also so we will in this
+particular section we will discuss about
+that so NLP and some text mining methods
+and introduction is something that I
+will discuss in this particular class
+first so the what is
+NLP so natural language processing is a
+subfield of artificial intelligence used
+to Aid computers to
+programmatically understand the human
+natural language so that is the major
+goal what is the goal to
+programmatically understand the humans
+natural language and to process and
+analyze large amounts of natural
+language data so ideally there was
+always qualitative uh studies were done
+and in qualitative studies let's say a
+focus group discussion is happening five
+people are sitting in the room and
+they're discussing generally what we
+used to do is we used to take take uh uh
+pointers on them we used to record their
+particular audio whatever they're saying
+transcribe it and then there was one
+person who used to read and do content
+analysis on them so what kind of things
+are coming up by simple
+reading now see if there are five
+persons doing this job of creating
+information and there is one person who
+is getting the information from the text
+of five person's conversation then that
+is doable the moment it becomes 500
+persons or 5,000 persons or 5 black
+persons it becomes very difficult it
+becomes very difficult for one single
+human being to do this now you can say
+that okay why will I put one single
+human being I can put 10,000 human
+beings then the interum being
+reliability will go down so whatever he
+thinks person one the the analyzer one
+thinks as a positive sentiment and
+whatever analyze the two things has
+positive sentiment their level of
+positivity might be different their
+thresholds might be different and then
+the analysis will have some amount of
+bias depending on who is analyzing it so
+then to solve that problem we need a
+program but the program has to have
+human level understanding of of whatever
+being the being whatever is being talked
+in the
+text so a very a a word very good that's
+a very good can be it can be said said
+in various terms there can be sarcasm
+there can be really good and Etc so
+let's say I pass I I I give an exam and
+in that exam I scored very well 90 out
+of 100 or more than that I come and say
+Mom I have scored 9 out of 100 mom says
+very good very good beta very good so
+that is a actual very good pride and
+good sentiment positive sentiment comes
+up the same thing if I
+says mom I got 40 out of 100 I says and
+my mom says very good 40 out of 100 very
+good very good so that is basically a
+sarcasm that Mom is saying when I
+converted into text both are same no
+both are very good so if both are very
+good both of the same text then the text
+has to the program has to understand by
+listening to the context that whether it
+is a sarcasm or actually true which
+becomes very difficult for a human being
+it is possible
+a human being if you understand that 40
+out of 100 and then it very good comes
+in that means it is sarcasm a human when
+he reads the text you will understand
+but a program might not understand so
+you have to make the program understand
+in such a way as that he
+programmatically understands human's
+natural language and to process and
+analyze large amount of data so these
+two thing large amount of data program s
+can handle but program cannot handle
+humans natural language when these two
+things you try to uh bring in into the
+picture both are done at a suitable
+level of analysis then you are doing
+natural language processing
+well so data in question in this case
+can be any unstructured data it can be
+voice it can be chat it can be social
+media data Facebook book or any product
+or news so so this kind of data can be
+analyzed using natural language
+processing the history is way back in
+17th century so it it is being done for
+quite some time philosopher such as Lees
+and uh discards Place The Proposal of
+codes to relate different language so
+this is something that has been
+happening till from the 17th century but
+those theoretical there were theoretical
+understanding in
+1930s uh George art Roni using paper
+tape created the first bilingual
+dictionary so dictionary is also one
+type of natural language
+processing the other proposal by Peter
+Uh tronoski Russian was more detailed it
+included both the bilingual diud and
+rationally of grammatical roles between
+languages so slowly it evolved from 17th
+century then 1930 it was some bit of
+empirical work and slowly it evolved in
+1950 Alan Turing published the famous
+article Computing machinery and
+intelligence and had a mention of
+thinking capability of machine so now we
+are bringing in AI a little bit and in
+1980s first statistical machines
+translation systems were developed based
+on statistical model and probably in the
+1990s and ex we have used that in Google
+also the translation of language from
+one language to another language and so
+on so what is the application of NLP NLP
+can be applied in Gmail's Auto deply for
+example let's say somebody says shop we
+can uh we we came across a business
+problem there's a huge scope of Drive
+value research let me know if you're
+interested the moment somebody writes
+that it the see in Google at the bottom
+there are some text comes up
+automatically so you can just click on
+that and the reply goes up so yes I
+would be interested I am interested or
+not interested so these are Auto depes
+so how I can get this Auto depes you get
+that in chats you get that in emails so
+that is where natural language
+processing comes into the
+picture the same thing comes into the
+picture when you are typing so I'm
+working for data consultancy and then
+the services is all automatically
+written there so basically keyword
+keyboard next word prediction is also
+where natural language processing comes
+into the
+picture then Google translator so from
+language to Basha natural language
+processing will come to the picture then
+IMDb movie review if I want to know that
+what kind of genre it is or what kind of
+movie reviews it is coming up what I
+should do what I should not do it comes
+to the
+picture again article recommendation we
+have talked about recommendation engine
+but we have not talked about how based
+on whatever text you are reading how
+other uh articles which are of similar
+topic or of your similar interest level
+can be populated that we have not
+discussed that is also something that
+can be done using
+NLP another kinds of applications are
+spam email detection this is something
+that we'll do a case study on that Trend
+analysis we we can do probably or I will
+at least suggest that how to do it
+consulted chat chat text transcript
+analysis that is also something you can
+do to find out that whether people are
+working well or not what is the customer
+sentiment and satisfaction
+level what is the performance of the
+color what is the overall robot business
+problem
+identification all of these things
+basically customer Sy ment analytics
+what customer wants performance of the
+sales scholar all of these things can be
+done and then the movie review whether
+the movie has been positively reviewed
+or negatively reviewed what are the key
+themes where they are giving positive
+reviews what are the key things why
+they're giv negative reviews all of
+these things can be done using NLP so
+there are huge application of natural
+language processing in the context of
+marketing so when we do natural language
+processing there are certain steps the
+first step is pre-processing so before
+you do any kind of text mining you have
+to process the data so that it becomes
+usable what are the processes various
+types of processes the first job is
+clean the data so it is
+unstructured I would say raw data and
+data dump probably and you have to clean
+the data fast that is the first basic
+job that you have to do so how how to
+clean the data either you can get clean
+ask test that is the best
+available otherwise you remove htfl
+markup pictures and advertisement so
+htfl markup may carry information to
+which can be extracted for example
+whether it's is a heading or whether
+it's is a new paragraph or whether it is
+uh it is a uh Link email link or is a
+URL that kind that is actually given by
+this kind of signals BH those who have
+done a little bit of with h HTML will
+know so you might not want to remove
+that also if you want to remove so you
+have to take a I would say very very
+informed call that what kind of HTML
+markups I will remove and what kind of
+HTML markups I will keep in my data set
+so that I can create certain
+information for example let's say one of
+these things will be let's say let's say
+in a in a in any review there's a title
+of the review and then you'll write the
+whole text so it's a very good movie and
+then you give a explanation about how
+good it is now very good movie is the
+header that will come under
+Delta H1 markup and then the text is
+probably P paragraph So that H1 markup
+if you can copy it and analyze the title
+of the review separately and analyze the
+text of the review separately then you
+might get newer newer information so
+this is something that you have to
+understand then automate this with
+wrapper induction so you might not want
+to do all of this manually data cleaning
+you want to have a wrapper which will I
+will show you how to do it in the data
+mining
+process what else you can lemmatize a
+Stam for example many words have the
+same key for example let's say if I talk
+about
+uh I am eating I eat rice and I have
+eaten rice so eating eat eaten all are
+eat basically a verb the basic form of
+verb is so when we transform the data to
+the basic core form of the word that is
+called stemming or lemmatizing so that
+is that can be done that is something
+that we generally do to know that which
+word is most occuring so if I put eating
+eat and eaten to be different words and
+we try to find out what frequency or
+something we want to know that how much
+time people are talking about eating
+when they are giving a review of a
+restaurant then if I keep these three
+words different then they will be
+calculated differently but if I
+lemmatize them stem them and make all of
+this word to be it then I will know that
+the frequency is much higher for what
+people are saying so that kind of
+processing has to be done for example
+buyers buyer buying all of these things
+are related to buy so if I can lize that
+then we'll know that people are talking
+about buying a
+lot remove stop parts so there are lots
+of words which
+are which are commonly used I you he she
+am uh no not is not is also stoper but
+sometimes we should not remove that or
+let say uh let's say hi hello and there
+can be so many different kind of stop
+part so there is a stop wordss uh
+dictionary that has been created by many
+various uh various I would say
+linguistic professionals or linguistic
+researchers basically these are the
+words which does not contribute to any
+meaningful information in the text so we
+can remove the stop Parts while doing
+the text
+mining then find the named entities for
+example proper nouns name of place name
+of company name of people sometimes we
+want to filter that also depending on
+the situation we want to filter so if I
+say that Rahul and I has have went to
+this hotel and this hotel was very good
+and we have uh uh enjoyed a lot and this
+and that but this Nam Rahul has nothing
+to do in this whole text so I would
+rather not want Rahul to be in the text
+because this a proper noun and I have
+nothing to do with that so on the other
+hand when I am doing in other context
+this Rahul name might be useful let's
+say I am talking about a uh chat
+transcript I'm I'm analyzing the
+conversation of three four people so
+when we are Converse when three4 people
+are conversing with each each other whom
+I am talking to can be found out from
+that Rahul name so sometimes it will be
+useful sometimes it might not be useful
+you have to take a informed decision
+that when I will keep it and when I will
+remove this particular thing from the
+text I can resolve homonym also so
+synonym unification all the synonyms can
+be joined together part of speech
+tagging sometimes we want to filter out
+noun subjectives verbs separately for
+example a classic example will be uh in
+in in in the sentiment analytics let's
+say we often I ask my students to do
+parts of switch tagging because let's
+say if I ask you that how will you rate
+this particular
+course you rate this particular course
+based on the learning based on the
+delivery quality L based on the uh
+probably uh the attentiveness or or or
+the responsiveness of the uh
+team and various other things so now
+think about this thing the learning
+ability the learning the the the
+learning the delivery of the uh of of
+this particular uh course or the
+responsiveness all of these things a
+noun what is
+responsiveness it is a noun it's a it's
+a
+characteristics or let's say Quality
+quality is a noun product quality is a
+noun product quality is good good is an
+adjective so you responsiveness is very
+very very good or it's very
+highly uh very high responsiveness high
+is an adjective responsiveness is the
+noun so if I say that this book is very
+good the book is the noun and good is my
+adjective so often times we actually
+give
+sentiment of on a noun and the adjective
+gives me whether the sentiment is
+positive or negative and
+Etc so if I can tag them based on the
+parts of speech of the lines then I will
+be knowing that whether people are
+saying positive or negative about this
+text so that is something very important
+and we have to understand
+that so stop removal we have already
+talked about most steps are optional and
+application dependent so as I was
+telling again and again that you have to
+understand that you will not apply all
+these steps you will choose which step
+to apply which Step not to apply apply
+depending on the situation and I will
+show you in some situations some things
+will be applicable in some other
+situations something will not be
+applicable and many sentences steps and
+language dependent coverage of
+non-english varies for example if by
+chance if there are certain things which
+are written in non-english language then
+the sof parts will be different the
+natural language processing of the same
+thing when I speak in Hindi and the same
+thing when I speak in English my be very
+different and and and the stop Parts
+might not exist in in Hindi or let's say
+uh uh this this parts of speech tagging
+way of parts of speech tagging might be
+very different in Hindi and English so
+we to find out that it's a very language
+dependent activity the moment you shft
+the language the procedures the LZ and
+Etc might be different so that you have
+to think about when you do language and
+free and open source tool and way
+exist for most St so you do not have to
+code for most of these things there are
+already somebody has done created
+libraries we have been using libraries
+for various things so we will be using
+libraries here also you have to remember
+that marketing analytics course is not
+to create algorithms it is to apply
+already R made algorithms in the context
+of marketing so that marketing decision
+making becomes easier we are not
+algorithm creators we are users of Al
+already created algorithms
+then what is the text mining so this is
+how the structure data looks like and
+multimedia freet text and Hyper text
+each of them can be the source of
+information which is basically
+unstructured
+data so what we do here the first thing
+that we do when we do text mining is
+called creating bag of tokens so this is
+what where I will stop today after this
+particular slide and we'll continue in
+the next uh video so what we do first
+thing is we convert a document into
+token sets for example you see that in
+this particular thing nation has been
+used quite some time and then there is
+another word called civil another called
+word so each of the unique words after
+removing stop word and punctuations and
+these and that whatever the left we
+convert them to unique wordss and then
+the corresponding uni words frequency we
+also write so losses all order specific
+information and severely limits context
+so this is one way of analyzing but this
+generally limits the context of the data
+set and still this is though it limits
+the context of the data set this is one
+of the most used version of text Mining
+and we will discuss about this in the
+next video thank you for being with me I
+will see you in the next video with time
+frequency and inverse document frequency
+and how tokenizing can help in text
+mining thank you

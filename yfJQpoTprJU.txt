@@ -1,0 +1,807 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chat
+from vti kakur who is taking this course
+for you and we are in week 11 and uh
+today we will discuss this uh particular
+paper uh we so we were discussing about
+text Mining and sentiment analytics and
+I want to just show two papers which I
+have worked on I personally work on this
+area uh where we have applied uh
+qualitative analysis text mining
+techniques and quantitative anals
+together to create certain insights so
+this is something that is that I'm going
+to present in the next two videos and
+you will have an idea that where and how
+this kind of techniques can be applied
+in a real world situation uh if by
+chance if any of my uh audience the
+participants are uh faculty in somewhere
+then you will also get an idea that what
+kind of research questions are there in
+the market which are very both of the
+papers are very reccent 2019 paper and
+they will know that okay if these kind
+of things are there in the market then
+we can work on this and data science is
+an area where the Academia and the
+industry is merging together so whatever
+Academia is doing industry is doing
+sometimes similar sometimes industry is
+doing something probably better than
+Academia sometimes Academia is doing so
+there is a very very I would say sharp
+competition between these two groups of
+people by saying that what I'm trying to
+say is that if you
+actually understand or if you actually
+do some uh papers in this particular
+area also it will be suitable for the
+industry as well so given that as a
+background I will be explaining this
+part regular paper the name of the paper
+is explaining customer ratings and
+recommendations by combining qualitative
+and quantitive user generated contents
+so I will copy
+this and in let's say uh scholar.
+google.com so Google Scholar you all
+know this is a place where you have to
+find their various uh I'm sorry so it
+should be www
+do
+scholar.google.com
+so uh in in uh you can open scholar then
+google.com and you can just uh paste
+this one and you will find this paper so
+this paper is has been published in 2019
+in decision support system uh which is
+is in ABDC uh uh in ABDC ranking it is a
+Ester uh journal and it is pretty uh
+good Journal you can uh you can say and
+you will get the whole details here and
+uh not every organization or institution
+will have an access to this particular
+paper not everybody will have an access
+so if you by chance do not have an
+access then uh you have to uh I will
+share the version which is not the
+ultimately published version the uh the
+sharable version I will share with you
+or you can also search in Academia so uh
+you can search in Google like just like
+this and uh in research gate you will
+find a version of this particular paper
+so research gate I have my profile and
+in this profile if you go uh you can
+from uh it will come up now and uh there
+there's a option called download the
+paper so you can request the paper and
+you can get it from there so these are
+the two options to get the okay so here
+this paper is there so paper edited
+version of the paper can be found out
+from uh research kit so you this is the
+actual version but not everybody might
+have this actual version uh in their uh
+in their organization or institution
+they might not have access if they don't
+have access then research gate is the
+way now coming to the uh presentation
+that what this paper is trying to do so
+what is first of all we have to discuss
+that what is user generated content
+user generated content is any content
+that is created by the users of a
+website and it when I say user generated
+content it can be text it can be any
+pictures it can be any videos it can be
+blog posts reviews everything is user
+generated content now often time this
+user generated content is a unstructured
+data they are not structured data so if
+they are unstructured data if I have to
+do any kind of mathematical analysis or
+unstructured data till now we used to do
+content analysis kind of techniques in
+marketing research which is manually
+processing this particular things and
+try to see that what is coming up or
+what is not but in in in the in the age
+of marketing analytics we can do that uh
+in a in a non-manual way as well in a
+machine uh generated automated way as
+well so we can process the user ated
+content through mine to create certain
+insights which are quantitative insights
+and those quantitative insights can be
+betterer used in the analysis part to
+create certain actionable uh insights
+for the organizations which can which
+they can with which they can do
+something so the content of this
+particular presentation will follow
+introduction and then project outline uh
+research questions the model of the
+project then the text mining process and
+method methology and whatever findings
+we got along with the conclusions so
+this is what we I will be discussing in
+the next half an
+hour so now let me discuss about this
+what is as I told user generated content
+in the context of uh internet when
+internet has gone up that this kind of
+user generated content has gone up like
+anything and one of the very important
+user generated content for marketers is
+whatever customer gives as reviews or
+ratings those kind of stuff becomes very
+important now what is the difference
+between a review and a rating so if you
+if you remember if you just go and see
+any Trip Advisor data you will see that
+in a Trip Advisor review people post it
+like this so
+uh if I try to uh show you just one
+minute
+so yeah so if I try to tell you here so
+let's say this is how looks like this is
+the usern
+name then the user picture then the
+title of the
+review then the rating star rating
+then the text of the
+review we also get certain attribute R
+rating like service you remember service
+value for money and then
+location and then slip quality people
+rate these things as
+well and some other ratings so I also
+get the
+date I also get date of
+travel so this is date of review posting
+this is date of
+travel and I also get how many likes he
+has got how many likes or how many
+helpful and whether there is any message
+from
+the company or in this case the hotel or
+not so that also we get so just just
+think about in this text this is
+qualitative data this is basically the
+review on the other hand this is
+basically the rating which is
+quantitative and both have some kind of
+information quent in it also these guys
+are
+quantitative this guy is this title of
+the review is qualitative by chance I
+get certain information about this us
+username his
+name his country this can be
+qualitative but uh his experience or
+total likes that he has got or total
+followers that he
+has these are all
+quantitative so in all I'm trying to say
+that there are mixture of quantitative
+and qualitative data available in the in
+the reviews and one has to find out
+Insight from both of these quantitative
+and qualitative data so consumer ratings
+is quantitative consumer
+recommendations are also quantitative
+and these are the two information which
+we actually play and they are important
+because they're important performance
+indicators uh they're useful for
+measurement of customer satisfaction and
+their source of information for
+potential uninformed customer so a
+customer who does not know about this
+hotel or the service or the airlines
+let's say if it is Airline uh service
+this particular paper was on airlines so
+they can get information from these
+ratings and the recommendation behavior
+of the customers other customers to take
+a call that whether they should join
+this particular service or not or they
+should buy this particular Railways
+tickets or not so that kind of
+information can be generated through
+this this particular user generated
+content
+so how that helps that any customer
+perception if it is a happy customer
+they will give positive feedback and
+there if it is a angry customer they
+will give negative feedback that's
+obvious and more and more customers are
+engaging in sharing information on
+online platform there are various
+reasons for that some customers feel
+that they it is their moral obligation
+that they should do this this is
+something that they're doing good for
+the whole world some people just want to
+have their
+voice uh Listen by somebody else they
+want somebody else listen to them they
+are egocentric they the person they
+think that they are the major the most
+important person of the world and
+everybody should listen to them and
+that's why they they post then there are
+certain other people who think that uh
+that that uh if somebody else a group of
+people are saying positive I have to say
+negative so they always want to stand
+out of the crowd so there are various
+kinds of motiv ation for which people
+actually speak out in the online online
+reviews not always those those those
+reviews are true sometimes those reviews
+are biased also but we have to take care
+of that and organization should focus on
+dealing with both positive and negative
+reviews so you cannot say that negative
+review will not be there even if you are
+a very very good uh service provider so
+as an organization it is important for
+you to understand that how to deal with
+positive and what is the way to deal
+with positive and negative reviews you
+have to understand very few things for
+example in the first part of our uh of
+this marketing analytics we told that we
+have to understand that what are the
+features that are important for people
+while they are reviewing then I can also
+understand that what are the emotions
+that generally come out which is related
+to positive review or negative review
+why these emotions matter because if by
+chance if I can uh tackle those emotions
+through through communication strategy
+through my uh service add strategy and
+Etc if I can't tackle those those
+emotions then there is a chance that I
+will be heavy for example for a very
+very very easy example I want to say
+let's say lots of people who goes in
+Airlines domestic Airlines at least in
+India will be people who are working in
+some organizations in their mid uh 30 to
+uh so 30 to 50 years of age that will be
+probably the major
+chunk now if that is the case that there
+are lots of people who work uh as well
+these are the people who might have
+Nostalgia as a important component and
+they spend two three hours in the uh in
+uh sitting idle in the in the uh
+Aeroplane and if there is something we
+can do to reduce the stress level while
+traveling reduce the make them more
+happy while traveling that should be
+done so one of the key or Brands which
+which actually attachs to Nostalgia if
+you remember is like the uh uh paper
+board paper board is an uh is a
+particular Beverage Company uh beverage
+brand basically which which sells
+products which are related to Nostalgia
+so certain organizations certain
+airlines has created a tie up with this
+paper board just to make sure that their
+products are available on uh uh in the
+flight on board and then that particular
+products will create certain kind of
+nostalgia in the consumer's mind which
+might have a positive uh positive uh
+fluence or positive I would say positive
+uh perception about the airline as well
+so this is how they are trying to create
+a image or trying to create a uh I would
+say a positive experience in the
+customer's mind which might help now to
+know this they have to understand that
+who their customer is what they want
+what what other the products they are
+looking for what kind of emotions
+they're lacking which or what are the
+needs of their emotions this kind of
+information one so that can be found out
+from this kind of a analysis so in this
+project we have combined both
+qualitative and quantitative user
+generated content of online Airline data
+online Airline data means whatever
+reviews has been posted by Airlines to
+understand what explains customer
+ratings and
+recommendations so our project outline
+looks like this so first we have done
+text mining then text analysis like
+finding the aspects of core services and
+augmented service aspects and then
+analysis of different context and
+relative importance of service
+attributes and emotions vary for
+different uh types of customers based on
+the service context so this is something
+that we try to focus
+on what are the research questions now
+what is core service and what is
+augmented service this is something that
+we have to understand there so for every
+service that we deal with there are
+certain things which the service is
+trying to provide and there are certain
+things which is add-ons for example if
+you go to a movie the the movie viewing
+experience is the core service and the
+food and the checken and and let's say
+uh certain the all other uh amusements
+uh Kids Zone within the movie theater uh
+in the waiting Zone all of these things
+or let's say the add-on uh five star
+kind of a experience in terms of uh
+sofas and Etc these are all add-ons and
+these all addons are augmented service
+they are not core service so core
+service are the basic benefits of a
+service provider so in case of
+restaurant it is a food which is the
+basic uh so whatever I pay and whatever
+I get that food itself is the basic core
+services but the ambience the music the
+live music that is going on or let's say
+the the the service that you get the
+valid parking that you get all of these
+things are added addon service these are
+augmented
+a particular restaurant might run even
+if these guys things are not there or
+some of these things are not there but a
+particular restur will not run with if
+the food is not there so in our context
+we try to analyze how the core and
+augmented service aspects impact
+customer satisfaction so which one is
+more important even if you have 10
+augmented service aspects which aspect
+is more important or if you have three
+four core things that you are providing
+which part of the core service is more
+important so food quality or Food
+hygiene or food taste when I talk about
+food what of the food is important we
+have to discuss that so do the ratings
+given by uh about the code and augmented
+service aspects explain customer
+satisfaction is something that we are
+trying to discuss next research question
+is also Rel to sentiment and emotion so
+not only the ratings also whatever the
+text is there from there I can find out
+sentiments not only the overall
+sentiment but I also find out there is a
+way that we are trying to deal with I
+will discuss that I am also trying to
+find out the aspect wise sentiment so
+till now we have discussed that how will
+I find out the overall sentiment from a
+text using NRC or being or any library
+but here I'm discussing how to find out
+the aspect Wise information so so this
+is to the overall sentiment and emotions
+explained in textual reviews and the
+next research question is does the
+sentiment related to a for an augmented
+aspect these are the two things that we
+are trying to find out so what is the
+overall sentiment and emotion overall
+sentiment and emotion is exactly what we
+are doing in the last class take pick up
+a survey pick pick up a particular
+review find out the overall sentiment
+and eight emotions so emotions can be in
+amation or in a singular form in order
+to express distinct psychological
+process in consumer
+mind uh there are certain emotions which
+has High explanatory power high high
+arousal we call them for example anger
+fear they are high arousal and there are
+certain others like trust anticipation
+which are low arousal so when you have
+anger or fear the the action orientation
+is much more you want to do something on
+the other hand trust and anticipation is
+not so much action oriented they are
+more internal you you want to stay calm
+after doing this the textual reviews
+represent customer experience about his
+her service experience so for examp
+that's why from the textual review we
+will be trying to find out these
+sentiments and emotions and as I told
+sentiment and emotion not only for the
+overall context but also for the each
+service aspect wise context can be found
+out and I will explain how that can be
+done uh so consumer tends to express
+their feelings on the service as to
+textual reviews also core service asps
+have different explanatory power than
+augmented service aspects so core and
+augmented guys might be different we
+have to deal with with that the last
+research question is that whether this
+can also be uh used in uh the predictive
+model so how does the aband and
+exploration power change based on the
+model of the service so if the service
+in this particular context we are
+discussing about Airlines and in
+Airlines there are lowcost Airlines and
+full service Airlines whether this
+relative importances change depending on
+what kind of service it is is something
+that we will be discussing in this
+particular
+video so let me just explain what I have
+done so this is the text mining process
+we did have done it initially so first
+we do text reprocessing so then we do
+feature generation so this is something
+that is important so let me just explain
+how I have done this so what I've have
+done is I had the raw text
+so basically these are
+reviews from there I did pre-processing
+and created the clean
+Corpus so here the procedure is
+pre
+processing and I created the clean
+Corpus so using this clean Corpus
+I found out the term
+frequency which terms are more
+important Bas based on TF IDF I find out
+which terms are more important and based
+on term frequency inverse document
+frequency I found out the top 500 Words
+so there top 500 wordss are noun
+specifically and and also P tagging
+parts of speech tagging there is a POS
+tagger Library available so using that
+POS tagger Library I have done POS
+tagging and I found out that top let's
+say 500 nouns I forgot this number top
+5, 500 or 200 that you find out in the
+paper that many nouns now why nouns
+because people give reviews on nouns
+they explain a noun using an adjective
+this is also something that we have
+discussed so I am a good boy boy is a
+noun good is a adjective this hotel is
+very clean hotel is the noun clean is
+the adjective so by using the adjective
+they want to explain the noun so that's
+why the nouns are the ones which will
+talk about that what is the thing that
+they are discussing so from there we
+found out let's say six
+aspects based on which people are giving
+reviews manually this process is is
+manual for example somebody is talking
+about let's say charges and price and
+discounts and so the that means that
+they are talking about the price overall
+thing that they're talking about price
+then there somebody is talking about
+let's
+say seat comfort and let's say leg space
+and and seat size and
+cramped uh so this cramp is a is a is a
+adjective something else let's say um
+anything which is seating seat anything
+that they're talking about seat or leg
+space or space all of these things are
+practically talking about comfort so
+that will come to the comfort as a
+variable so similarly we have created
+six aspects so those six aspects were uh
+basically we have taken around 41,382
+customer reviews of 362 Airlines and
+from 158 countries so pretty big data I
+would say
+and uh the customer rating was in a 1 to
+10 point scale uh satisfaction rating
+and recommendation was 1 Z which is uh
+whether it was positive or neg whether
+whether somebody has recommended it or
+not something like that and in our study
+we have used nercy uh what so forget
+about that we'll discuss about that and
+these are the service attributes and
+these are the Ws that we have created so
+if you have checked this thing you will
+know that these are the words that we
+have
+created so the words are basically
+punctuality food and beverage Comfort
+stuff Behavior inflight entertainment
+and checkin and corresponding you will
+see that these are all nouns that we
+have got for food and beverage food meal
+drinks water breakfast some of the nouns
+that I have got and then for time of
+hour uh I got uh boarding time hour
+minutes delay uh day arrival departure
+so these are my basic nouns that I have
+got so similar things I have got here
+for each of these particular service
+aspects now next Once I have created
+this bag of wordss the method is like
+this once I've created the bag of words
+let's say from these six aspects aspect
+one aspect two aspect three aspect four
+aspect five and aspect six is there and
+correspondingly aspect
+w11 W12 and W13 explains aspect one w21
+w22 w23 and w24
+express Express aspect two and so on
+let's say that kind of a thing is there
+now what how I will find out aspect wise
+so let's say this is my reviews the
+overall review of a hotel has let's say
+around
+10 uh 10 sentences
+out of
+these there are four
+sentences there are four sentences which
+has any one of them one of w11 W12 and
+W13 any one of them is occurring in four
+sentences out of these 10
+sentences so that means that these are
+the four sentences which are talking
+about aspect one the sentiment of this
+particular thing is basically the
+sentiment of
+A1 then similarly I do it for A2 A2
+let's say there
+are seven
+sentences and there are some senten
+which are common in both these places
+there can be some sentences which are
+common in A1 and A2 so seven sentences
+are there which has w21 w22 w23 and w24
+any one of them or more than one of them
+doesn't matter at least one of them so
+the this seven sentiment sentences
+sentiment is basically the sentiment of
+A2 now this is how we actually create
+that and then we do a pilot with some
+sample to see that whether at a vague
+level it is coming properly or not we
+have done a uh done a pilot in in in
+terms of ask some some researchers to uh
+to rate it manually by reading it and we
+check that whether the correlation is
+coming pretty good or not and that we
+found that they are coming so based on
+that I found out the sentiments so what
+did I find out in total I had the
+overall
+rating and I had the recommendation
+overall rating of a hotel of a airline
+is in 1 to 10 point scale recommendation
+is
+01 so then I had the overall
+sentiment I had eight
+emotions and I had six aspect wise
+sentiments and I also had if I not wrong
+four ratings which is quantitative
+ratings so this is the whole data set
+that I have
+created where these two over my y
+variable and these are all my X
+variables so this you can do this can do
+by by so the the by uh getting the data
+from the internet this we have discussed
+in the last class this we have discussed
+in the last class this anyway you will
+get from the review from the internet
+this is something that I'm asking you to
+do on your
+own okay so create the bag of wordss
+based on those bag of wordss find out
+that which can I subset the whole text
+in a smaller set based on sentences and
+then find out the sentiment so this is a
+challenge that I'm giving to
+you so once you can do that I have this
+model so model one model two model three
+in the model one I had only quantitative
+ratings of let's say value for money uh
+comfort and Etc the quantity one to 5%
+skill rating that customers have given
+that in model two whatever was there in
+model one along with that overall
+sentiment and emotions has also been
+included and in model three the aspect
+wise sentiments was also included and I
+have two outcome variables overall
+ratings which is 1 to 10 point scale and
+recommendation
+Behavior so this is how the model talks
+about if you carefully see that in in my
+first thing if I if I carefully see in
+the first thing just one minute I'll
+open this
+okay there's a pain here also you know
+first thing you will see that in Model 1
+1.1 and model 2.1 we have only taken the
+overall ratings and I can see that value
+for money is the most important
+attribute the next most important
+attribute
+is kabin Staff rating actually right so
+kabin staff reading is the second most
+important attribute and so basically if
+you can
+say value forting is
+core this is a core thing that you
+expect food and beverage is
+augmented inflite entertainment is
+augmented seat Comfort is probably I
+don't know so if just check I think uh
+seat Comfort might be uh probably core
+also and this is also core so these
+three things is basically you need so if
+you see carefully that seat Comfort
+rating so intercept is42 seat Comfort
+rating is coming up uh to be 37 and 0.5
+and then uh then is C stuff rating which
+is. 53 and 86 so the these three guys
+are the most important attributes so
+obviously code attributes are more
+important than augmented attributes this
+is something that I get from model 1.1
+and model
+2.1 so three star means basically p is
+smaller than
+0 uh three star means p p is smaller
+than
+01 that means three star and two star
+means up that is a significance level if
+if you have done regression you will
+understand this and uh two star means p
+is smaller than 01 and one star is p is
+more than
+05 so this is the result that we have
+got and the adjusted R square was. 56
+which is good enough so as we included
+the other attributes slowly the adjusted
+R square went up okay so adjusted
+oroscope went up and in this particular
+case it's a this is linear regression
+because 1 to 10 point scale this is
+logistic regression because
+recommendation behavior is uh one Z all
+the vif of my model is less than four so
+no multicolinearity
+so that is something that is also taken
+care of some of them are very close to
+four so you can also you should we
+should probably also check in a uh 2x
+two model that whether there is coming
+up or
+not now when I included the emotions
+what I found out is obviously positive
+emotions will be positively related
+negative emotions will be negatively
+related that is obvious there is nothing
+new to say but what is more important is
+the most overall rating explains a lot
+first of all in both the cases but other
+than that if I see the ratings the major
+important contributing emotion is
+disgust if you
+check which is a very uh I would say
+interesting observation that how come
+discuss and in case of uh positive
+reviews
+joy joy more related to recommendation
+less related to satisfaction because Joy
+might not come from the service provider
+it can be from the experience of your
+friends who are traveling with you also
+but disgust is a very major variable so
+you have to find out that people should
+not be very uh very I would say
+dissatisfied with your behavior disgust
+comes from what disgust comes from uh
+let's say something that you don't like
+like at all it's not like anger you are
+not angry to some person you are
+sometimes you disgust means you are uh
+disgusted with the overall experience of
+this particular thing so that becomes an
+important variable as
+well next when I include the aspect wise
+ratings we have to think about that when
+when we include the aspect wise ratings
+we find out that uh punctuality so the
+most important is again .76 here 1.21
+which is related
+to uh that is most important right so
+punctuality is 03 this is .13 Comfort
+sentiment so
+sentiment the most important one is
+Comfort if you can see again core and
+then the other ones the probably food
+and beverage one is the second most in
+terms of
+the sentiment involved which is
+augmented
+so in case of all I can say that in case
+of sentiments in case of text when
+people give rating the code aspect
+becomes more important when people write
+something the augmented aspects are also
+important because you see beverage
+rating has quite a good .19 38 in
+comparison to others and then inflite
+entertainment is uh .16 and 28 which is
+good enough which is almost comparable
+to let's say Stu vavor which is0 2 and
+.29
+so here in case of sentiment augmented
+Services also becomes pretty important
+so this kind of an information I can get
+so what are the conclusions core aspects
+of service have stronger positive
+relationship with customer satisfaction
+than uh augmented aspects so anciliary
+aspects which is one the relative
+importance of concrete service aspect
+such as value for money is higher in
+case of lowc cost Airlines so we have
+also done comp of low cost and high cost
+you can see in the paper the relative
+importance of abstruct service aspects
+such as seat Comfort uh staff behavior
+and uh food and beverages INF interment
+Etc is higher in full service aspect so
+there were some differences we found we
+have not showed this particular result
+in this discussion you can see it in the
+original paper that when you talk about
+the same models in the context of uh
+high low cost Airlines and full service
+Airlines the importance has changed
+what are the managerial implications
+what can I do with this if I know that
+for which kind of service aspects which
+things are important which which which
+product or service aspects are important
+in my context then I can put more money
+more importance on that and I can also
+create an automated way of finding out
+from how from text which aspects are
+important so rather than doing a Content
+analysis it's not possible to do a
+Content analysis in 41,000 data points
+so we can do it in a one go so that is
+how is probably this particular paper is
+contributing I will see you in the uh
+next video thank you very much and uh
+see you

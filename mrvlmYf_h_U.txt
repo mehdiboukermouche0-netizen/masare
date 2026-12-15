@@ -1,0 +1,166 @@
+[Music]
+hello everybody uh welcome to marketing
+analytics course uh my name is Dr shagat
+chatarji I teach in vinod Gupta School
+of Management IIT kakur and I will be
+taking this course for you under nptl
+online certification courses so this
+particular video is an introduction
+video before we start our course we will
+actually explain about this particular
+course what you can expect from the
+course what kind of prerequisites are
+required and Etc so the presentation uh
+looks like this and uh the cons Concepts
+that will be covered in this particular
+presentation will be the why this course
+the learning objectives of the course
+pedagogy course outline and a little bit
+of in introduction about
+myself uh so why this
+course so this is a course which is
+mainly designed for people who has a
+little bit of idea about marketing
+management M so they have done marketing
+management course in their college or
+somewhere else and who also have done a
+course on introduction to business
+analytics now in the real world
+situation uh business analytics often
+times is used in the concepts of
+marketing as well and this particular
+course is actually targeting to marry
+these two uh areas marketing management
+and business analytics so I will expect
+that the people who will be taking this
+course might have a little bit of idea
+about both of these these things and we
+will combine various concepts of
+marketing and business analytics in in a
+storytelling and problem solving
+approach so this course is not targeted
+towards making a data scientist or or or
+any kind of uh person who is very high
+in technicality uh this is a course
+which rather than making a person a data
+scientist will most focus on how uh
+business analytics can be used in
+marketing problem solving and also often
+times we need storytellers in the in the
+industry so we'll try to actually make
+sure that we can create a little a few
+storytelling assignments or we can uh
+have a little bit of Storytelling
+outcome out of this particular course
+and uh they generally in marketing so so
+though in business analytics we teach
+many various techniques in marketing
+generally all these techniques are used
+sequentially sometimes it becomes a
+sequence of quantitative approaches uh
+joined in a threade of analytics so that
+is what we are trying to do also so if
+you have a broad problem how to break
+that problem into small small pieces and
+each of the pieces how you can solve
+using uh analytics to solve a broader
+marketing problem is something that
+we'll focus on the learning objectives
+are like this you have to identify a
+marketing problem as a sequence of small
+questions as I told so that is so
+breaking up how you can break up the
+whole marketing problem in small
+problems is the first thing that we'll
+learn and we'll then learn that for each
+of those problems how we can solve using
+what kind of tools what kind of data set
+is required whether the data set is
+available in your company whether the
+data set can has to be brought from
+somewhere else all of these things and
+we will properly apply the various
+available tools to Cho and choose the
+best one if I have multiple options
+available which one works best is
+something that we'll try to find out
+from this one and then we'll also try to
+find out a marketing story as I told
+that you have to create a story story is
+a very important part of marketing so
+will try to create a marketing story
+using this uh machine learning tools and
+Etc and at the end we'll try to solve a
+problem and a marketing analytics
+related
+project what will be the pedagogy the
+pedagogy will be we'll have 30 hours of
+video lectures uh and then there in this
+particular video lecture major Focus
+will be given on the Hands-On part and
+less Focus will be given on the theory
+part we will expect that a little bit of
+theoretical knowledge we will have both
+in terms of of marketing management and
+business analytics so major Focus we
+will provide on the handson part and the
+handson will happen in our art
+programming to be precise and in Excel
+so some basic problems will solve in
+Excel and some broader bigger problems
+we try to solve in our programming uh
+you don't have to worry we'll actually
+uh give a little bit of recup of our
+programming before we start and that
+will be the major part of the pedagogy
+and student participation in the
+discussion forums is is a must because
+that is where you learn so Mar
+management subject or marketing
+analytics related subject cannot be
+learned or should not be learned I would
+say alone it should be learned in group
+so if even if you can create a virtual
+group where you can discuss with people
+that will be great we'll create such
+kind of forums for
+you the course outline looks like this
+so uh we'll have around uh so
+introduction to Art programming is where
+we'll start uh we I will give you a
+brief about our programming even if you
+do not know about that and then we'll
+talk about customer uh ask customer need
+wants and desires customer value we'll
+use conject analysis for that and then
+we'll talk about a little bit of
+segmentation targeting positioning
+demand fusting pricing which is a major
+part marketing mixed models and
+advertising models recommendation system
+when we come to the retail story
+recommendation system and Market Basket
+analysis rfm analysis is something that
+will uh focus on then in the Telecom
+we'll focus on customer chant customer
+lifetime value management something like
+that and then we'll also focus on in the
+in the online World there are lots of
+data available which is US user
+generated content so we'll focus on text
+Mining and sentiment analytics of that
+uh how text maning can be also used in
+product Innovation management uh we'll
+also focus on that and at the end social
+network analysis so this is a more or
+less what we'll cover in this particular
+course and uh about me uh I'm assistant
+professor of marketing and analytics in
+vome as I told I'm a b from this
+institute Tic kakur and uh I am a PhD in
+marketing from I am Bangalore and I have
+done quite a bit of consultancy and this
+is the link where you can know more
+about myself that's all for the
+introduction I would love to see you in
+this course thank you

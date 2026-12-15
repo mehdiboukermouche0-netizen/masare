@@ -1,0 +1,536 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag jatar
+from vti kakur who is taking this course
+for you and this particular class which
+is in week n last session we'll discuss
+about survival analysis in case of
+customer charm
+so what is survival analysis so you will
+see that this is a survival probability
+curve so it is actually talking about
+that every time period if you are if you
+are alive today what is the probability
+that you will be alive tomorrow what is
+the probability that he will be alive
+day after tomorrow and so on 2 Days
+Later 3 Days Later 4 days later so how
+much is the probability that over a
+certain period of time you're you you
+will be alive and and this is something
+which is important to know because
+certain times it is in the context of
+let's say uh customer uh lifetime
+calculation that what I will take as my
+customer lifetime this is something
+matters so survival probability you see
+that initially 80% of uh guys survive
+Beyond 7 years and then at this point
+which is the Green Point the it is 50%
+of guys who is surviving after uh 8
+years so are and the car is basically
+the expected survival time so if I can
+give you information like this that the
+probability the
+probability that you your you will your
+lifetime lifetime L is greater than T if
+I can give this particular probability
+that what is the probability that your
+lifetime will be greater than T so that
+is particularly this particular graph so
+that that is that is something that I'm
+giving and then T
+into this thing summation of that or in
+this case integration of that if by
+chance if it is uh if it is uh uh uh
+continuous
+distribution that is basically the your
+expected
+lifetime so expected lifetime so if I
+can by chance get this particular
+probability if I can find out what is
+the expected lifetime then that is
+something that I can use for customer
+lifetime value calculation because you
+see that whether I can do do the
+calculation for 5 years or 6 years or 10
+years what is the value that I will do
+is sometimes come from here this kind of
+an analysis that how much you are
+considering as expected lifetime so
+there are various other case where these
+particular things apply for example it
+can also be apply that how much will be
+the time taken before you die if you
+have Corona virus let's say so in in
+certain cases which is much low in
+certain virus cases it is must low in
+certain viruses cases it is much high or
+how much time will this particular thing
+uh what what will the probability so
+let's say in general we have a
+probability of living up to 60 years 70
+years 80 years but given that you have
+this
+particular disease what is the
+probability that you will leave and how
+that changes how that probability
+changes over time so let's say if there
+are two curves which looks like this
+this is for
+probability this is time this is for
+curve one this is for curve two which is
+group one and group two you will say
+that as time increases as you get gets
+older your probability of living comes
+down obviously but for C1 group of
+customer who let's say are cancer
+patients are much lower than people who
+are not cancer
+patients
+and and here the ratio is the odds ratio
+not exactly ratio the hazard hazards
+ratio is much less and here it is much
+higher let's say so once you get aged
+the impact of cancer on your probability
+of living is much much higher and that
+is something that we sometimes want to
+see now in this case it is not cancer
+we're talking about customers so given
+that there is some service failure the
+older customers will be having higher
+chance or the loyal customers will have
+higher chance to stay back and non-loyal
+customers will will be having higher
+chances of going away so if I can get
+find out that loyalty curve and if can
+find out that what are the various
+aspects which impact your decision of
+staying surviving as a customer or not
+surviving as a customer or staying in
+this particular company or not staying
+in a particular company then that can be
+analyzed using using this survival
+analysis techniques so what are the key
+issues the key issues are so how the
+likelihood of a customer CH changes over
+time
+and determine the potential intervention
+point so at what point you should
+intervent and questions if it can answer
+is how many years months on an average
+do the customer stay so if I do not do
+anything how many time how much will do
+the customer in my service and how long
+do male customers stay compared to
+female customers so is there any
+difference between gender is there very
+difference between nationality is there
+any any difference between One customer
+group and another customer group so this
+is something that I can try to find out
+using uh this particular technique and
+is our understanding of customer life
+cycle accurate with reality so this is
+something that I can also try to find
+out that whether whatever we understand
+about the customer life cycle is this
+the case also so survival regression
+allows us to apply a model to the
+survival analysis to predict when an
+event is likely to occur so these are
+basic issues in which this particular
+analysis technique works
+what are the key issues what we can do
+with it so we can model the relationship
+between customer CH time and other
+customer characteristics this is
+something that we can do and we can also
+question answer this kind of questions
+that what is the probability that this
+customer who is a female non- senior
+citizen with dependence will stay for
+two years and what are the significant
+factors that drive CH this kind of
+answers I can give so there are
+basically the lots of applications in
+telecommunication this is a hugee
+application it has application in
+Insurance mortgage mail order catalog
+retail uh manufacturing and public
+sector so there are lots of places where
+it has a so for manufacturing it has a
+application is lifetime of machine
+components in public seties time
+intervals to critical events in retail
+time till food customer start purchasing
+non food and so on now we have two
+estimation techniques one is klar Mayor
+which is very B basic which says that
+the probability of staying back is
+nothing but the probability of leing
+given that you have lived the first time
+so it is saying that every time period
+the factor that you will be living in
+time period two is independent of
+whatever was your probability that you
+will be living in time period one but so
+switching so from time period one to
+time period two this switch will not
+depend on the probability of time period
+0 to time period 1 so that is something
+that they are saying that it will
+survive from time period 0 to time
+period one has no impact that you
+survive that you will time period two
+given time period one but it is also
+saying the math is also saying that the
+probability if they are not independent
+then the probability that it will
+survive time period 2 is time period 0
+to 1 into time period 1 to
+2 fair enough probability of one is
+probility of 0 to one this transition St
+transition
+probability of three in that case is
+probity of 0 to 1 into probability of 1
+to 2 and then probability of 2 to 3
+these State transitions so then
+probability of T is basically
+probability of T minus1 into probability
+of T minus1 to T this state transition
+will happen so then if I go on doing
+this maths then probability of T is
+nothing but probability of t - 1 into 1
+- DJ by NJ what is DJ DJ is number of
+deaths at that time
+period and NJ is total number of
+people so that is what this particular
+formula is
+saying if you check this formula this
+formula is saying that that St that your
+survival rate is nothing but Sur at T
+minus 1 into 1 - DJ by in so that is the
+formula DJ is number of De so this is a
+probability of being de one minus that
+this is probability of being remaining
+alive so the probability that you remain
+alive up to J minus
+one J minus one time into J time periods
+probability of remaining alive is the
+probability that you will be alive till
+J time
+period f
+and then the hazard rate is the change
+of this death rate nothing but the
+change of log of this by log because
+this this a probability which is very
+small number 00 something if you take
+log it becomes a little bit of
+handleable log likelihood we used to
+take that's why that if we take log this
+001 becomes 10^ minus 6 so log of 10 ^
+minus 6 is basically minus 6 that minus
+6 number is still handleable then 10us 6
+which is a very small number so this is
+called Hazard rate the rate of change of
+log of likelihood of
+survival rate of change minus
+DDT of log
+of log of what log of survival rate so
+survival rate is basically probability
+of surviving so that is some it's a
+non-parametric method we can calculate
+and then we can calculate between two
+groups and show that one group has
+higher Hazard rate than other group so
+one group's rate of survival drop is
+much steep other group is not so steep
+if that is the case then I can say that
+these two groups are
+different another method is basically C
+proportional Hazard method which is say
+that this Hazard rate is not only
+dependent on time but also dependent on
+many other factors and these X1 X2 are
+those factors so instead of two groups
+groups you can take multiple groupings
+like age gender income
+together and say that all of this
+impacts the hazard rate so all of this
+impacts the rate in which you will drop
+so in general your probability of living
+third year fourth year fifth year is
+this much but if you have from high
+income group your hazard rate is much
+lower than a lower income group in lower
+income group the probability of
+surviving over some number of years
+drops in a much steeper way drops in a
+much steeper way so which looks like
+this if I normally the
+probability of living at certain time
+period is high at zero time
+period slowly as you go on Aging the
+probability gets dropped fair enough
+this is the probability of living this
+is time slowly it goes down makes sense
+if I if you are a age of 95 the
+probability that you will e live 96
+years is much
+lower goes down but this going down rate
+if it is average for rich people and
+educated people and informative people
+this is this and for poor people it
+might be a little bit much lower than
+that so this this is the change the
+change is much steeper here the change
+is much flatter so this case in the
+lower case the hazard rate if I say H1
+in the upper case if we say H2 H2 is
+much lower than H1 the hazard rate is
+lower so that is something that I am
+trying to say here that if the hazard
+rate is lower or the ratio of Hazards is
+lower than one then there is a reduction
+of Hazard if the other case there is
+increase of Hazard so there are two
+Hazard functions that we find out and
+then we try to check that the hazard
+ratio we try to find
+out and you can read from this
+particular link about more about the
+survival analysis but I will just
+quickly show a uh study which is for
+which you have to open this S.R file so
+there are four libraries I called the
+library you have to install these
+libraries before if you do not have them
+and the data that I will be using is
+basically the ovarian data it's ovarian
+cancer data already inbuilt in us and if
+you want to have a glimpse of this data
+it has 26 observations of six variables
+and this guy is the foot time foot if
+few stat age the res the residence RX
+and Eco so these are various kinds of
+factors which impact the chances of
+living and this is the age and this is
+if you start and whether this guy is
+living or death one Zer and the time
+period at what time stamp this
+measurement has been done is something
+that there checking and the help of the
+description of this information will
+come here so you can uh so you can you
+can get all the details what is this so
+if time is the survival of or sensoring
+time when you are measuring this is the
+sensoring status this is age in years of
+uh and then this is basically residual
+disease pres uh present one is years two
+is no soorry one is no two is yes this
+treatment group or uh uh control group
+and EOG is the performance status these
+are some of the things that they are
+checking so what first do I do is I put
+these groups RX groups into two groups A
+and B so one and two I make them factor
+and label them as a and b similarly
+ovarian residual the death status is one
+yes or no and then this one is good and
+bad so EOG condition is good and bad is
+something that we are changing so one
+and two and Etc we are recoding and now
+if I just plot the age this is the a so
+it seems like uh there are bu model two
+modes are there it might be uh that that
+is something that uh this particular
+thing is being
+shown then what I'm doing is I'm
+changing this ovarian data set i'm muted
+muted means it will change and put
+something here where AG group is if the
+age group is higher than 50 then it's
+old otherwise it's young so I'm creating
+a new variable in this this so which is
+basically ovarian age group which is old
+and new I have created and make them
+Factor now what I'm doing I'm creating a
+survival data set so serve object is
+survival data set time is equal to the
+time when you are measuring and event is
+the fuse stat so that is the death or uh
+or or alive that particular thing so I
+have created the serve object object
+which is basically a numeric variable uh
+which is looks like this 59 150 and plus
+or not plus is actually telling that
+whether it has survived or not and then
+if I just fit it with RX so for two RX A
+and B it will be separately creating the
+charts and if I put the summary what it
+is doing you just carefully see first of
+all it's breaking the data set for RX
+isal to a and RX = to B to separate
+groups it is creating two separate
+groups it is creating RX equal to a and
+RX equal to B and then what it is doing
+is that it is saying that what are the
+various time periods when some event
+occurred when time period was 59 there
+was 13 people are there in rxa and only
+one event means one died and then 12
+were there so 12 by 13 was the
+probability from time zi 0 to time
+period 1 12 by 13 comes up to be
+923 then
+in 11 15 time period there were 12
+people another death happened so 11 by
+12 was the death survival rate so what
+was the S2 S2 is S1 into 11 by2 that
+means 923 into 11 by2 if you do the
+calculation it will come as 846 and
+slowly they went on calculating the
+survival rates same thing they did for
+RX isal to B also now if I just plot it
+you will know that this is how the plots
+look like with probability. 3 they are
+different and if I just zoom it up you
+will see that RX = to a looks like this
+oral to B looks like this can you tell
+me which one has higher Hazard rate
+obviously the graph which is at the top
+has the higher Hazard rate so RX equal
+to B has much less sorry lesser Hazard R
+the one at the top so RX to B has much
+lesser Hazard rate than rsal to a and
+but on the other hand p is equal to3
+this state stay that whether these two
+are significantly different or not P
+lower than 05 they are significantly
+different P higher than 05 they are not
+different so as per my statistical
+analysis at least I can say that these
+two are not very different if I do the
+same thing for reid.
+DS and then plot
+it now it is 057 so at least at 6% level
+they are different if not 5% level
+and see when res. DS is no less survival
+rate when it is yes very high survival
+very very high haard rate very much less
+survival rate is something that we can
+see here at least based on the data that
+we have so till now we were doing the
+first method in the second method in the
+cost proportional Hazard model we can
+actually have multiple so it is the
+summation of beta xx and you have to the
+equation is given in this particular uh
+uh in the in the
+in our in our PPT and from there you can
+will understand that what this mean so I
+am just plotting
+it so if I just run this much and see
+what this fit do coxph say it is giving
+the if coefficient beta coefficients
+value there uh sorry this is the beta
+coefficients value for
+rxb and corresponding standard eror of
+the coefficient and and then
+corresponding Z values of the
+coefficient and then it is also giving
+the P value of the coefficient so these
+three has effect RX resids and age group
+by Young has effect the ecological
+condition has no effect so I could have
+dropped that in the model so by two
+eological condition is not creating any
+different Hazard rate for the groups and
+if I just plot the GG Forest this is how
+it looks
+like you see that from RX a and B when
+I'm saying RX a and RX B two groups this
+guy has if keeping this as reference the
+hazard ratio
+is25 and significant level is 032 so
+this is
+significant uh on the other hand Hazard
+keeping Reid DS as reference no the es
+is
+4.25 and the this upper limit and lower
+limit and it is also significant very
+highly significant okay and then if I
+say that
+old uh this so so that means here I'm
+saying that the group B25 means Hazard
+ratio less than one less than one means
+Group B is less uh affected I would say
+the keeping everything else constant
+Group B will have lower Hazard ratio
+than group a how much lower four times
+lower I would say so ratio will be 1X 4
+and that is significant and here it is
+4.25 by 1 and that is also significant
+here it is 1 by11 means basically uh
+this ratio means 1 by nine so the young
+people has much less hazard ratio than
+old people I'm not giving this example
+in the context of uh in the context of
+uh our customer Behavior but similar
+data you can create from the customer
+Behavior also and for Eco the bad is 1.8
+means by chance this EOG is bad you will
+have 1 8 times Hazard ratio than when it
+is good but this is not significant so I
+can probably ignore this result I can I
+have to consider this result this result
+and this result because in all the cases
+this is lower than 05 but in this case I
+can probably ignore so that is how we
+can create survival analysis This is
+highly applicable in checking that how
+much time a customer will be staying
+with me or how much time I can when I
+can do the intervention which kind of
+intervention reduces the hazard rate so
+like here we are saying that whether RX
+or age or something else is impacting
+the hazard rate you could have seen that
+let's say if in if customer lifetime is
+your uh value that you're checking and
+every time period after 2 months 3
+months 5 months 6 months whether the
+customer were there with you one or zero
+that was your hazard rate calculation
+then you could have find out that what
+impacts your hazard rate you did some
+intervention in January the customer is
+still alive on September you did another
+intervention on May you this is also
+staying back in September which one has
+an impact the intervention in January or
+intervention in May which one actually
+made the customer to stay back you don't
+know until unless you do this Cox
+analysis so Cox haard module analysis so
+that is how we can also find out that
+how to calculate exactly the customer
+lifetime and how to increase customer
+lifetime one is Chan management but Chan
+is a immediate management sometimes you
+have to do something much ago so that
+the lifetime increases so how to do that
+which one will impact which one will not
+impact can be done using CX proportional
+hazards model you can try out for other
+customer data you can try out a Chan
+data uh from from your uh customer
+databases and try out whether that can
+be applicable here so that is what I
+will uh stop week nine in week 10 we'll
+start text mining text analytics and Etc
+thank you very much for being with me I
+will see you in the next week thank you

@@ -1,0 +1,694 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagi from V
+kakur who is taking this course for you
+and in the last video we were discussing
+about customer Chan prediction I have
+given a very brief feedback about why
+customer Chan is important in this
+particular video we will talk about how
+to predict Ching Behavior so why don't
+we open this uh week 9 s2. R file this
+file is where the data is there and the
+corresponding data that we will be using
+is a TCO customer Chan data this has
+been downloaded from IBM's uh website
+IBM Watson website it is a freely
+available data set is required to do
+academic work only
+so please use this data for that purpose
+and we are opening this particular data
+the data set looks like this there's
+it's a big data let me explain first uh
+there are I think how many around 7,000
+observations so 7,000 customers are
+there
+and if I further make it bigger you can
+see in the left side the customer
+ID then the
+gender and then the
+the whether this customer is a senior
+citizen or not whether he has a partner
+or not how many dependents whether he
+has dependence or not some demographic
+details about the customer is given it
+has also been given that how much is
+this tenure means how old is this
+customer in terms of months that whether
+the customer is very old or not then if
+I come this side I have also uh the
+whether the customer has phone service
+or not whether there are multiple lines
+how many phone services there whether
+there are multiple lines or not the
+internet service what kind of Internet
+service this customer has whether it has
+a DSL or it has a fiber optic or it has
+no no connection those kind of things
+are there online security if there is no
+internet service then there is no
+requirement of online security so there
+is yes no and no internet service
+similarly online backup if it is no uh
+internet connection there's no online
+backup is needed no device production is
+needed no tech support is needed so
+these are yes no questions and streaming
+TV streaming movies whether they also
+consume those kind of things or not so
+Telco is basically a telecom company and
+they are trying to Telecom is a service
+company and they make money every month
+slowly so they are saying that whether
+this which kind of services this
+particular customers consume and for how
+many months they are consuming the
+services with me this this tenure is
+actually how many months they are
+consuming this service from
+me and then the contract the contract is
+what kind of contract is is it a
+month-to-month contract monthly basis or
+yearly contract so what mode of contract
+is another variable important paperless
+billing is there or not is another
+variable the payment method whether he
+is paying to electronic check or whether
+he is paying to mail check or bank
+transfer or or uh credit card these are
+various kind of payment methods that
+they are using and then there is monthly
+charges total charges and CH so
+ultimately the prediction variable is CH
+whether somebody is Channing or not so
+first before I jump into predicting
+whether somebody CHS or not it's a very
+good practice to understand this data
+see it is not important or it is not
+only important to predict who is going
+to ch but further more important for a
+marketing manager is how to stop charm
+it is important to know that how I can
+do a simple thing which can stop
+charning and that is why it is important
+to know that what are the predictors of
+CH which are the variables which will
+lead to Ching or not so for example if I
+can see that whether there is a
+probability so what I'm doing is I am
+doing a pivot analysis so I'm selecting
+any sale here where going to insert
+pivot table I'm clicking on this pivot
+table and it selects the range and
+pressing okay so now I have the pivot
+table and here in the right side I'm
+dragging let's say Chan as my values or
+CH as my columns and let's say gender as
+my rows and then count of chart as my
+values also so if you can see carefully
+that out of males
+3555 males in this data set I will just
+make it
+bigger out of
+3555 males 930 are yes 2625 are no and
+here 939 yes and 2549 is no so I don't
+think there is much difference in terms
+of male and female and charning and not
+charning so I don't think gender is one
+of the major predictor of charning so
+this kind of basic initial level
+analysis you can do other is senior
+citizen so if I can check okay so senior
+citizen you will be amused to see that
+if you are a senior citizen your chances
+of charning is very high almost 50% if
+you are a not senior citizen then your
+chances of Ching is very low almost
+like less than 25% so this is something
+which is interesting and
+counterintuitive so
+we had an idea that the senior people
+will be more sticky towards the service
+provider and uh younger persons who
+might have more connectivity who might
+have more information available with
+them they're more Tavy they will have a
+tendency of switching but here we are
+not seeing that we are seeing the
+opposite thing we are seeing that senior
+people out of 11 142 Senior People 1100
+in your people for 476 is willing to
+switch so that is almost 40% is willing
+to switch on the other hand 591 out of
+60 6 6,000 people around, 1400 people
+are actually willing to switch Which is
+less than 25% so this is
+counterintuitive okay similarly let's
+say
+partner so partner I think that we
+who uh has partner who does not have
+partner or less switch B who has partner
+or more switch B there has to be some
+some reason of that probably it is so so
+you have to actually discuss with
+yourself that why as a marketing manager
+you have to discuss that why having a
+partner or not having a partner will
+actually impact your decision because
+this might be more sticky because your
+partner and you might be using the same
+Telecom company there can be some offers
+for uh your your your within uh Network
+calls within Network message services
+and Etc sometimes you also share the
+same data service with the company so
+the chances of switching if you have a
+partner is generally comes down on the
+other hand switching of uh of a uh
+switching a telecom company when there
+is no partner probably will be that's
+why much higher
+what about
+dependence see it's the same thing the
+partner and dependence turn goes hand in
+hand so if you have dependents there are
+lots of guys who are so if you have lots
+of kids then you might be using the same
+one common internet service one common
+data service backup services and Etc
+sometimes streaming services also TV
+streaming and so on so then that your
+chances of switching comes down but if
+you are a single person then your
+chances of switching will go
+up now if I talk about tenure so tenure
+has been taken here as so tenure I
+cannot see it like this because uh it is
+a continuous data but I can break it the
+tenure between let's say if I if I just
+put it here and group tenure let's say
+I'm grouping tenure right click group
+tenure by let's say 0 to 72 I am
+grouping it by 20 so you see when the
+tenure is 0 to 19 the chances is high
+switching and slowly as the tenure
+increases the chances of uh this thing
+comes down chances of switching comes
+down so 320 by 1,000 is 1/3 and 200 by
+it's 1/5th and 99 by this thing is how
+much 113th so this is how slowly the
+chances of switching chances of charning
+will come down when the tenure goes
+up then if I just say that
+monthly total charges how much you
+charge and if I then group this
+one so it is saying that I cannot group
+this
+one uh I'm not sure why because it is uh
+continuous data I think but even then if
+I just check this thing you will see
+that as we go up the charges we have to
+see that how the charges and this thing
+are related to each other we have to run
+a correlation analysis here instead of
+uh this kind of grouping and we have to
+see that whether that works here as well
+or not
+so yeah so we cannot do that here so
+this will not work but let's say
+paperless billing or payment method
+so payment method VI also I can say that
+electronic check guys those who are
+electronic give giving data in
+electronic check that means they are
+more uh I would say Tak savy than who
+mail check or who are doing bank
+transfer or credit card so so these guys
+are more uh concerned towards switching
+and these guys are less switching prone
+so this kind of data we are getting
+here now what I have done
+so the description of the data is uh
+given here you can check the senior
+citizen 1 is equal to yes 0 equal to no
+so that description is there so I don't
+save this data what I did is I have
+changed this particular data to this
+Chan data and I will try to predict
+chart so the code has been taken from R
+bloggers.com it has been uh and and and
+the link has been shared here so we have
+changed the code depending on the our
+Necessary Things whatever we are trying
+to do but it has been uh I would say
+inspired by this particular link so you
+might get some amount of similarity
+there so what is the first thing that I
+to do is to check that if tiders is
+there if tiders is there I will install
+the package terse so I will just run
+this line it checks whether tiders is
+there or not if it is not there it will
+install this particular Library so it
+might take 1 minute so I will wait for 1
+minute or so to to let this particular
+thing get
+installed so T device will be required
+to do certain analysis here so let's
+install
+it so while installing you see that the
+next thing the next step is I am calling
+this Library
+here and then I will be reading the data
+so I have to set working directory to
+source file locations so and then I have
+to read this data some of the steps
+after this I will be doing quick quickly
+because uh I'm just explaining it right
+now so this is quite quickly uh
+installing all these uh libraries and
+once the libraries are installed we will
+be calling this particular Library it is
+these are dependencies basically
+dependencies means some of the uh
+functions of these particular libraries
+will be used while doing this uh while
+using tid diverse so it is installing
+still installing it's almost done
+and now it will be done I
+think yes so it is done very good so
+there's a warning message but there's no
+package called T divers that's fine so I
+will call this library now ID
+verse and it will be once it is called
+we will read the data so yes so this is
+done and there are some uh issues but
+there is no uh errors and once that that
+is done I will set session directory to
+source file location and read the data
+so the data has been read and then if I
+check the structure of the data the
+structure of the data shows like this
+that these are all character variables
+so if these are these are all character
+variables that I'm getting the phone
+service the multiple lines the internet
+service online security online backup I
+have to convert them to uh Factor so the
+first thing is I convert the senior
+citizen to factor
+and then I also uh use a janitor Library
+the library called
+janitor so this will this will not take
+much time this is a small library that
+will be
+used yes and that has been called and
+then what I will do is I will just check
+the
+properties and it is saying that in my
+data there is 5,174
+no CHS and
+1,869 CHS which is 26% of people are
+Ching they are leaving this particular
+service provider and 73% people are not
+leaving the service provider Now using
+this tidy vers Library I will be using
+this that whenever there is a total
+charges I will be so if it is not other
+than total charges everything I will
+convert to factor variable in this Devan
+data assent and then what I will do is I
+will check that how many missing values
+are there based on that I will reduce
+the number of varibles so I'm just
+checking the missing values is any total
+charges it is saying that in total
+charges how many missing values are
+there and I'm filtering it based on that
+so whenever there is no missing value
+take that data Whenever there is missing
+value do not take that data so that kind
+of filtering I'm doing so you will check
+this thing 743 was the previous case it
+has come down to 7031 so 7043 to 7031 is
+11 and so 11 missing data has been
+dropped
+now then what then I will just draw the
+histogram of monthly charges you see the
+histogram of monthly charges looks like
+this so which is not fairly distributed
+which is
+not and this one is further
+skewed and tenure
+is also not equally distributed is also
+skewed so if that is the case then I
+have to and their distributions are
+different in shape also so not everybody
+has the same shape so if that is the
+case I have to go and normalize it so
+the normalization function is the output
+is basically x minus minimum of x
+divided by maximum of x minus minimum of
+X so we have done this normalization
+before normalized X Norm x normalized x
+is equal to x - minimum of
+x divided by maximum of x minus minimum
+of X so that is something that is
+conversion I'm doing such that the
+maximum values takes the value of one
+and the minimum value takes the values
+of zero and in between values take in
+between values between 1 and z so
+something like that we are trying to do
+here as well so we will be using this
+normalized
+function so I've just called the
+function right now I not used the
+function I'm just stored the function
+here in my
+envolvement and then what I'm doing I'm
+using another data set called DB Chan 2
+because original data set I'm not
+handling that the I'm all the conversion
+and Etc will do it in De CH two so I'm
+creating another data set division two
+and here I'm normalizing total charges
+I'm normalizing monthly charges The
+Continuous variables other than the
+continuous variables all other things we
+have categorized so monthly
+charges uh we are normalizing and I'm
+also normalizing tenure so these are
+some of the things that we have
+normalized now so if I am normalized
+this guys now then the next step is
+basically
+also you will see that there are in my
+data set division 2 there are lots of
+factor data where there is no internet
+service now no internet service means no
+only no there is no point on having
+another uh so what I'm doing is for 1
+to5 and 7 to6 what is 1 to5 in DB CH to
+DB underscore
+CH 2 if I just want to know the C colum
+names so I will just write names of D
+chant
+2 I'm getting f 1 to five that means
+custom ID gender C Citi and partner and
+dependence these are categorical
+variable and 7 to 16 means this to these
+These are also categorical variables in
+this categorical variables the moment no
+internet service is there you change it
+to no if it is no phone service change
+it to no and then change them to factor
+so this is the changes that I am trying
+to do here so all the no internet
+service no phone service convert it to
+no and then correspondingly you change
+all the categorical variables to factor
+variable so that is something that I
+have done
+here now my job is to predict so that's
+why I will be creating a training and
+testing data but by chance if you
+remember by chance you if your job was
+to explain you would have done only
+whole data only no training data no
+testing data so I will be requiring a
+library called carot I am calling it it
+is getting installed some very it will
+take one minute
+again yes so carrot is getting installed
+and then I set seat 7even set seat 7 is
+so that it becomes reproducible research
+whatever result I'm getting in my
+computer if I run in my same computer
+again once more the same results will
+come so that this Randomness randomly we
+creating training data training testing
+data that Randomness is fixed at a in at
+a at a system level so then training ID
+is DB dollar Chan p is equal to 7 means
+with a 7 probability you put it into the
+training data list is equal to false and
+time equal to one so I am creating
+training ID using this training ID TR ID
+is basically nothing
+but trending ID is nothing but the
+numbers which will be ultimately be
+chosen so 3 5 6 8 9 some of the numbers
+in between has been dropped and using
+these numbers I am creating training
+data and testing data so the numbers are
+going to training data and other numbers
+which are not here are going to testing
+data
+so my training data has
+4,924 and testing data has 2,18
+observations now I will create my model
+on the training data and I will predict
+it on the testing
+data now I here have chosen three models
+one
+is decision tree random forest and uh
+for and logistic regation and testing I
+have done for all these three models so
+first is decision fre so for that I
+require Library R part and R part
+plot R part and RP part.
+plot so this is these are the two
+library that has been
+downloaded now I will run this data set
+so tree CH so you in in a data I am not
+going into what exactly is random forest
+or what exactly is decision tree I'm not
+going into that that should have been
+cover in a different course but this is
+actually creating a tree where based on
+various kinds of uh rules you ultimately
+from the top node you come to certain
+node and in that node based on the
+probability or based on uh the values
+that you have got you find out the
+average of this particular node that is
+a prediction whenever somebody comes in
+that node that particular value is
+assigned to him so that is called uh
+decision tree so I I will not go into
+the details of this I will just run it
+and it is giving me a result like this
+so it is telling me that if contract one
+year or 2 year is no if one contract is
+one year or two year then that is if
+that is
+yes uh so then you come here and
+otherwise you go there and then you
+again check whether internet service is
+USL or no if USL or no is yes then you
+come here if it is something else you
+come here and then if your tenure is
+greater than uh2 I think then you come
+here otherwise go there so ultimate
+nodes are these four nodes this one this
+one this one and this one and here es
+prediction is 7 here it is0 41 here it
+is 29 or and here is 6 so the moment
+you're here you probably of Ching is
+very low so the if you are if you are
+have a contract of one year and two year
+your chances of Ching is very low so the
+first job the company should do is
+creating a contract by chance if is not
+getting a contract then if he is using a
+data service USL internet service USL or
+no then his chances of switching is low
+but by chance if he's using USL service
+or you he's not so basically what is the
+other one other than USL and and know
+what is the other one in Internet
+service that is something that we have
+to also check so if I just check dbor CH
+2
+dollar internet service there is
+basically fiber optic DSL USL and no
+right so just check the levels DSL fiber
+active one no so by chance if you using
+fiber optic that is that should have
+been here written so by chance if you
+are using fivr optic then your chances
+of raging is very low
+otherwise your chances of switching is
+high so here it is. 29 so those who are
+using who are not having a contract but
+still using a f fiber optic will have
+only 29% chances of switching and then
+those who are not using fiber optic but
+has a tenure greater than2 they will
+have 70% chances of switching and if it
+is less than they have 41 chances of
+switching I cannot see it properly you
+can actually uh instead of plot you can
+write down the
+tree and this will be giving you exact
+so24 that is the limit so you will get
+the exact rules here
+okay now this is creating
+the tool only that's all we are not
+predicting
+yet the next is random Forest I will be
+using random Forest So Random Forest I
+have asked for this particular package
+to to get downloaded and then I am using
+certain
+controls and with those controls I am
+running this training while I'm saying
+that I need 75 trees tune length will be
+five metric will be OC to train the
+model so it is training the model and
+the model specifications will be stored
+in model. RF so that is something that
+will happen for some time I will just
+wait and it might don't take much time
+because the data is not very big and it
+is done and we have the model details so
+it has been given that the sensitivity
+when the m is 2 7 12 1723 how much is
+the sensitivity R values means uh that
+those things are given and then our old
+school logistic regation so I am
+breaking the data set between I'm
+changing the CH remember the CH till now
+was yes no I'm making it one Z so that I
+can use it in my listic regation Formula
+One Z and then I'm using glm and then
+I'm also using a step within a glm that
+means uh it will take all the variables
+in the first go and step function
+actually does the forward uh uh actually
+actually backward movement so it will
+drop one variable at a time to make sure
+that the AIC value uh is maximum so like
+log likelihood value is Max maximized so
+something like that so I will
+run a value should be
+minimized so okay I got it and the
+summary is something that I got here so
+some of the variables actually most of
+the variables are significant and some a
+few are not significant so I could have
+probably dropped payment method from the
+model to do it now once this is done
+once all the three models are done I
+have to do the testing so to do the
+testing I have to run this uh this R
+library and then predict one by one so I
+will run this RC library and for each of
+these three things predict three predict
+RF and predict logistic I'm predicting
+using the corresponding models and once
+the prediction is done I am plotting The
+ROC curves here if you just see that see
+the ROC cures you will find out that
+what this mean so the first one I've
+taken blue then red then green so if I
+just populate it you will see that the
+Blue Line comes at the below then the
+green line then red line and then Green
+Line more or less red and green are same
+red and green are same means basically
+random forest and logistic function is
+same blue is the worst obviously random
+Forest is the en en emble model it
+actually collects multiple trees data
+and then does a prediction so random
+Forest will very high probability will
+actually be better than threee but still
+I can show you very simplistically that
+logistic regression performs equally
+well and in many practical situations
+that we use in our marketing and that's
+why focused on econometrics more rather
+than machine learning that the logistic
+regression or linear regression basic
+regression techniques has higher uh
+explanation power and higher prediction
+power also so than certain machine
+learning techniques so here also we can
+say that our thing is good enough you
+could have draw draw a uh confusion
+Matrix also to check the uh the case
+that how how it is good how it is bad so
+to do that what I will do is you see
+that
+tradecore logistic this is a basically a
+a factor which is
+uh which are BAS basically uh
+probabilities now if I just check that
+how much will I take I can take anything
+between probably
+3.4 uh as my uh cut off if you remember
+in the earlier one there was how much
+when we started the analysis when we
+started we had uh prop we had around
+point 26 as the uh that many years and
+73 is no no so maximum were no a few
+were yes so what if I can just write
+that probability of
+logistic
+is our logistic one is if
+else pr.
+logistic greater than
+point
+26 2 uh 265
+3
+2654 or
+22567 then it is one otherwise
+zero okay and now if I just use this to
+create a cross tab so I write
+table prore
+logistic
+one oh sorry table PR underscore
+logistic
+one comma and what is my another y
+variable that I'm using so DB dollar
+test CH
+anym and then run you will see that I am
+giving almost
+447 times correct out of so this is my
+predicted Valu is my actual value so out
+of actually 113 and 447 so 4 47 +
+113 447 + 11 13 which is 560 447 divid
+by 560 this many times I am saying true
+positive out of all the positives I am
+saying
+that all all out of all the actual CHS I
+am able to predict 79% of them using
+logistic regation alone so this are
+something that you have to check uh to
+see that whether you can do something or
+not I can also use
+0.5 as my prediction so in that case I
+have to check comma 0 and in this case
+it is much lesser in this case it is
+much better so
+314 divid by 560 so I would have could
+have should have taken the cut off much
+lower and I've have taken that and this
+is giving my optimal result so optimal
+cut off you have to check the ROC car
+but optimal cut off is all often times
+what was there in the training data how
+much percentage you have to divide this
+probability in that percentage also so
+that is how we can predict the
+explanation part is still not done yet
+we will see in the list of the uh part
+of this particular week how I can
+explain the Ching Behavior or customer
+lifetime value and Etc uh using
+marketing data so thank you for being
+with me uh we will continue on this kind
+of Topic in the next video

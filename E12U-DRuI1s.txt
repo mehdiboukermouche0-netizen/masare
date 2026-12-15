@@ -1,0 +1,301 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course uh we are in week eight
+uh s uh session four actually and we are
+discussing Market Basket analysis till
+now we have discussed about the what is
+the requirement of maret basket analysis
+and the basic easier version of the
+algorithm now let's talk about a
+algorithm which is the advanced version
+which can be used for larger data sets
+so I was here in this presentation uh I
+will just scroll it up
+and I I was basically just one minut I
+was here in the presentation yes so I
+was talking about find the ruin two
+stages for this particular thing so find
+all items with this specified minimal
+support so first of all you will not do
+it for everybody I will only find out
+those guys which have minimal support So
+item set is just as a specific set of
+items like I told when apples and cheese
+occurred what was the rule if you
+remember when apples and cheese occurs
+honey also occurs so apple and cheese is
+the item set so the first I will choose
+such kind of combinations which has a
+minimum cut off minimum support so what
+is that let's say I will say 10 10 out
+or at least 1% 1% of the whole data set
+they should occur less than 1% will not
+even consider those combination that is
+number one now this use these items say
+to help generating the rules so you do
+not create a rule you just break based
+on certain conditions so having done
+stage one we have considerably narrowed
+down the possibilities and can do
+resonably fast processing on the large
+it setes to generate candidate rules so
+but this is what we do so we find out
+all the products and Market of uh
+proportion of Market Basket containing
+these item and then we do something so
+for example terminology says that there
+are K items set let's say a set of K
+items so it if it is a three item set
+that means a set of three items if it's
+a one item set then it is a set of one
+item two item set means it is a set of
+two items what is support an item set
+has s percentage support that means in
+the data set there are s percentage
+transactions which has these two guys
+together and what is the minimum support
+the app algorithm starts with the
+specification of a minimum support so we
+do not use all item sets we only use
+those item sets which has a minimum
+number of occurrences let's say if my
+database is 20 million as I told 20
+million and I'm saying 1% should occur
+that means what that means basically
+200,000 times that item set should occur
+1% is a very big number actually we
+don't even say 1% we say 0 1% 0 1% means
+1 by 1 0 1 10 4 so 20 million comes to
+be 20 billions .01% is basically how
+much 2,000 so 2,000 * 1 item set should
+occur then only we will go ahead and
+create the rule otherwise I will not
+create the rule so that is the first job
+what is a large item set doesn't mean an
+IT set which With Many Items it means
+one whose support is at least higher
+than the minimum support that is how we
+use this large item set definition so LK
+is the set of all large K item sets in
+the database and CK is a set of
+candidate so CK is a set of candidate
+large K item sets in the algorithm we
+look at it generates this set which
+contains all K items say which might be
+large and then eventually so CK is
+basically one particular item set in LK
+LK is the super set of all large K item
+sets in DB and what is large large is
+basically the N item sets which has
+support more than the cut off so that is
+something that we will use this
+terminologies will use to define the
+algorithm now here you just see that
+which of the three item sets so if this
+is the product uh one of the three item
+set is a b h and a BH is occuring here A
+B and H is occuring here and then a B
+and H is occuring here A B and H is
+occuring here so ID number one 18 and 19
+in these three cases A and H is
+happening so A and H is a three item set
+three dash item set because three items
+are there it support is 3x 20
+which is
+15% right yeah this which is 15%
+similarly a comma I is a two items set
+who support is 0% no where it is
+occurring and Etc so now if I take the
+cut off as 10% then this guy will be a
+part of my large this guy will be a
+large item set so if the minimum support
+is 10% then B is a large item set you
+see that but b c d h is a small it item
+set because this is occurring only 5%
+but B is occurring 1 2 3 4 5 6 it's a
+one
+item item set which is occurring six
+time out of 20 that means 30% so which
+is a large item set so minimum support
+is 10% so the a algorithm for finding
+large it item says efficiently in big
+databases so this is the algorithm that
+is saying so it find all large one item
+sets that is the first job that means
+find out which items are occurring at
+least 10% of times if that is your cost
+of then for K is equal to 2 while l k
+minus 1 is non empty k++ so when l k
+minus one is non empty it's not blank
+then increase the K otherwise keep the K
+like that so if two items are not
+occurring 10% times then three item will
+not occur 10% times that is it's say A
+and B together are not occurring 10%
+times then can a b h occur 10% times no
+right so if a and b this is not occuring
+10% times that means A and B is not a
+part of the large data set large item
+set then a BH cannot be a part of the
+large item set so you will find further
+find out item sets for only those guys
+whose individual items were there
+in the earlier version that means let's
+say when you I am trying to analyze two
+item set I will only use those products
+for which one item set was a part of the
+large category so to give an example
+let's give an example what I'm trying to
+say
+here I am trying to
+say I'll just change the page size and
+Etc okay let's talk about let's make it
+okay so I'm trying to say that I have
+item one item two item three item four
+and item five and these items this has
+30% this is 5% this is
+25% this is 9% and this is 12% fair
+enough now I'm saying that I will find
+out two
+combinations now if two has occurred
+only 5% times then 2 comma 4 can it
+occur more than 5% times no because two
+has occurred so out of where two has
+occurred one subset is where two and
+four will occur so this will be always
+lower than this the percentage of this
+will always be lower than this so I will
+rather will not see any combination
+which has this probably so I will
+probably also not see any combination
+which has this I will see only the
+combinations of these
+guys so that is something which is
+important to understand that okay so
+this guy this person this person and
+this person is something that I will
+consider because the one and three
+happening together will be always be
+lower than the individual probabilities
+one happening together so this is
+something so from here what are the two
+item things I will say then I will say
+that 13 I will
+check 15 I will check
+and 35 I will check fair enough now
+let's say 13 is around
+20% and 15 is around let's say uh
+9% and 35 is around let's say uh
+11% fair enough
+now what is the probability that 1A 35
+comma Happ see one subset of this is 13
+another subset of this is 15 13 occurs
+20% 15 occurs 9% so this guy has to be
+lower than
+9% has to be because out of those cases
+where 15 occurs there are some cases
+where three also occurs so this guy has
+to be lower than 9% so I will
+practically not consider this
+combination because this is the
+combination which is not a large one 10%
+was my cut off so then I will so if I
+don't consider this basically I'm not
+consider other two combinations will
+also give me this so I'm not consider
+any three item set so the only five only
+item sets which are there in my these
+things these are my
+l1s and these are my
+L2 L3 is zero L3 is blank non empty so
+only for nonempty data sets it is saying
+whenever l k minus1 is nonm then only
+you go ahead otherwise you don't go
+ahead otherwise you don't increase
+K and then you do the same thing you
+find out what are the how many sets are
+there how many counts are there the one
+that I just shown in the in the in the
+basic uh picture they find out the count
+so they reduce the number of choice sets
+so that you can run this particular
+algorithm in the database and you will
+find out that these are the three item
+sets which has 10 part support how do
+generate the four items say might have
+10% support So anybody which one
+combination of this will find out and if
+they have 10% support then you consider
+them as four item sets
+so so one possibility is that not all of
+these items are involved A B C E F G H
+to R generate all possible for uh for
+combinations and then you find out who
+of them is but that will again take lots
+of times but hold on we can easily see
+that AB b c e couldn't have 10% support
+because a e is not one of our three item
+sets see a b e was not at all in our
+three item set so a e cannot have 10%
+support So then ABC also cannot have 10%
+support if AB cannot have 10% support so
+I have to create combinations in such a
+way such that these guys so the all all
+the the the subset of the original these
+combinations are there here all the
+possible subsets so ABC has to be S BC
+has to be there AC all possible subset
+of the four item combination should be
+here then only we can go ahead and find
+out that particular guy support
+otherwise we will not find out so the
+same goes for several other of these
+subsets so infor that substance are
+always arranged
+lexicographically and they are already
+on the left only generate k+ one items
+uh from K items which differ in the last
+item so that is what is the algorithm
+that they are giving and and this case
+the only five items will be a e g r w
+and NQ RTF you can check that so only
+the last item they are changing the
+first three items they are putting it
+lexicographically and changing the last
+item so this trick guarantees to capture
+the items that have enough support will
+still generate some candidates that
+don't have enough support so we'll still
+have to check them in the pruning step
+and it's particularly convenient for
+implementation in a standard and
+relational style transactional database
+so that is what happens in the
+background of a aior algorithm so there
+is some example given I will not spend
+my time on this example you can check
+out and then we try out and find out the
+rules that what kind of rules and what
+can you say about the coverage of apples
+and Mills we can invest several uh
+potential rules if basket conest apples
+and bananas it also contains milk so
+this is something so support of a is 4%
+which what is the confidence of this
+rule you have to find out that so the
+items has been taken from these two uh
+links you can also go and read about
+read more details from this links and in
+the next video we will actually do in a
+Hands-On way how to deal with this thing
+so some appendix and this thing is also
+there in the presentation you can look
+out and try out on your own so thank you
+for being in this particular video we
+have discussed the algorithm and we have
+discussed the usage of marketing Market
+Basket analysis in a uh quite a bit in
+the next video we will actually discuss
+how to do it in art in a handson way
+thank you very much

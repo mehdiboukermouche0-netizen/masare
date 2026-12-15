@@ -1,0 +1,354 @@
+[Music]
+[Music]
+Hello everybody, welcome to marketing
+analytics course. This is Dr. Shagod
+Chanerji from Vijis Somayati Karakpur
+and we are in week 12. We are discussing
+social network analysis. In the last two
+video I have discussed about what social
+network analysis is and why it can be
+applied and uh in this particular
+session I will solve one case study to
+see that how this particular social
+network analysis can be applied in the
+real life situation. So this particular
+case study was about a club. A club is
+where there are lots of people who
+actually take subscription and they use
+various facilities. They play games.
+they are. So this basically
+entertainment is something that is major
+focus. Now often times entertainment
+does not happen alone. It happens in a
+group. So it happens in a group means
+that if a set of people you form when
+you uh subscribe for a club and start
+going to that club after some time you
+become a part of that particular social
+group and whatever decisions you take
+whether you will arrange a party or
+whether you will arrange a competition
+or whether you will do this and that you
+or you will participate in in some of
+the uh club events are generally a
+collective decision. So if that is a
+collective decision then sometimes which
+club will you choose or whether you will
+be switching from this club to some
+other club is also sometimes is a
+collective decision. So this particular
+club all of a sudden some club all of a
+sudden found that their organizations
+members are actually leaving the club in
+huge chunk. So it's a churn but un
+unlike the churn in telecom or unlike
+the churn in uh in let's say bank and
+etc where churn is more of a personal
+decision they know that this is a
+collective decision. So they have to
+find out that who are the influencing
+persons in this social network
+who are driving this particular chart
+whom I can actually connect and then I
+can incentivize them or I can create
+certain kind of service recovery
+measurements or anti-chart measurement
+or switching barrier measure measures so
+that I can stop them from churning. So
+that was the major goal. So they
+collected the data and the data looks
+like this.
+So this is basically the text data
+where there are basically uh if I'm not
+wrong 1 2 3 4 5 6
+17 9 10
+15 16 17 around 34 if I think this is
+half. So around 30 30 34 32 people were
+there and you see that the diagonal
+elements are all zero. So 0 0 0 all the
+diagonal elements are zero and these
+four means high strength five means low
+strength and these are birectional. So
+actually not strength they've tried to
+find out that how many people has talked
+with how many people. So he just called
+the members and asked that in the last
+uh one month you have met or talked with
+which members and how many times this
+much they have got the information. So
+how many times you have talked with
+which member was the uh was the
+information and from that information
+they try to find out because all of
+these decisions have taken been taken in
+a small time frame. So historically whom
+you are more connected with I don't care
+in the recent times how many times you
+have talked with whom is something that
+is more important to understand it can
+be also understood to find out that
+let's say if there is a mass banking in
+your or in your class who has organized
+that mass banking you can find out from
+this kind of information who is the
+person who should be the class seer can
+be found out from this kind of
+information.
+So the first job is to set working
+directory to source file location
+and then I will just read CSV. See the
+separator is space and there was no
+header. So header is equal to false. So
+when I do that that gives me a blank
+file with 34 observations as I told and
+35 variables.
+uh
+34 and 35 so last one is any actually I
+don't know how that has been read so I
+will remove that so 35 observations so
+term matrix is minus 35 that's why the
+last one is so 34 by 34 and then row
+names of term matrix and column names of
+term dot matrix are same so if this is
+uh v1 v2 through v34 this will also be
+v1 v2 v3 34. So that is something that
+I'm ensuring here. Then I am calling a
+library called IIGgraph. Now Igigraph
+package is not there. So I have to
+install this package.
+Okay, I can install it here itself. I
+can say install
+packages and then I graph I
+graph.
+Okay, sorry.
+Fair enough. It has been downloaded. I
+will call this one.
+So yeah. So IGRaph is connected now. Now
+I will create the graph. So G is equal
+to graph ad adjacency and the term
+matrix is the input. Weighted is equal
+to true. two that means the three and
+five should be considered as weights and
+mode is undirected because there was no
+direction. So I created this and all the
+properties have been saved in this G.
+Now I want to simplify the loops. If A
+is connected to B and B is connected to
+A and there is no it's a unidirectional
+uh sorry it is birectional thing then
+only the lower triangular matrix is
+enough because it's birectional my
+connection with you and your connection
+with me are same thing here and the my
+connection strength with you and your
+connection strength with me is also same
+if it is birectional and the length is
+the width is same in both the directions
+then only one triangle the lower
+triangle or the upper triangle is
+enough. So that is what we are doing
+here. G is equal to simplify G means we
+are reducing the number of nodes in the
+number of paths in the uh in the in the
+in the uh graph that we have created and
+then I am saying that v of g_le
+is v of g name. So what is V of G name?
+These are basically the names of the
+nodes
+V1, V2 to V34. I'm saying that the
+labels
+labels means whatever should be written
+in the node when I pick the pictures
+right now they are null. There is no
+picture. So I will say that this is the
+V1 to V4. So once I do that when I draw
+this particular uh thing a particular uh
+graph it will look like this unless I do
+that it will not look like this. So
+let's uh try to make a case what I'm
+trying to say that now let's say this is
+one if you don't do that it will just
+create this notes it will not create any
+any names
+it will not give any names here now
+after running this this will be v_sub_1
+this will be v_sub_2 this is called
+labels this labels will be there
+otherwise this labels will these values
+will be not there. So that is what I'm
+doing. I'm ensuring it. So and similarly
+V of G degree is degree of G. What is
+degree of G? So each connection they are
+trying to find out how much is the
+degree. So this is V_sub_1 16 V2 9 V3 10
+and etc. So VG degree is also something
+that I'm trying to say that how fat or
+how small this particular nodes will be.
+So V_UB_1 has 16 connections total total
+connection strength is 16. So that's why
+it is 16. V_sub_2 has how will I know
+that? If you just check the term matrix
+P1 4 + 5 9 + 3 + 3 + 3. Okay. So this is
+actually more than 16. Just let me check
+what this value is. So term matrix sum
+of
+term matrix
+and then the first row is 42.
+Okay, then that is not the value. So
+some matrix ter greater than zero is
+okay. So how many guys he is connected
+with? Actually v1 is connected with that
+value is 16. So V_sub_1 is connected
+with 16 guys out of this 34 guys. V2 is
+connected with nine guys. V3 is
+connected with 10 guys. So the more the
+connection is the fatter will this look
+like. So this will be bigger. If V1 is
+16, this will be smaller. This will be
+of this size. This will be of this size
+if their connection is much higher. So
+depending on the uh depending on the
+number of connections they have, the
+node will be bigger or smaller. So that
+is something that we are ensuring here.
+So by saying by running this line I'm
+ensuring that then I will plot this. So
+some set seed and then layout one is
+there are different methods of laying
+out. So I'm using the uh future manold
+uh layouting. So if I run this
+and then plot the layout
+I get this kind of a view. So it is
+saying clearly if you check carefully
+that these two guys are more central V3
+and V4 and then comes probably uh even
+even I do not know this V14 this person
+is also V2 V14 these people are also
+connected but not I cannot say that who
+is the major person till now I cannot
+say that in a in a better way. So I will
+try to get another plot. So let's say if
+I remove this and I plot
+uh kamadak kawawaii plotting
+kamadak kawawaii plotting looks like
+this uh the same thing they have plotted
+with the different different tension and
+different visuals this is further not
+better okay this I cannot say that who
+is the person who is responsible so I
+can do a tk plot with kamra kawawaii
+which is a interactive plot which looks
+like this. And here what I can do is I
+can select all the vertices
+and right click on any one of the
+vertices and vertx color I can change it
+to white. Now everybody is same and then
+I can select all the vertices and vertx
+size
+is I let's say I make it a little bit
+bigger. Okay. So it becomes smaller
+actually. So select all the vertices and
+then vertx size I will make it
+a little bit bigger. So now I can see
+this fair enough. Now
+what will I do? I will fit view fit the
+screen. Now if you can see carefully
+that see this person V13 is V34 is most
+connected and V1 is also connected and
+V20 is a person who is in between not so
+much. V29 is also not so much. V31 okay
+not so much. So V34 and V1 these are the
+two persons who creates most amount of
+connections. So probably these are the
+two persons who have uh made this kind
+of a problem. Now if I just say that all
+ages and right click on the age
+and age width will be okay with will are
+same here. So why don't I try out
+another one like let's say I try out
+this uh this one which is fujaman rain
+gold as I was doing. Uh here also I can
+say that 34 is most connected. Fair
+enough. 33 is less connected than 34.
+And here I can so I can specifically see
+there are two groups of people. One
+group of people are this who are more
+connected with 33 and 34. And another
+group of people is this which is more
+connected with V_sub_1 and in between
+probably there is V3 not V3. V3 and V9
+are the person who are lying in between
+these two groups. So if I by chance cut
+V3 or V9 this particular place I can
+create a cut this guy I can if I vanish
+then there are lots of less connections
+will be there from this group and that
+group. So this is something which is an
+interesting insight for this marketing
+managers. Now what they later do I want
+to make it a little bit better looking.
+So to make it a little bit better
+looking I can say that the level will be
+based on the degrees the level color can
+be changed and the width can also be
+changed. So this is something that uh I
+am putting up
+just one minute.
+Okay. So this is something that I have
+to run and then I can run this.
+Fair enough. And then if I now try to
+plot
+you will see that not only I'm getting
+the V34 and 33 and V1 the size are
+bigger because as I was telling that I
+can specifically see that which one has
+higher things and which one is lower. I
+can also plot in this interactive plot.
+The interactive plot will also try to So
+if I just select all vortices and make
+them make the color white
+and then if I just lay out with this
+one, I can still say that see 33 34 is
+coming very big and P1 is coming. So I
+think these two guys are most important
+guys 33 34 and V1 and V3 is a person who
+is in between who is also trying to
+connect between these two people and I
+have to find out that which group is
+leaving. If this group is leaving then
+33 and 34 are more important. If this
+group is leaving then V1 is more
+important. If uh these guys are
+quarreling then V3 is most important. So
+this is the social structure of the club
+participants and if there is lots of ch
+happening we as marketing manager of
+this particular club has to identify
+that whom I can incentivize to reduce
+the chances of ch in this particular
+condition that is v33 which who whatever
+be this person v33 v34
+and v1 these are the persons who can
+create a difference in this chart
+management. agement kind of a scenario.
+So that is how I can say that we can
+apply social network analysis in a
+situation. This is more of a exploratory
+analysis technique. This is not majorly
+a uh I would say very very hardcore
+machine learning kind of technique. But
+from here I can find out the uh
+centrality the the I would say
+cohesiveness and various other measures
+that are there about uh about structure
+social structure and from there we can
+find out that how that impacts the
+centrality or social structure or
+cohesiveness impacts the chances of
+daging or staying in the club or not. So
+that's all from for for this particular
+case study. We'll be doing another case
+study in the next video and I will meet
+you in the next video. Thank you very
+much for being with me. See you in the
+next video.

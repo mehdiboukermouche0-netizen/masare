@@ -1,0 +1,627 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag chat
+from vti kakur who is taking this course
+and we are in week 11 and we are still
+discussing text Mining and sentiment
+analysis and we'll continue the same
+thing in this particular week also till
+the last week we have done basic
+sentiment mining basic text Mining and
+we have also done some bit of spam
+detection and Etc using KN base
+algorithm here we will actually use that
+in sentiment mining so we will use snif
+base for sentiment mining in this
+session in the next sessions we'll use
+certain
+libraries uh which has been
+pre-developed by some researchers for
+various kinds of uh application in
+various uh places and later point of
+time we will do a little bit of topic
+modeling
+also so in this particular class we have
+we will be using the data set called
+Hotel undor
+review so this is the same old data set
+which have been used earlier by us but
+here I have only included the text part
+so if you see this data set carefully
+that this data set has three four
+columns which is the hotel name the
+review title the over overall rating
+that you have got and the review content
+the basic text of the review and these
+are all content like this place is very
+nice to stay close to the railway
+station the owners are the best and will
+help you with all your questions he we
+would definitely recommend this place
+blah blah blah all of these things so
+each of these thing is one
+review so the quantitative version of
+this particular thing the data set we
+have used in week one if you remember
+there was in the week one we started
+with a discussion that if the overall
+rating is there and you if you also get
+let's say uh the service location
+service Sleep Quality you get the
+ratings of all the stuff then how
+various service attributes are impacting
+your uh ultimate overall satisfaction or
+overall rating that you have given is
+sometimes we find out through regression
+and we also try to find out that which
+of the aspects are more important in
+your service context which aspects are
+not important why you are doing good why
+you are doing bad and blah blah blah the
+same data set we have been using here
+but with the text part so I want to know
+that what kind of uh extra insights we
+can bring in using the text also means
+till now we are only using quantitative
+data now I am bringing in qualitative
+data in this particular model building
+to find find out that how we can get
+enough information from the qualitative
+data also to make certain sense out of
+it so in this particular class we will
+do that so we will be using as usual our
+programming and the name based algorithm
+to do that so if you remember a small
+recap of the ne algorithm it says that
+probability of a given B is probability
+of A and B by probab ility of B which is
+also probability of B given a into
+probability of a by probability of V
+this is something that we will be using
+for example probability of positive
+sentiment let's say positive sentiment
+given a word called
+good let's see if that is so probability
+of this given G let's I write it in this
+way this will be G given plus into
+property of plus divided by property of
+G now in that in in our old data set if
+I have a data set and if I break it into
+training and
+testing
+training and
+testing then in the training data from
+the training data I can have an idea
+that in the training
+data I can have an idea that how
+many how many uh I would say uh reviews
+are
+there which are
+positive and I can also get an idea that
+how many reviews are
+there which has this word
+has the the the word called
+good so this will be basically
+probability of plus and probability of G
+and then we have to find out by doing
+another calculation what is this if we
+can find out these things then I can
+calculate probability of positive given
+G so these three simple data mining will
+be done by n base algorithm so the first
+thing is that so these are P actually I
+have written it in a different way this
+is this should be P okay
+so that is something that we will be
+doing here so if you check this
+particular cent. R this is the r file so
+we are using the same old formula of
+name base but in this context in this
+particular context which is our review
+data set we will be using this thing so
+the first job is to read the data
+Association set working directory to
+source file location and then after
+setting the working directory you read
+the data and the data has 942
+observations of four variables so what
+are what how the data looks like the
+data has the hotel
+name the data has the review
+title data has the review
+text and the data also
+has overall ratings so these are the
+four things that our data set has and we
+will try to see that how this overall
+rating is related to these two stuff the
+review title and the review text now if
+I come to this
+thing first thing that is want to do is
+structure of the data so the structure
+of the data says that my my data set has
+basically if you if you carefully look
+at the structure then my data set has
+942 observations of four variables there
+are four variables and there are 942
+observations means 942 rows and four
+columns are there and the column names
+are Hotel name city which is a factor
+variable with 23 levels that means there
+are 23 different hotels data has been
+captured in this particular data set and
+the review title has review title is a
+factor of 923 levels like basically
+there are 942 different kinds of review
+titles are there it is coming 923
+because some review titles are probably
+same let's say good stay has come more
+than once so if that is the case then
+then then we cannot uh say that they are
+different review title there can be some
+common review title for example very
+good hotel let's say that's that was the
+review title so we cannot do anything
+with that then comes the review overall
+rating review overall rating is the
+quantitative rating in a 1 to 5 point
+scale that somebody has given one means
+in this overall
+rating one means basically very
+bad and five means very
+good and anything in between that let's
+2 3 4 these are mediocre so depending on
+how how much is the cut off we will
+decide whether is a positive review or
+negative review and then comes review
+content which is the text and there are
+941 levels because probably one thing
+one there there is exactly two reviews
+which are similar to each other
+otherwise they are dissimilar to each
+other so we got basically this 942
+observations now I just press crl L to
+clean my console crl L is to clean my
+console and once I clean the console
+console next what will I do so what I do
+right now is I break the data set the
+currently given data set into two halves
+one is the positive reviews and another
+is the negative reviews so what do I how
+to find out positive review we call it
+something called median split what is
+median split find out a median of a
+variable and then split it for example
+let's say if I just find out median of
+data dollar review overall rating so
+that is coming up to be four so Frankly
+Speaking anything any review rating
+which is and if you if I if I just put a
+histogram of the same
+thing this is how it looks like the
+histogram so which one will I say
+positive review and which one will I say
+negative review so can I say that all
+these fives are positive these fours
+probably are also positive so majorly
+biased towards positive review but 3 2 1
+are obviously negative reviews these
+guys are all negative reviews so I can
+say that so if 3 2 one are negative
+reviews four and five are positive
+reviews so what I do here is data dollar
+review over dating is let's say if they
+are greater than or let's say greater
+than equal to if I just write greater
+than that means it should has to be
+higher than four if it is not higher
+than four then it will be negative so
+data review overall rating is if else
+data dollar review overall rating
+greater than the median of that then it
+is one otherwise zero so change this
+thing to one Z is what I'm trying to do
+so I'm changing it to one Z so I will
+later rather say greater than equal to
+okay because if I just write greater
+than that means only five will be
+considered as positive Review 1 2 34
+will be considered as negative review
+which is not the case probably so
+greater than equal to I will say up to
+four it is 4 and five it is positive
+review and otherwise it is negative
+review so I changing it to one Zer so
+now if I just try to see table data
+dollar review overall rating I have 210
+zeros and 732 1s so this is my situation
+right now so next what we I do I will
+make them Factor this one Zer instead of
+considering as zero and one two numbers
+we should consider them as two groups
+two factors so I am changing it to two
+factors now if I want to see the table
+of this thing the same thing whatever I
+told will be there so 210 to give it get
+an idea 210 divided by
+942
+uh that comes up to be 22% are negative
+and around 78% are positive but still
+this is this is biased but this is not
+heavily biased so that we have to use
+something else it is not like that it is
+biased but we can still use this one so
+we will be going ahead now the library
+that I call is this TM Library text
+mining Library so I will call this
+Library there is no package so we will
+what we will do is we'll install this
+thing install t
+will take some time okay it has
+installed now so now I will call this
+Library called
+TM so I call this Library it is saying
+that TM has been built under 4
+3.6.3 but it's okay as long as a warning
+message and as long as the uh other
+functionalities are there we can go
+ahead so then
+as usual we are changing this data
+dollar review content which looks like
+this so we dealing with the review
+content why we are dealing with review
+content somebody else will tell you uh
+so I sometime sometime later I will tell
+you that review content is something
+where the text is of significant size on
+the other hand review uh I should not
+have actually uh clicked riew content
+the whole thing because there are lots
+of content and it will get printed here
+uh yeah so it got printed so these are
+the so this is something which is of
+huge T size you will see that this is
+one content the ambience and the climate
+over uh there tells it all the energy
+blah blah blah so all of this the whole
+content is of a significant size on the
+other hand if I just printed review
+title review titles were small so they
+not not enough words to analyze the
+review title uh that whether they're
+impacting the overall rating but they
+might be impacting more than other
+things so anyways we will deal with
+review content so this content we change
+it to Corpus form as we did in the last
+video so once we have changed it to
+convers form we print the
+Corpus and the Corpus has basically a
+metadata which has 942 documents and if
+I want to inspect the first 10 documents
+these are the first 10 documents so one
+two so these are all text that is there
+now you see in this text there are lots
+of punctuation marks are there lots of
+numbers are there lots of uh various
+other things are there uh so these
+things may not have any meaning so the
+first job as we did any data set is to
+probably do a little bit of
+pre-processing of the data so this is
+very important more so in the text
+context that you have to pre-process
+your data so what do I do to pre-process
+I first content transform to lower that
+means I change the whole data set to the
+lower case so this is equal to sign H
+this is basically equal to sign we have
+discussed in the first class this is
+also how equal to signs are written so I
+run that and in Corpus clean the all
+everything that is there in Corpus clean
+is basically
+a in in the lower form so if I just
+write Corpus
+clean you see that here this I has been
+changed to its lower case or let's
+say visited in end April very so
+everything after full stop has become
+lower case so the whole data set is
+right now in lower
+case then
+I clean I remove the
+numbers I have removed the numbers then
+I remove the stop words so what are the
+stop words stop words are generic Words
+which do not have any contribution in
+the meaning of the data set so we remove
+the stop words we remove
+punctuation we remove white space so one
+by one I'm removing lots of warning
+messages are coming up right now we'll
+not bother later we'll see and then what
+I do is with this data set I create a
+document ter
+Matrix so in my document ter Matrix it
+is also a large document
+and and
+basically the it is document of Matrix
+looks like this that there are lots of
+WS W one two and there are 942
+columns and this is basically a matrix
+where the counts are there all the
+counts how many times one particular
+word is occurring in which
+particular uh review that is
+there now obviously I have to break it
+in training and testing so if you
+remember in the last class we have done
+training testing by taking the first 70%
+or 80% as training and the last 20% is
+testing that we cannot do here
+because there are ways people so your
+Past reviews actually sometimes impact
+your future reviews so how the L how the
+person who has
+uh reviewed last the last review that I
+see of when I I I go and write my review
+I also see the last review and if I see
+that that review is positive sometimes
+my mind also gets diverted towards
+positivity or
+negativity so all I'm trying to say is
+that other people's review might impact
+you so that's why we cannot take the top
+400 as testing and lower 200 as test
+training or something like that we have
+to do it randomly so the for that I am
+using a sample function so sample
+function samples 660 observations from 1
+to 942 in this column I create a vector
+called 1 to 942 out of that 660
+observations will be randomly picked up
+and replacement is equal to false means
+once it is picked up it will never be
+picked up again it is not a sampling
+with replacing it is sampling without
+replacing means if 66 has been selected
+once 66 this particular number cannot be
+selected once more so that kind of a
+sampling we are doing and putting it in
+a so my a is right now some random
+numbers that got generated from 1 to 942
+and then length is
+660 now with this row N name names I'm
+creating the training
+data and minus a means the rest of the
+row names goes to the testing data so
+data dollar TR similarly if you remember
+in the last class also we created
+training testing for the
+DTM and training testing for the clean
+Corpus because we will
+create create uh I would say certain
+kind of word clouds using the Corpus and
+to see that whether word is a way to
+find out whether that it is a positive
+review or negative review and then we
+will be doing our name base using the
+documentum
+Matrix so next what I do is is as I told
+that there are if you remember
+22.2%
+positive sorry negative this was there
+22.2% negative so if I just see
+currently what is the case you will see
+that 23.1% are negative in your training
+data and your testing data
+20.2% so not very different it's little
+bit different not very different so I
+can provide sample once more and then I
+can do it to check that whether the
+profitable has improved a little bit or
+not so let me just try out
+that so 21 and 23 it's okay I think
+that's fine so to have a
+replaceable uh uh or or or or something
+which is obvious which will whatever I
+get and you get will be same you write
+set seed set do seed is let's say some
+number any number 10 so now my results
+and your results will come same so now
+set SE it and then this once more and
+then the training data testing data once
+more then the Prof tables and Etc so
+document our Matrix and proportion table
+so 22.7 7 very good and here also 21 and
+79 so we'll go ahead with this now what
+I do is I call a library called what
+cloud so let's see okay so this package
+is not there so install.
+packages what cloud so let's install
+this one so it got
+installed now with this package I run
+this
+thing oh okay I have to call the package
+first and with this package I run this
+thing so the most common word is
+basically rooms fair enough and then
+Valley friendly helpful some night some
+other words are also there which is
+coming up now rooms has to be the most
+common word so I should have probably
+removed that as my stop part but it's
+okay now if I do the same thing for the
+training data without this
+Randomness then hotel room Etc comes in
+the middle so hotel
+room good food room and rooms are same
+so I should have done something called
+stemming to remove this room and rooms
+thing and then the
+rest now I break the data set
+based on high and low so this is high
+rating where the overall rating is one
+and the low rating of training data
+where the over rating is zero so I'm
+breaking the training data set into
+further two halves high and low then I
+am creating a work Cloud for high and I
+will create a work Cloud for low and I
+will compare that whether they're coming
+similar or not so let's create a work
+Cloud for high so high in this case
+hotel is common but good room
+great uh these are the words that are
+coming up just check remember this so
+good food stuff stay Service Great these
+are the wordss that are coming up now if
+I just try out the same thing with a
+different I will just clean this and
+then I will run with the def which is is
+low then what comes up so hotel room
+rooms are common in both the cases but
+see this good great has gone away fair
+enough staff food room rooms Hotel these
+are all but great is there in a much
+smaller size and practically good is not
+there if you see carefully so then this
+adjectives not the nouns but probably
+the adjectives are something which can
+contribute towards your positiveness or
+negative and that makes sense that when
+we do a review of anything if you say
+that okay I am a good teacher teacher is
+a noun good is an adjective so by this
+good or bad or lazy or or very energetic
+these are the words that we use to
+define how this teacher is so teacher is
+not creating any kind of positive or
+negative sentiment emotion they're not
+creating this adjectives are creating so
+that can be one learning from basic
+exploratory analysis of putting a work
+Cloud now what I will do I will find out
+the frequent terms up to five frequent
+terms so there are 1,67 entries which
+has occurred at least five times make a
+dictionary with this words I'm making a
+dictionary with this words and then what
+I will do is I will create a documental
+matrix only with this word for the
+training data also and for the testing
+data also so two document of Matrix once
+more for the training data and for the
+testing data but only with this
+1,67 wats now remember document of
+Matrix gives you counts I need one zero
+in the last week we have done that so I
+convert
+it
+to basically counts rather than from
+Counts to one Zer yes no I'm converting
+it to that so it has done that now if I
+just check what is
+data uh
+DTM underscore test if I just try to see
+that okay so this I will not be able to
+see this here so let's say 10 1 2
+10 no this is not how I will see
+basically the data this is my training
+data
+so these are one to the word character
+and there are
+corresponding these are the terms and
+these are basically the corresponding
+values 1 2 3 4 5 so I will now use this
+documentum Matrix training to my model
+building so the library that we will use
+for night base algorithm is
+e1071 that is not there so install
+packages e1071
+oh sorry I should have written the E
+properly okay so it is installing e1071
+right now it has installed it now I will
+call this Library it's okay mning
+message but we don't care now dataor
+classifier the model name is name base
+this is the algorithm name while this is
+my x axis which is the time Matrix and
+the Y variable is basically the overall
+rating that you got one Zer rating so if
+I now run a
+simple this thing I got the classifier
+and if I want to see the probabilities
+of the classifier I can see for at least
+first two you see
+bathrooms this is.
+9195 and this is8 I do not think
+bathrooms is something that based on
+which things are changing a lot big is
+not at all changing but how why don't I
+find out group let's find out group what
+this group is so uh if I not if I'm not
+wrong I will find out group
+here good
+here and good is 44 so if I just see
+data. classifier 4 4 instead of one and
+two if I just try to see the 44th one
+this is the goods thing and you can see
+carefully that here
+when good is actually occurring yes then
+it is 8% times this is a positive rating
+and for only 4.7% case so there is a
+huge OD ratios difference 92 is 8id by
+95 is4 so I can say that good is
+something which leads to
+classification so we are doing it with
+the only the review content you can do
+the same stuff exactly same stuff with
+the review title so now I use this to
+predict my data here DTM DM testing data
+testing document of Matrix we use for
+the prediction purpose and then I will
+call the library again the install
+Library install packages so see I am
+installing because today I'm using a
+different system actually if you have
+once installed in your system it will
+you do not have to install again so
+Library G models and then I will do the
+cross tabulation so the cross tabulation
+is saying that I am My overall accuracy
+level is 213 + 33 which is around 246 by
+282 so this many times I'm overall
+correct 87% of time based on this and if
+I try to focus on
+which is basically 75.5 + 117 this one
+now if I try to focus on that this is my
+actual this is my predicted now if I am
+trying to see that how out of actual
+ones how many times you have correctly
+predicted one which is basically 213 by
+223 comes up to be
+955 so once positive rating I'm properly
+identifying negative ratings if I just
+focus on then negative rating
+identification is not so good because
+there are 59 observations which are
+negative basically but I'm correctly
+predicting only 33 of them so which
+might not be good so we have to try to
+improve this classification better using
+further models so now this is an example
+how we can do text mining now I can use
+this particular text mining technique
+which is this na base to create another
+data time Matrix and can predict that
+whether that is a positive rating or
+negative rating so this is how basically
+we create a uh a prediction a easy
+prediction mechanism to predict the
+sentiment of a particular text in the
+next session we will discuss about
+various kinds of libraries that we can
+use for testing purpose thank you very
+much I will see you in the next video

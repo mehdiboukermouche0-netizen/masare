@@ -1,0 +1,668 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shagat from
+vti kakur who is taking we are in week
+nine and this is session three and in
+this session in this video we will
+discuss about customer switching
+Behavior but in in the context of
+product so in the last video we talked
+about how customer Chan can impact the
+service business and here we'll talk
+about
+product so product uh uh sifting of
+customers generally happen in those kind
+of products which are not durable for
+example it if can be fmcg product it can
+be your soap or or toothpaste or or
+shampoo
+where again multiple uh though it is it
+is tangible you can see the product and
+Etc but there are multiple moments of
+Truth means you generally have a
+switching behavior and you Vari sing
+Behavior sometimes that you see the
+product try the product probably you
+have been trying for quite some time and
+then you switch back and then probably
+you didn't like the new product again
+came back to the old product and this
+kind of switching often times happen it
+can also happen for Coke and Pepsi it
+can also happen for let's say Lux and uh
+life boy and Synthol and so on that kind
+of switching is very common now what the
+marketers has to focus on that if this
+is switching cannot be avoided you have
+to try whatever you have to try to
+reduce the switching but the and that is
+done by creating brand Affinity kind of
+stuff but still switching will happen
+but if switching happens then the
+marketing manages Target is that how
+quickly I can bring it back or what how
+I can increase the Stable Market uh
+share of my brand so even some people
+comes goes out from my brand some people
+comes in from from other brand to my
+brand I have to make sure that my
+overall market share remains stable and
+that is something that marketing
+managers try to do so here I am bringing
+in that kind of a case study where uh
+there's a retail shop which is there in
+the market the retail shop is further
+focusing on that how I can Swit te the
+uh customers of the normal Brands to the
+retailing
+brand that means retailer has his
+private levels for example more has his
+private levels or some other uh ad group
+or let's say nilg or different kind of
+retail shops will have big Bazar will
+have their own private levels so when
+those private levels are there they want
+that okay if there is Ashira data I will
+put my private level data beside it and
+I will might try to make sure that
+people who are coming from ASA data part
+a little bit of price sensitive for
+something is there I will put it in my
+ATA in a favorable position and as in a
+not so favorable position so that people
+will pick up Mya and I will give price
+discounts I will give some some uh
+better services and Etc so that the now
+the now retailers are the major for this
+kind of product like ATA and Etc which
+are not which are low involvement
+products the retailer are the pool
+makers not nobody comes to only buy Ash
+to a particular store but they come to
+do groceries shopping and the retailer
+is the pool maker they come to retailer
+X rather than they come to buy something
+they come to retailer EG so that
+retailer when the retailer becomes the
+pool maker in that kind of product
+categories the the S the the negotiation
+power of the retailers goes up very high
+and the because they have high
+negotiation power either they will bring
+in private levels or they will ask more
+money to the
+manufacturers for favorable positions of
+the manufacturer products in the retail
+shop so this is some way of making money
+that they are trying to do now my focus
+is to read in this case study and then
+to see that what kind of things can
+actually uh measured by both the
+retailer or the manufacturer to get an
+idea that how this mechanism will work
+how I will do business how much money I
+should pay how much money I should not
+pay what is the customer lifetime value
+of a customer staying back with me this
+kind of analysis should be done by the
+both the retailer and the manufacturer
+and that is a context where this
+particular uh uh session is in so if you
+come in uh in your files you will see
+there is something
+called brand
+switching. Excel file so here there is a
+case study which looks like this that
+there are seven Brands brand a to Brand
+7 brand one to Brand 7 and brand four is
+the retailers brand and the retailer has
+lots of uh customers and they have been
+collecting data from the customers both
+from their purchase data and sometimes
+through interviews also the combination
+of a purchase data and a survey and they
+found out that what is the probability
+of a customer of brand one who has
+bought brand one in time period one will
+switch to Brand two in time period two
+or band three in time period two or band
+four in time period two what is the
+probability of that those are the data
+that they have collected and they have
+collected for two situations one
+situation there is a promotion one
+situation there is no promotion the
+promotion for whom these guys are
+actually working for their own
+private level Brand This is a retail
+company which has come up with a private
+level brand and it is trying to Target
+that how my private level brand makes
+more money so in this case brand four
+which is highlighted which is bolded is
+the private level brand brand one to
+brand 7even is the normal brand now you
+see if I carefully understand if
+somebody has bought brand one this is
+actually the this particular metrix is
+called transition Matrix so if it's like
+in a in a in a mark of chain if you know
+in a mark of
+chain uh there is a transition so this
+is uh State one this is state
+two and this is State one and this is
+state two at time periods one and time
+period
+two it's like let's state one is
+sick and state two is
+okay so if you are okay if if you are
+sick at time period one what is the
+probability you will still remain sick
+in time period two let's say day one and
+day two if you are sick in day one the
+probability of remaining sick in day two
+is let's say uh
+around
+4 then what what is the probability that
+it will be okay
+6 but if you are okay in day one the
+probability of getting sick is probably
+01 and probability of remaining s is 99
+now that is a transition
+probability now if this transition keeps
+on happening for every time period every
+time
+period after a in number of time period
+which is very large after let's say
+infinite time period you reach
+a steady state we call it a steady state
+so why the probability of S1 and
+probability of S2 is fixed and this two
+adds up to be one so this becomes fixed
+so once this become fixed this is the
+this is the transition probability in
+our case so somebody who has bought
+brand one somebody who has bought brand
+one will
+actually uh change to Brand one we live
+in brand one with with a probability of0
+4 he will never go to Brand two he will
+go to Brand three with a probability of
+.13 brand four with the probity of 0.1
+and so on and if I just do a summation
+of these particular
+numbers I will get the value as one
+exactly one so that is the probability
+that the summation is one that means
+there all the transitions are taken care
+of and if I just drag it for all these
+things it is coming up to be one only
+fair enough so these are the transition
+probability so somebody has bought brand
+4 the probability that he will remain in
+Brand 4 is4 the probability that he will
+go to Brand one is 01 only and see this
+particular transition probability is not
+symmetric over your diagonal element so
+brand one to Brand two switch is not
+same as brand two to Brand one switch
+they are different and those are the
+things that they have collected this
+data from survey and from past purchase
+experiences of the past purchase data of
+the customers now they have collected
+this data into two time periods when
+there is a promotion going on and there
+is a promotion not going on the first
+one is no promotion the second one is
+promotion and promotion is going on for
+whom promot is going on for brand for
+that means the brand which
+is giving less now what is promotion
+promotion means that in the average case
+his price is
+045 and when promotion is going on he
+GES a 90% sorry around 20% discount he
+charges 80% of this value so that is
+promotion and initially when there was
+no promotion going on this was the
+market share initial market share and
+when there was promotion going on there
+was this was the market
+share now with this information we have
+to decide that promotion should be given
+or promotion should not be given by
+brand for and to do what we'll check
+that
+see the first thing is how to check that
+now if this is my transition Matrix I
+just copied and pasted it from the
+previous uh page to this page if this is
+my transition Matrix and this is my
+initial brand promotion then what will
+be after first period what will be this
+thing you see I
+had just understand this thing very
+carefully brand two or customers from
+Brand
+one at time period
+two can come from which
+brands customers at time
+two can
+come so let's say if there are 100
+customers okay if there initially if
+there are 100
+customers then seven customers are in
+brand one one three customers in brand 2
+23 customers in brand three six
+customers in brand four 34 customers in
+brand five 18 customers in brand six and
+nine customers in brand 7 fair enough
+now understand this very carefully that
+if this 7 persons are there at time
+period
+one or in this case time period
+zero how many of of these seven people
+will stay back with brand one at time
+period one from 0 to 1 when I change the
+time time period from 0 to 1 how many of
+this seven people will stay back 42% of
+the seven people will stay back so Point
+07 into 42 fair
+enough how many of brand two how many of
+those customers who bought brand two
+will switch to Brand
+one
+nobody those who have bought brand two
+nobody switches to Brand
+one how many of those customers who
+bought band three will switch to Brand
+one
+4% so these guys bought earlier it was
+brand 3 now it is brand one only 4% so
+23 into point4 is coming from Brand 3 06
+into 01 coming from B 4 034 into so
+basically this row into this column for
+brand
+one if this row into this column is for
+brand one then from Brand two this is
+this row and the second column for brand
+three it is this row and the third
+column for brand four it is this row and
+so basically row and column and do you
+remember how it is being done just it is
+being done like this that there is
+a 1 into seven rows 1 into seven
+Matrix and then there is a 7x7 Matrix
+if I do matrix multiplication this will
+be taken rowwise this will be taken
+column wise one one column at a time so
+first this column then this column and
+this column so basically we are doing if
+it is a and it is B we are doing a into
+B matrix multiplication is something
+that we are trying to do and that will
+give me 1 into 7 so this one will be
+given and this seven will be given so 1
+into 7 another 1 into 7 m Matrix which
+is looking like this only basically that
+will be my output now how to do that in
+Excel matrix
+multiplication so I will first remove
+this so I will just what I have to do
+here so let me remove all this thing
+what to do here that I have to select
+all the cells because I'm doing an array
+calculation all the celles has to be
+selected together in the function bar
+you write is equal to m
+mult m m l t matrix
+multiplication and this is my first
+Matrix this is my second
+Matrix and I close
+this and then I press shift control and
+enter shift control and enter
+and the moment I press it it gives me
+the values at time period
+one the same operations happens with
+time period two so I select this area I
+go to function bar and write m
+m and this is my for time period two
+time periods one's probability is the
+initial
+comma and this
+Matrix and then I close this after
+closing I'm pressing shift control and
+enter shift control and enter so I got
+it for the second one also and the same
+operation I will be doing for third one
+remember you have to select all the
+cells where the output will come because
+matrix multiplication will give you a
+matrix output so you have to select the
+whole output range
+imal
+comma this
+this
+comma
+this close it and then shift control
+enter shift control enter fair enough so
+you see just the situation so first it
+is 6% when you are not giving any
+promotion or we giving promotion it is
+slowly increasing 6% to 8% 8% to 9% ERS
+into 99.7% slowly brand for is
+increasing and that is practically
+happening because not only I'm retaining
+many people here I'm bringing in some
+other people from other so maximum I'm
+bringing in from Brand one but other
+guys also I'm bringing in some other
+customers and accumulating team to my
+brand but will it be going on will it be
+increasing increasing increasing and
+become 100% we'll see
+that now the same thing if I quickly try
+to do with the market share for three
+time periods when there is no promotion
+this was the starting value for the no
+promotion we did the same thing and you
+see that here it is increasing with much
+slower rate 5.5 so Point uh 5.1% 5.2%
+52.6% so
+5.26% basically 5.3% at Max so very
+slower rate this increas is happening so
+that is something that we have to focus
+on that the increase in this particular
+case is much smaller but again the
+question still same that what will be
+the
+ultimate market share if I go on doing
+this if I go on giving promotion or if I
+go on giving no promotion what will be
+the market R before I go to that another
+question has been asked to
+me that what is the transition what
+percentage of Suits customer will retain
+after three period of promotion and
+three period of not promotion so in
+first time period so with promotion this
+48% remains this is after time period
+1 this is after time period one after
+time period two how many persons remains
+after time period two people who remain
+if I just
+copy okay so this is this is
+basically okay so let me let me do it
+properly so after time period two how
+many persons will remain these values
+will be nothing
+but is equal
+to
+mm matric multiplication of this Matrix
+comma this Matrix once
+more and then shift control enter that
+is after second time period so basically
+this many people will remain originally
+suits customer how many will remain
+after time period two this many people
+will remain and then after time period
+three so I will just write here after T3
+how many person will remain if I just
+copy and paste it here and I say that
+this is
+imal okay sorry not this I to select the
+whole area and I
+write M Mar
+this actually
+this
+comma
+this and then s control enter I get
+after time period three what will be the
+case now the transition probability
+changes then the next three periods of
+without promotion so without promotion
+this is the transition probability which
+is different
+so if it is different I have to copy and
+paste that so after
+T4 in case of
+T4 what will be the case again you
+select the whole
+area then go to this you write
+mmt this is at the end of time period
+[Music]
+three and this is at the transition
+probability when no promotion is there
+shift control enter so one round of no
+promotion is done second round of no
+promotion I have to write so I will just
+copy and paste it here delete and then
+write
+mmt this is my first round fifth uh
+fourth round and this is the transition
+probability and then shift control enter
+this is basically
+T5 and after after T6 how much after T6
+it is basically if I just copy it and
+paste it here and if I can if I can I
+can probably delete this one I can
+probably delete this and then I can
+write okay is equal to
+mmt this is my
+T5 and then this is my transition
+probability
+and then if I close and then shift
+control enter and I get after T6 so
+basically you see that if I do some
+rounds of discounts and some rounds of
+non discounts ultimately only 6% of my
+original guys will remain with me which
+is a something which has to be thought
+about that 6% is very less number what
+to deal with it so this is how we have
+to find out that now what is the
+long-term Pro probability is my
+question what happens when then the if
+where is a long-term probability when I
+keep on giving this no
+promotion so long-term probability will
+be what you see that long-term
+probability means that it will not the
+probability will not change fair enough
+so longterm probity means in the next
+time period the probability will not
+change in a very long time if you keep
+on doing this at at one point there will
+be a steady state where the steady state
+into the transition probability is again
+the steady state fair enough so let's
+assume that the steady state is
+X then I have to find out such an X such
+that X into the transition probability
+is still X that means what that means
+that for each of the states the number
+of persons going out and the number of
+persons coming in are same that means
+those who are brand one customers at the
+steady state out of them 10 guys if go
+out and buy something else then 10 more
+guys will come from outside and replace
+these people then only I will be in
+steady state if the number of outflow
+and number of inflow is same then I'm in
+steady state so that is what we will be
+checking so this is a transition
+probability so brand one how many guys
+are going out of brand one so the guys
+who are going out of brand one if I am
+not wrong just one
+minute okay so this is basically I have
+to copy this so
+if how many persons are going out of
+band one so I think this is uh 44 minus1
+this many persons are actually going out
+of brand one 44% remaining means these
+branding persons are going out and how
+many persons are staying coming into
+brand one if I just copy it and paste it
+in as a transpose so that many person
+will be coming in and the same thing I
+have to do it keep on doing for
+everybody so I just copy this
+guys and then paste it here as a
+transpose and then the middle ones this
+is basically 42 minus one because 42
+guys are staying back so this many ones
+will be leaving then. 59 minus one so
+this guys are staying back so this G
+person will be leaving then 04 is
+staying back that means 04 - 1 will be
+leaving 062 is staying back that mean
+that my one is leaving and then
+point staying back that means that many
+persons are leaving and 03 is staying
+back and that many persons are leaving
+just understand what I have
+done see 44 persons were staying back
+from Brand one to Brand one they were
+staying back so how many persons are
+leaving from Brand one 56% so that's why
+minus.
+56 okay and these guys are coming from
+other
+brands so if I just write it down in
+this way that in a steady state if
+B1 B2
+B3 B4 B5 B6 B7 this was the brands
+market
+share then out of these
+Brands 56% after brand one 56% are going
+away and and 2% 6% 1% 6% 7% and 6% so
+2%
+6%
+1%
+7% 6% and 7% of B1 B2 B3 B4 B5 B6 they
+are coming into brand one in time period
+next time period steady States next time
+period and minus. 56 guys are going away
+so if I just do the addition of this
+piing how much will be the total change
+the total change is zero and that's why
+it is a steady state so this into this
+this into this this into this this into
+this this into this this into this and
+this into this this will be zero it is a
+steady
+state so that is the thing I have done
+for every brand and these values are
+zero see this Valu are zero this Val is
+zero
+now if everything is
+zero if everything is zero you will not
+be able to solve the problem so if it is
+let's
+say by any chance if I'm trying to solve
+a into xal 0 solve for x then X will be
+zero you will not be able to solve any
+problem so to so that we do not face
+that what I do is I'm I'm saying that
+the summation of the probability that B1
+B2 B3 B4 which is the steady state
+probabilities the summation of these
+probabilities will be one so to do that
+these are the
+coefficients this is equal to one this
+is what I'm trying to get now what I
+have to solve then if there is a case
+see this is the stady state probability
+is this let's
+say and these are the values and this is
+my y then what what will be the stady
+state probability
+basically the if ax into B is equal to
+this then these values will be inverse
+of B3 to H9 so a inverse into y that is
+what I'm writing here see M
+inverse into j3 to j9 so I have selected
+this once
+and I will just go
+here and press PR control enter and I'm
+getting the probabilities so the
+probability long-term probability if I
+keep on giving this thing is
+5313 now the same thing if I can
+calculate for uh for the for promotion
+case this is no promotion case for yes
+promotion case what is the values I will
+quickly calculate very quickly I will
+calculate so I will copy it and
+practically I'm copying this
+one and then pasting it here as a trans
+poose and then this is basically this
+minus1 and this is -47 to be precise
+this is how much -.
+38 this one is
+-52 this one is
+-41 this one is -. 54 and this one is
+min -. 7 fair enough and then instead of
+doing this I will choose any one of them
+to be one so this is one and then other
+values are 0 0 0 1 0 0 0 exactly what I
+did before so then what will be this
+thing the probabilities will be sorry
+the probabilities will be uh is equal to
+mm within
+that Matrix inverse M inverse of what M
+inverse of this
+people comma okay comma and then into of
+this so that is for shift control enter
+I got the probabilities so this is the
+probability if I just copy this and just
+paste it here you will see that if I
+compare now Brand 4 if I keep on giving
+it will probably saturate at a 10% level
+if I keep on giving the promotion if I
+do not keep on giving the promotion it
+will saturate at a 5% level so this is
+something that is important Now
+understand what I'm giving in terms of
+promotions what I'm
+doing so if I keep on giving promotion
+then that this is my salary no this is
+my this is my price
+045 so
+045 multiplied by the long-term
+probability longterm probability is how
+much
+053 045 into
+053 it is my long-term
+revenue and the long-term revenue and
+and multiplied by whatever and in this
+case 045 if I give promotion that means
+I'm increasing this I this becomes
+9973 so
+0.9973 into how much
+0.045 into point8 I'm giving 20%
+discount and I'm getting see more than
+that more than whatever I would have got
+in a steady state condition I'm getting
+more so I should give on given promotion
+and I will ear more and we have to see
+that how the transition happens but this
+is something that a basic idea that
+whether you should give promotion
+whether you should not give promotion in
+a switching condition so that is where
+we will stop today uh this is a classic
+case of uh uh
+brand switching where the customer
+lifetime value and the switching
+Behavior matters in the as we go on we
+will discuss about customer lifetime
+value how to calculate that and how to
+take a call on that that which kind of
+decisions can be taken in marketing
+we'll discuss about that thank you very
+much I will see you in the next video

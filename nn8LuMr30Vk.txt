@@ -1,0 +1,423 @@
+[Music]
+hello and welcome everyone to yet
+another tech enthusiastic video from Ed
+Eureka today we will be discussing about
+data-driven marketing but before we
+begin please subscribe to add your Akash
+YouTube channel and hit the bell icon to
+never miss an update on the trending
+technologies in the current IT industry
+also if you're looking for an online
+training in digital marketing then I
+have drop down the link in the
+description box below I hope you check
+it now without wasting much time let's
+quickly begin with the agenda for
+today's session so first up we shall
+discuss what exactly is data-driven
+marketing next we shall understand why
+exactly we need it then we will also
+learn where exactly is data-driven
+marketing leading us to followed by that
+we should understand how to approach
+data-driven marketing followed by that
+we shall understand some of the
+real-time examples of data-driven
+marketing next to it we shall also learn
+some of the major challenges that the
+data-driven marketing is facing and
+finally we shall wrap up the session by
+understanding the future of needle
+driven marketing now we shall start with
+the first topic that is what exactly is
+data-driven marketing data-driven
+marketing is the strategy of using
+customer information for optimal and
+targeted media buying and creative
+messaging it is one of the most
+transformational changes in the digital
+advertising that has ever occurred the
+rising quality and quantity of marketing
+data have been followed by explosive
+growth in the technologies for creative
+production and automation these
+expanding marketing tech and ad tech
+sectors now enable personalization of
+every aspect of marketing experience
+data-driven marketing is taking the
+answers to questions like who when where
+what message and making those answers
+actionable usage and activation of data
+often in automated or semi-automated
+manner allows for a significantly more
+optimized media and creative strategy
+this people-first marketing strategy is
+more personalized it has also been
+response
+for driving considerable ro ice in the
+markets now with this we shall move it
+and understand the major benefits of
+data-driven marketing the benefits of
+data-driven marketing and especially
+data-driven advertising are highly
+significant the first one is the more
+efficient media buying data-driven
+marketing is probably the most advanced
+and pragmatic marketing sector by
+leveraging algorithms and machine
+learning at agencies and marketers are
+removing a lot of guesswork from media
+planning and buying this in turn
+enhances customer search experience and
+brinson advanced marketing capabilities
+to sellers and improves their business
+the second one is targeting the right
+customers ad Sprint's and marketing
+messages are optimized to be shown only
+to the appropriate targets for the
+marketing campaign here the customers
+search history is struck and he or she
+is targeted with only the relevant ads
+that helped them to find exactly what
+they're looking for and improvises
+customer experience the next one is
+messaging audience with relevant
+messages the age of Genrich
+one-size-fits-all marketing messages is
+over there is still room for these big
+ideas for some brands but for most
+companies marketing messages must get
+more granular in order to be relevant
+enough to resonate with customers to put
+it down in simple terms all customers
+are not convinced with the same message
+marketing teams should understand that
+what exactly a customer is looking for
+and target him or her with only relevant
+information so now that we understand
+why exactly we need data-driven
+marketing let us move into the next part
+where we shall discuss where exactly
+data-driven marketing is leading us to
+data-driven marketing has led us to the
+introduction of many ideas of marketing
+and reaching out to the customer in the
+best possible way it also led to the
+introduction of many software's one out
+of them is the CRM CRM or customer
+relation management allows marketers to
+track who individual customers are
+including the name and contact
+information sierens enable direct
+mailing and therefore direct marketing
+campaigns batches of customers may this
+different types of messages based on
+whether the marketer thought the segment
+was good fit and what the customer cares
+about the CRM gained new prominence in
+digital marketing with Salesforce
+innovation to bring it to the cloud this
+in turn started the age of sales and
+marketing automation digital data-driven
+marketing came out of the CRM gave birth
+to new category marketing automation
+software example leaders in this space
+include marketing automation companies
+like marketer and Aloka they pioneered
+building individual marketing profiles
+and built on customer interaction
+tracking on the website and email this
+profiling of customers enabled automated
+emailing based on certain triggers and
+activities as well as scoring and
+prospects into segments such began a new
+age of marketing automation as marketers
+began segmenting their customers using
+marketing data they ran into a new
+problem around the amount of data untrod
+users being accumulated customers were
+now being tracked not only on own media
+on marketer websites and emails but also
+increasingly in paid media of an ad for
+running what's now known as pragmatic
+advertising solutions like trucks and
+new star arrows to help marketers
+aggregate the data in more manageable
+manner and produce new insights for new
+targeting and creative plans thus began
+the age of data management platforms
+today marketers are spending over 6
+billions on an ear on data-driven
+targeting solutions like data management
+platforms and demand-side platforms
+however the majority of marketing teams
+are not yet fully activating their data
+they have so far been mostly limited to
+optimizing media with your data the next
+stage is activating marketing data to
+creative and not just media now we will
+have a briefing about creative data and
+media first up creative creative is just
+a message what you create followed by
+that the data data is who will see the
+message and what do we know about the
+people as far as characteristics and
+their past interactions the next s
+medium media is where
+messages appear and which is also to
+dictate their creative requirements the
+data-driven digital marketing you must
+combine all these three elements
+depending on media channel you can
+either combine creative and data into a
+dynamic creative unit which operates
+independently of the media or combine
+creative data and media within the
+confines of the media platform into a
+campaign that targets before data
+creative was produced once with one
+version for everyone
+traditionally you only needed one final
+file or add this file was self-contained
+it could run on any publisher in the
+media channel design has essentially
+produced a creative file and control its
+rendering once the file was passed alone
+as destiny was set in stone
+flashy ad formats like rich media ads we
+used to get consumer attention in recent
+times some publishers like Facebook have
+created new formats that require
+multiple separate assets to be loaded
+for the publisher itself to render the
+final ad this became known as publishing
+a native ad or creative the message is a
+combination of creative as its presented
+to the customer in the context of the
+medium it is running in native ads rows
+just new depth of customer data was
+being generated on social medium social
+media
+quickly surpassed other types of
+customer data in quality now with
+creative media and data coming in
+together marketers want to personalize
+the messages based on who is seeing it
+and where they are seeing it intrusive
+rich media ads are dying giving way to
+nutrients and more consumer friendly
+formats that use message personalization
+not intrusion to gain attention social
+media is in the only channel where all
+of this is possible animam with
+pragmatic advertising and marketing
+automation nearly every aspect of the
+customer journey can be personalized
+keep in mind that data-driven
+advertising doesn't necessarily require
+individualized one-to-one messaging like
+with someone's name appearing in the ad
+marketers must be careful to balance the
+customers experience or the creep factor
+in the ad marketing message
+instead it means knowing what we know
+about the targeted person who may belong
+in larger audience segments of shared
+characteristics what would we do
+differently in the creative but
+data-driven marketing does mean creative
+needs to be personalized based on some
+data attributes of the viewer this may
+be a large shift in mindset of some
+agencies and advertisers now we will
+move ahead and understand how to
+approach data-driven marketing whether
+you are getting started or looking to
+improvise your existing marketing
+strategy there are certain elements that
+you should be considering these include
+the following four stages automate and
+integrate collaboration across themes
+monitor industry changes continued
+measurement now we will understand each
+one of them firstly automate and
+integrate integrating new tools and
+technology into your marketing strategy
+can be overwhelming at times by creating
+an automated process that still allows
+the presentation you will stay true to
+your objectives and avoid complicating
+results followed by that you have
+collaboration across teams because data
+is something that needs to be managed
+across the entire organization marketers
+must ensure information is being shared
+across departments and teams the next
+important thing is monitor industry
+changes keep a close eye on the
+competition so that you can either
+follow suit or learn from their mistakes
+like every other area in the industry
+data-driven marketing is constantly
+changing staying up-to-date on the
+latest trends will only help you with
+your own brand strategy continued
+measurement data-driven marketing is not
+a one-size-fits-all solution it should
+be constantly monitored and adjusted
+based on the results that you are seeing
+this will help identify with tactics
+that are working and encourage buy-in
+from organizational leaders now we shall
+move ahead and understand some of the
+real-time examples of data-driven
+marketing if you are still unsure how
+data-driven marketing might fit into
+your business strategy here are a few
+examples that you should offer some
+inspiration retargeting retargeting is
+important for all digital marketers if
+someone has previously purchased from
+your ecommerce site or shown some
+significant
+why not look for them again let's
+pretend that a member of your target
+audience yes a travel enthusiast who has
+recently booked a vacation trip from
+this data you could automatically offer
+relevant deals based on traveling and
+lodging airfare and similar other
+vacation ideas that would be appealing
+to your target audience
+next is dynamic advertising use social
+media to your advantage by creating ads
+across Facebook Twitter and Instagram
+connect your audience by allowing them
+to sign up and receive more information
+with one click by turning your social
+media outlets into two-way communication
+channels you have now obtained valuable
+information that feeds directly into
+your database followed by that optimized
+paid search analyse your preferred
+customers based on types of keywords to
+search for and consider what the
+competition is targeting as well
+leverage this data to position yourself
+at the top of the most relevant search
+results and drive valuable traffic to
+your website the next one is targeted
+email campaigns is email marketing a
+part of your existing strategy take a
+data-driven approach to email campaigns
+by grouping together your desired target
+audiences while this data will allow for
+automation you will also be able to
+easily personalize messages to make
+one-to-one connections with each and
+every customer now we will enter the
+next phase where we will understand some
+of the major challenges faced in
+data-driven marketing like most valuable
+business strategies there are also
+challenges to successful data-driven
+marketing let's take a look on some of
+the most common struggles they are there
+right Dean due to the complicated nature
+of the job and analytic skills required
+it can be challenging to attract the
+right type of staff that specializes in
+predictive analysis or audience
+amplification learning more about data
+driven or becoming a data scientist may
+benefit you and your team followed by
+that the next important challenges
+departmental Silius the success of data
+driven marketing is largely dependent on
+having high-quality and integrated data
+which is not easy to us to obtain
+frequently different departments will
+while data Oracle's that contradict one
+another followed by that you can see
+commitment it could seem foolish to
+incorporate a data-driven marketing
+strategy if you aren't completely
+committed to it yet there are some
+companies that continue to make that
+mistake even though they might possess a
+defined strategy it won't mean much if
+they are not assimilated with the tools
+needed to succeed finally integration in
+2019 brands on average are using 15
+different data sources to run their
+operations and campaigns but data usage
+is growing exponentially though a state
+of marketing reports Salesforce has been
+tracking brand data usage for past three
+years
+we found that the data is increasing
+exponentially the massive amount of data
+we've been collecting and will collect
+in future is creating a massive data
+glut making sense of it all is for
+artificial intelligence all of this data
+can be analyzed by AI and leverage in
+real time to create personalized
+customer journeys it's necessary for all
+brands to move towards future where
+every interaction with customers is
+customized to them if data is like the
+natural law then applying AI to it is
+like applying some refinement to it and
+bringing out steel hence this is the
+reason why we see widespread adoption of
+a AI by major brands now moving ahead
+the next important stage of the future
+of data-driven marketing is data
+management platform more than 55% of
+marketing leaders are currently using
+data management platform and an
+additional 35 percent plan to attack one
+within the next two years although many
+marketers only see the MPs as useful for
+solving basic issues like content
+personalization and frequency caps on
+ads high performance have begun to
+unlock an additional BMP feature the
+next important stage for data-driven
+marketing is find a balance between
+personalization and privacy today's
+consumers are increasingly empowered by
+technology and by government privacy
+regulations it's not the first order of
+business for brands to obtain permission
+to use consumer data without this
+permission you cannot use to create
+personalized custom
+experiences last but not the least is to
+hire a chief data officer one third of
+the marketers say about difficult to
+meet current data regulations like the
+EU GDP are and data regulations are only
+going to get stricter in the future that
+is why today's leading organizations
+have started putting someone in charge
+of managing customers data that is the
+chief data officer so hiring a chief
+data officer would be crucial to have a
+bright future of data driven model so
+with this we have come to an end of this
+particular tutorial if you have any
+queries regarding this tutorial then
+please write down to us in the comment
+section below and we will respond to you
+as soon as possible till then thank you
+and wish you all a very happy learning
+I hope you have enjoyed listening to
+this video please be kind enough to like
+it and you can comment any of your
+doubts and queries and we will reply
+them at the earliest do look out for
+more videos in our playlist and
+subscribe to any Rekha channel to learn
+more happy learning

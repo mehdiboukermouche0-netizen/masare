@@ -1,0 +1,715 @@
+[Music]
+[Music]
+hello everybody this is Professor shag
+chat from vti kakur taking the marketing
+analytics course for you uh this is week
+two and session three is something that
+we will start with in session one and
+two we talked about what customers want
+in session one we have shown that from
+how from uh customer review data you can
+find out uh the preferences of the
+customers and in uh session two we have
+started with briefing about conjoint
+analysis that is another quantitative
+technique which you can use to find out
+what are the various preferences of the
+customers and you can also get data
+about the preferences about various
+attributes and the attribute levels so
+you can find out if you are if somebody
+is trying to buy a uh let's say a laptop
+then how much is the preference for 2GB
+Ram or 4GB Ram or 8 GB Ram how 4 GB RAM
+and 8 GB Ram are different from each
+other exactly attribute level preference
+you can probably try to find out so in
+this session we will actually in as a in
+a Hands-On kind of way we will try to
+see that how I can find out all of these
+things
+so the first thing is let's say you are
+trying to buy a car in this particular
+case we are trying to think that we are
+trying to buy a car and then you
+probably go and ask some people that
+what are the major features major
+factors aspects that they think is
+important when they are trying to buy a
+car and I find out that this this is the
+let's say the three things that people
+think is important one is fuel one is
+capacity means sitting capacity and the
+third one is the price so these are the
+three things let's say that comes up to
+be important and I also find out that
+there are three labels in this so I told
+that all of these things are has to be
+mutually exclusive like Fuel and
+capacity should not compared with should
+not be compared with each other and
+again capacity and price should not be
+compared with each other now sometimes
+you can say that okay capacity and price
+might be related capacity goes up price
+goes up uh that can be a problem so if
+that is the case then probably price
+will not be a good variable that you
+should take on the other hand if you
+think that okay even the diesel the fuel
+uh type will change the engine type and
+engine type has different costs that
+will contribute towards the price then
+that will also have a impact so it is
+better if you have taken something else
+instead of price so whatever be the case
+in this particular case probably I have
+taken price and these are the three
+levels my levels are very I would say
+objective Concrete in nature it's no
+nothing is there where you can actually
+say that okay uh there is some ambiguity
+it's not there diesel you know what is a
+diesel engine you know what is a petrol
+engine or you know what is a CNG and
+then we all know 8 Seer means it's a
+little bit bigger six CER means it's a
+more of a uh I would say
+the probably Innova kind of a car and
+for C might be something like a maruti
+desire kind of a car so so we all know
+we have seen all of these things and
+this kind of price ranges and capacity
+ranges and fuels are pretty common to
+us now there are three factors and each
+factor has three levels so that will
+lead to 3 into 3 into 3 that means
+around 27 exactly 27 combinations can be
+created out of these things so what I do
+after knowing that is I go and ask the
+customers how they prefer this thing so
+in your data set there will be a conjoin
+data do Excel file conjoin data price.
+excl file and if you go to the first one
+you will see in this file I will just
+make it a little bit bigger you will see
+in this particular file there is serial
+number and and then fuel capacity price
+and rating these are the three things so
+this is a rating based conjoint analysis
+so where we have given so for example
+for the first person we have given nine
+choices out of those 27 we have choosen
+nine and we have choosen in such a way
+this nine when you are choosing you are
+not giving the full design full
+factorial design so when you're giving
+the full factorial design you will give
+27 combinations to this guy but when you
+give 27 combinations to the to one
+person it becomes very difficult for
+that person to rate so that and to
+differentiate one with the other so he
+sometimes gives J so he follow a his own
+htic rather than a properly thought out
+rating so that might actually impact in
+the quality of the data that you are
+collecting so instead of that we
+sometimes give a uh subset of the of the
+overall design overall and that subset
+will have a orthogonal design orthal
+design means that if I give this nine
+choices and if I run this for this table
+the table that I've have selected if I
+run a correlation uh for each column it
+should be very close to zero like the
+fuel and the capacity should not be
+correlated Fuel and price should not be
+correlated and capacity and price should
+not be correlated so this kind of a
+design is called orthogonal design and
+this is something that we are giving so
+there are various ways to create orop Al
+design out of the whole full factorial
+design that means full factorial design
+mean all the 27 choices so all all
+possible choices and orthogonal design
+is a subset of
+that where the correlation between one
+variable to other variable will be close
+to zero or absolutely zero so that kind
+of design is called orthogonal design it
+is very it it there are softwares that
+we can use and in a different session
+probably or different video different
+link I will show you how to give how to
+create this orthogonal design out of a
+full factorial design but let's say I
+have created such such kind of a design
+which is a subset of the hold part and I
+have given this nine choices to one and
+this one guy the the person number one
+serial number means here the person
+number the person number one has given
+rating for this nine
+options these are the ratings in a 1 to
+10 point scale let's say 10 means most
+prefer prer and one means least
+preferred he can also give ranking let's
+say instead of rating if you have given
+ranking and one to 9 means one is most
+preferred one rank and nine is least
+preferred rank now if we use ranking
+then the only difference from rating and
+ranking is in the analysis part is you
+have to change the ranking to reverse
+ranking that means if you have to change
+the nine to to one and one to n so
+anything who gets a one ranking should
+get highest rating and anything who gets
+the nine ranking that means lowest
+ranking should get the lowest rating
+that means one nine ranking should lead
+to one so I will reverse it so all I
+have to do is 10 minus the rank whatever
+you have given so 10 - 1 will give me 9
+rating 10 - 9 will give me 1 rating and
+so on so if we by chance instead of
+rating I had ranking I will just change
+it to a reverse code that's only thing
+that you have to
+do why rating and ranking sometimes it
+is sometimes customers know that okay I
+prefer prefer A over B but I do not know
+how much so when I do not know how much
+then if you ask me to rate that becomes
+difficult sometimes on the other hand
+rating if uh the the options are more or
+less popular they know they have used it
+before and Etc if if there is much
+familiarity of the customer with the
+product category and Etc then I think
+rating is a better option to go ahead
+with so you ask each of the consumer
+that okay if I give you a car which has
+fuel capacity fuel as one that means
+fuel as one means
+like uh Fel one means it is Diesel and
+then Capac vity is one that means it is
+also 8 seater and price of 12 lakhs so
+if this kind of a car option if I give
+you how much will you rate that car or
+will you actually will be interested to
+buy that car and Etc so this kind of a
+data has been given now I only thing
+that I have to do is I have to find out
+how rating is getting affected by these
+three guys now here you see in the fuel
+fuel 1 2 3 these are actually C
+categories these are not numbers so I if
+I do a regression I have to use these
+three variables as categorical variable
+and I have to create dummy variables for
+them so I have to create for Fu one
+dummy fuel 2 dummy probably I can keep
+fuel 3 dummy as the reference point and
+then again capacity one dummy capacity 2
+dumy capacity 3 becomes a reference
+point and then I can also uh create
+price one dummy price two dummy and
+price three becomes the reference point
+so any of these three things I can
+do so I will quickly do that in R I have
+given you uh a We
+234. R file so that file if you can open
+that file will and there is a CSV file
+also has been given that CSV file is
+nothing but the data part of this
+particular thing so if you just set your
+working directory put all the files that
+are there for this particular session in
+the same folder and then you set working
+directory to source file location and
+then you read this data the data is
+nothing but 540 observations of whatever
+I have shown right now so this 540
+observations are actually data collected
+about
+nine observations nine options for 60
+respondents so each respondent is giving
+nine options there are 60 respondents
+which creat 540 observations now this is
+also one of the strength of conjoin
+analysis which can create lots of data
+from small number of samples so nine is
+okay somebody probably can even compare
+up to 12 or 13 or 15 something like that
+it's okay still okay so let's say 16
+options you're giving and there are
+let's say 60 obser people so 960
+observations you are creating out of 60
+people you are getting 960 rows and it
+is good enough to run a regression where
+you have three four variables or
+probably let's say eight factors eight
+categories in total so so that is a very
+big advantage of conjoint analysis where
+you can create lot of data from a
+smaller
+sample so I check the structure of this
+data and the structure of the data says
+that obviously it is reading from a CSV
+file CSV file does not know whether fuel
+capacity and price are whether they are
+categorical variables or not they are
+all in this case they are all integer
+variables so I run I first change them
+to categorical variable Factor variable
+in this particular case and then I just
+run a regession as simple as that simple
+linear regression so what I do I in the
+line number four I have written for I
+varies from 2 to 4 why 2 to 4 because
+fuel capacity price these are the three
+things that I will change they are from
+second column to Fourth
+column second column to Fourth column
+what will it do data comma I that means
+data data data is the name of the data
+set in this data set the I column will
+be changed
+how whatever I column was change it to
+its factor form and save it back so
+change the data's ith column to its
+Factor form and then save it back to
+data's ith column and do the same
+operation for IAL 2 IAL 3 IAL four so we
+just run a loop here for Loops as simple
+as that so I run that and then I again
+check structure of
+data and now I see that these guys have
+been changed to factor variable with
+levels as one two and three these are my
+three levels so one two and three and
+one is level number one two is level
+number two and three is level number
+three so I am more or less okay so now
+only thing that I have left is I run a
+regression so I run a regression where
+rating is my y variable and fuel
+capacity and price all these three
+things are factor variables this becomes
+my X variable so I just run a simple
+linear regression
+so I so you can probably run some other
+kind of regression probably ordinal
+logic regression or something like that
+but for Simplicity purpose simple inner
+regression works so see in this
+particular marketing research or
+analytics there is always you can bring
+in complexity but the difference between
+being a very hardcore data scientist and
+being a uh being a I would say business
+oriented analytics guy is the difference
+between this to is that there is always
+a dilemma there is always a tug of word
+between how much complexity I will BR in
+bring in this thing and how much of that
+will be useful so if I am running this
+codes and Etc because it is difficult
+once
+you once you learn a few lines of coding
+it becomes very easy to run things which
+are repetitive otherwise let's say if I
+you try to do the same thing in Excel
+for three columns I had to create six
+dummy variables one by one so I have to
+write if els for six times and then I
+have to run a regression put all the X
+variables in one place y variable in one
+place and Etc so there were lots of
+problems and if the data size were
+bigger then there was also a problem so
+that's why we are using R because R yes
+it is tough to learn initially but once
+you learn probably a few bits of R you
+do not have to become data scientist to
+be to learn marketing analytics you can
+learn few lines of coding so you see the
+all the thing that I'm doing in this
+case is 12 lines of code and in there
+also comments are there probably four
+five lines of code so four five lines of
+code is actually what you all need and
+they are repetitive codes this the same
+code I will copy and paste it and do
+something else as well so that is why I
+suggest that you try to do it in R by
+small small uh coding and then you will
+try to interpret it in Excel or in in
+some other place Etc so here what I'm
+doing is fuel capacity price are my
+three x variables and rating is my y
+variable I run a simple linear
+regression I am not doing much complex
+model because that the return of those
+complexity is not much higher whatever
+this simp simple linear regression can
+give I will not get very extra very I
+would say very much different
+information by doing a little bit more
+sophisticated econometric technique so
+that's why I'm leaving it here so if I
+run this regression I get certain result
+and this is the same result I just
+copied and pasted it here so that we can
+discuss so in the this is the PPD so if
+you see that our F statistic is
+5 uh actually 5055 which is pretty high
+the P value corresponding to F statistic
+is lower than 05 so we are happy with
+this regression our adjusted R squ is
+very high
+9982 that is also something that makes
+us happy and then this is the regression
+that I get now this is probably a data
+set that has been created but in real
+life situation this much high ad just
+RAR might not be the something that
+we'll get but as long as you getting
+good enough probably more than 3.4
+adjusted rcar in con of marketing it is
+good enough so this is subjective some
+in there lots of research papers or lots
+of Works in marketing is done where the
+square is further lower but that is
+okay as long as it's a subjective
+decision you can somebody takes Point 2
+as the cut off somebody takes 7 as the
+cut off and the so so you can take as
+per your wish but lower than point2 is
+probably not something is good now if I
+try to interpret these things all my
+variables are coming significant that is
+one thing so a e all of them are coming
+significant and then the next thing that
+I have to check is that here e for each
+of the categorical variable fuel
+capacity or price fuel one has been
+taken as the reference capacity one has
+been taken as the reference and price
+one has been taken as a reference so if
+if Fu one is diesel if you remember
+diesel petrol and CNG so diesel in
+comparison to diesel petrol is preferred
+less minus 266 but the least preferred
+one is CNG which is minus 4.33 there can
+be any number of reasons for that I'm
+not going into these details why but
+there there are reasons for that then
+the most preferred is 12 capacity uh I
+think not sorry 8 capacity and then
+capacity 2 means 6 C six capacity is
+little bit less prefer minus 2.4 and
+capacity 34 CER is further less
+preferred keeping everything else
+constant minus 4.6 so it is not that 4 C
+is less preferred but if I keep the
+price and the fuel as constant let's say
+for the same price 8 lakh rupees will
+you prefer a four SE or two
+it's C depends on what kind of car you
+want to have but here in overall level
+we try to find out that okay capacity
+higher capacity is preferred as simple
+as that and then higher price is not
+preferred so uh you will see that uh
+price one was if I'm not wrong 12 lakhs
+price two was 8 lakhs price three was 6
+lakhs or something like that okay 12 8
+and 4 so 12 is least preferred 12 to 8
+the preference increases by
+2.6 and that to another price three
+which is 4 lakhs preference increases by
+3.4 so that is something that we are
+getting here now I have just copied and
+pasted it
+here same thing in other than the other
+than uh the I would say uh The Intercept
+I have pasted the rest of the things now
+I have to find out there are many things
+that I can find out from this particular
+observation so one regression analysis
+and I can find out lots of stuff from
+this thing and we will slowly do one by
+one to find out what are the various
+things that I can deal with it the first
+thing that I want to know is which of
+these three attributes are important
+remember we told that we can ask the
+customer that okay do you think fuel is
+important or capacity is important or
+price is important in a 1 to 7 point
+scale one means no important seven means
+very high important they will give some
+rating and when they give some rating
+that it comes 5.8 6.2 5.9 I don't know
+which one is something which is bigger
+which one is lower or something like
+that so this is something is more I
+would say from their preference inherent
+preference it will come up for example
+you will see that if you do something
+wrong in fuel the change of preference
+is 4.3 so 0 to 0 is the upper limit
+minus 4.3 is the lower limit some people
+actually try to change all of this beta
+coefficients in such a way such that
+each attribute are of similar level so
+they find say that change it in such a
+ways that each attributes this is beta
+coefficient the alpha coefficient will
+be such a way that each attribute
+coefficients Alpha coefficients if you
+add them up it should be zero for
+example I change it in such a way such
+that
+if I add these three guys up it is zero
+but the distance between zero to this is
+still there distance between - 2.6 is to
+-4.3 is still there and so on so how to
+do that it's easy you find out the
+average of these three guys and subtract
+it from each of the observations so C7
+minus average of C7 to C9 and that is
+the same thing that I'm doing it for C8
+also and C9 9 also so this is the alpha
+coefficients which gives me that if I
+put all these three categories in the
+same level if they are if the all these
+three three variables in the same level
+if they are equally important then how
+one factor can be compared with another
+fact another level so that is something
+that is the first job and if you can
+plot it this will give you part vs but
+that is not something that we are right
+now focused on I am more focused on in
+the importance of each of the variables
+so what is the importance the importance
+is the difference between it's a
+function of the difference between the
+lowest coefficient and the highest
+coefficient under one categorical
+variable so let's say one categorical
+variable is fuel the lowest coefficient
+is 0er minus 4.33 and the highest
+coefficient is 0 what is the difference
+4.33 so that comes up here similarly
+here the lowest coefficient is zero or
+sorry- 4.6 the highest is zero what is
+the difference 4.6 here it is 0 3.4 what
+is the difference 3.4 so each anything
+you do wrong in price and anything you
+wrong in capacity capacity will change
+the preference up to 4.6 here the change
+of preference can be up to
+3.4 that is the unit the maximum change
+that can happen now this importance
+scores nothing but the the individual
+values by the summation of the three
+values so this is nothing but E7 by
+summation of E7 to
+E15 what is E15 just one minute it
+should be H yeah E15 exactly so the
+these
+three these three values I find out 3537
+28 gives me an idea that capacity is
+something that is more important the
+next important variable is fuel and the
+third important variable is price so I
+get a preference and these preferences
+are not coming from the customer's mind
+or whatever they're saying probably it
+is coming from the customer mind we are
+getting the inherent preference that
+they don't know they give some
+preferences and from that I can find out
+that these are the three important
+scores they are not verbally saying
+because often times what you ver say is
+not how you behave so I am trying to get
+this data from the behavior so that is
+number
+one so this is something that I've
+reported here also now I will show you
+there are lots of different stuff that
+we can do using this uh conent analysis
+and there are three four things the
+first thing that I will talk about is
+something called a brand pricing
+decision so how I can use this
+particular thing to decide a price of a
+product so one thing is simple here so
+let's say keeping everything same
+keeping everything same if I change
+from capacity 6 C to 4 CER how much
+preference is dropped the preference
+drop is - 2.42 - 4.6 fair enough so -
+2.42 - 4.6 means how much it is actually
+- 2.2 so if I change my
+capacity if I change my
+capacity from 4 to 6 oh sorry from 6 to
+4 the corresponding change the Delta
+utility is min -
+2.2 fair enough now how how I will price
+that how I can compensate that by
+changing the price so price if you see
+carefully the Price's decision is
+something like that that from let's say
+it was in 8 lakhs now I have to decide
+the price so in 8 lakhs it is 2
+2.6 and 4 lakhs it is 3.4 so if I just
+draw this at 8 lakhs and 4 lakhs this is
+price this is
+utility or something like that so the
+corresponding preferences is at 8 lakh
+it is 2.6 let's say this is 2.6 and this
+is
+3.4 okay and I have to so what is the
+distance between them the distance
+between them is probably
+uh8 right8 so I cannot actually I I have
+to further extrapolate it so if it is 8
+lakhs I have to further extrapolate it
+because I have to find out minus one12
+so it's an assumption then that below 4
+lakhs also it will go in the same level
+so for 4 lakh drop the utility that you
+get
+is8 so how much do you have to drop it
+actually you have it will come to the
+negative part so this is probably not a
+good example but I would try to say
+let's say your price was 12 L initially
+so I will just change it quickly so
+let's
+say let's say your price
+was let's say your price was 12 LS
+initially so at 12 LS it you were at
+zero fair enough now you have to manage
+for minus 2.2 so from 0 to 2.6 drop
+happens so when you change from 12 lakhs
+to 8 lakhs the utility drop happens from
+zero to so you gain utility 2.6 but you
+have to gain 2.2 because 2.2 is
+something that you're losing so how much
+will be that thing so if this is at 8
+lakhs it is
+2.6 and at 12 lakhs it is zero so this
+is the table this is the equation and
+you are trying to find out where this
+2.2 comes so let's say this is 2.2
+correspondingly this is the point and if
+you write a straight line you try to
+find out what is this
+score right what is this score so how
+will I find out that let's say this
+distance is
+X how much is this distance this
+distance is 2.2 so can you check
+carefully carefully check can I write X
+by 2.2 is = to 4 by 2.6 so this this
+much this much I would say this much
+divided by this
+much so for the small uh I would the for
+the small uh
+triangle the ratio between the the the X
+and the height which is 2.2 is equal to
+for the bigger triangle This Much by
+this much which is like 4 by 2.6 so then
+what is X x is 4X 2.6 into 2.2 whatever
+is the value and what is your optimal
+price that you can do your price is
+basically 12 - x whatever is the value
+so you can get a little bit of pricing
+by this that is one way another way I
+just told you that it might not have
+been a good decision to in include price
+here so let's say instead of price you
+have taken something else you have taken
+fuel capacity and let's say I don't not
+know the engine type or let's say
+whether there is some so power steering
+is there or not or something like that I
+do not know some other variable you have
+taken which is not related to fuel not
+related to
+capacity but instead of asking rating or
+ranking in the data set you have asked
+willingness to pay if you remember what
+is the price what is the best price that
+we can do we can find out the optimal
+willingness to pay willingness to pay of
+the customers if so customers will try
+to maximize customers will try to try to
+maximize V minus P we are trying to find
+out this V instead of that we will find
+out the price component we will say that
+wtp willingness to pay is equal to youri
+price so if I find out will willingness
+to pay of the customer then it will
+actually give me directly how much they
+are monetary rather than preference and
+Etc how much they willing to pay for a
+certain attribute an attribute level so
+I directly ask willingness to pay and
+they give me the monetary figure and
+then I do the same regression now I get
+this particular equation as a function
+of so all of these things is willingness
+to pay if I have a new new observation
+let's say a new uh uh car and that car
+has Diesel with uh capacity six and with
+price 2.6 so I can directly uh so sorry
+price 8 lakhs so then I can directly
+find out what is the willingness on in
+not price probably something else I do
+not know so category uh variable X3
+which is 8 I think let's say so then I
+can directly find out what is his
+willingness to pay his willingness to to
+pay will be the coefficient is 10 so
+10 if it is diesel then it is 0 10 + 0
+if it is 8 C then again plus 0 so again
+plus 0 and then if it is something else
+plus
+2.6 so 12.6 so something like that so
+instead of asking the preference I can
+directly ask the willingness to pay and
+I can find out the price that they are
+willing to pay that is one way another
+way is if you have by chance have taken
+price as one of the consideration you
+can do this kind of a maths a little bit
+to find out it's a interpolation or
+extrapolation by chance if you are
+trying to find out that if your price is
+12 and if you have to want to find out
+how much will be the price above 12 then
+you have to do extrapolation with an
+assumption that this point can be
+extrapolated this way and this point can
+this line can be extrapolated in this
+way so that's a assumption that you take
+but you do extrapolation and find out
+that what is the optimal price in this
+case from 8 to four drop I could not do
+because then the price would have been
+negative which is not a practical case
+so that is why we will stop this
+particular video I will come back with
+the next video with further more
+applications of conjoin analysis thank
+you

@@ -1,0 +1,819 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Professor
+shagat chhatari from vom IIT kakur who
+will be taking this course for you so in
+the last video we were dealing with uh
+Hotel Rie data set and what did we do
+till now so I have done so if you see
+this I have read the data get a little
+bit of idea of the data and then
+summarize the data and while summarize
+the data we use DPL VI Library so if you
+do not have that you have to install
+that and then I created a summary of the
+data set for the whole hot all 23 hotels
+and that summary had the overall rating
+and that summary also had the mean of
+the location service and various other
+aspects six other aspects and then we
+also found out that how I can create how
+I can actually compare my hotel with my
+competitors Hotel so we selected two
+hotels from r k by chance and then we
+created summary 2 and we were about to
+create a bar plot of the performance of
+these two hotels so that is where we
+have stopped so while I have started
+this video I have actually cleaned my
+console clean my global environment so
+if you are continuing from the last
+video just now then you do not have to
+do all this stuff but all those guys who
+have who are starting this video and
+seeing this video separately than the uh
+probably the uh session five video then
+you have to do the same thing that I'm
+doing right now so clean your global
+environment clean your console set your
+working directory to source file
+location again and then from line one to
+line
+21 select the whole stuffff line one to
+line 21 and press run so that you and me
+remain in the same page that is very
+important as we go
+ahead so now that we are in same page
+and I have the summary two which looks
+like this where there are two hotels and
+their overall rating and their
+performance of each of the attributes
+has been given I will actually try to do
+a little bit more work
+so the first thing that I will try to do
+is to create a b plot B plot means B
+plot looks like looks something like
+this so if I I will just clean this
+first and so let's
+say I am planning to create something
+like this where let's so for hotel one
+it will look like this hotel two it will
+look like this and then there will be a
+curve and then there will be let's say
+and the second column will be like this
+always so this is let's overall rating
+this is aspect one this is aspect two
+and this is the ratings and this is the
+variables probably and this is Hotel one
+and this is Hotel 2 This Is The Legend
+So something like this is what I will be
+trying to create why I am trying to
+create this because this gives a very
+measurable idea that okay overall
+waiting wise Hotel one is worse than
+Hotel 2 and that is measely contributed
+by A1 though A2 wise Hotel one is much
+better than Hotel 2 uh A2 might not
+matter probably that's why this kind of
+result is coming so this is something
+that we are going to create now so to do
+that the code is barplot the function is
+barplot so you can go and find out the
+help of barplot how to find out the help
+of bar plot you have to write question
+mark and then bar plot and press and
+enter or you can write help within
+bracket bar plot so any of these two
+options you can
+do so bar plot so B plot will actually
+use a matrix in it so what I'm trying to
+plot here I'm to trying to plot here in
+the data so not here in this data set
+summary 2 whole this all this from here
+up to SRV everything I'm trying to plot
+but I cannot give the input this is
+something that has been written by
+somebody and and he has written it that
+way that the input has to be either a
+vector or a matrix so here because we
+are creating a bar plot of multiple
+parameters it is not a single parameter
+it is multiple parameter so the input
+will be a matrix so I have given the
+input as mat matx so summary 2 comma so
+you will see summary 2 is the data set
+summary two data
+sets if I just see this much summary two
+data sets all the row because nothing
+written before comma and 228 that means
+leave aside the First Column which is
+the hotel name and other than that use
+all other column that means overall
+rating to service all other column you
+use and then
+change it to its Matrix form as do
+Matrix so if I just click it and print
+it here it will be just this this is a
+matrix format this is the input in the
+barplot okay this particular Matrix is
+the input in the bar plot and what else
+it is asking me that when I put the bar
+plot what will I write here so here I've
+written o A1 A2 so what will I write in
+my case so that is the names argument
+names. ARG names argument is what the
+column names of summary 2 what are the
+column names of summary 2 if I just
+write column names of summary
+2 and
+then 2
+to8 so that will give me this column
+names because second column to eighth
+column I am creating a subset of the
+data set and then I'm trying finding out
+the column NS so the these are the the
+aspects and the overall rating comes at
+the bottom of the chart so that's how I
+have created then I have also is asked
+that what is my X level so x-axis what
+will be the level the level is aspects Y
+axis what is the level ratings you can
+give any other name doesn't matter now b
+side is equal to True b side is equal to
+True means I have two hotels so one way
+of representing it is this another way
+of representing somehow somebody can
+create something like this so it is
+Hotel one this is Hotel 2 this is Hotel
+one this is Hotel 2 and this is Hotel
+one and this is Hotel 2 overall A1 A2 so
+basically stacked this one is stacked
+view so something like this somebody can
+create this is a stack view so when you
+try to create a stack view you will
+write bide is equal to false when you
+try to create do not want to create a
+stag view you will write bide is equal
+to true so I have written bide is equal
+to true and color I you can choose
+anything I have written 5 comma 6 you
+have to choose two colors there are lots
+of colors available you can choose 1
+comma two it will come black and
+probably red and then if you so RBG and
+so on so so if I just select this two
+lines the bar plot line and run this one
+I get here in the plotting area I get a
+plot like this and I will actually make
+it a little bit Broad and you will see
+that there are overall rating value for
+money location Sleep Quality and so on
+and the ratings are coming up and I can
+fairly see by seeing this and if you can
+probably also want to add up a legend on
+this so Legend is
+xal 2 yal 2 is actually the location of
+the legend where x axis and in y axis at
+what level it will be printed and what
+is the Legend legend is equal to summary
+2 comma 1 so summary 2 comma 1 if I
+just to and print out this much this is
+nothing but see two levels one is
+ponas and other is radika regeny Raa so
+these two names gets printed and the
+color is the same color that you have
+choosen 5 comma 6 so if I run this also
+the legion also the legion gets comes
+here so this is a very common oper uh
+thing that happens in in art that
+sometimes it hangs so you it is that's
+why it's a very good practice that you
+keep on saving whatever files that you
+are creating so that you do not lose
+stuff yes so what we'll do now is is
+that we will create the bar plot and the
+bar plot will look like this so as I
+just told that there is a matrix that
+you have to create and then the names
+argument and the X level y level and B
+side is equal to true so and color is
+equal to 56 so when I run this it looks
+like this and if I just make it bigger
+it will look like this and I get an idea
+that okay so based on this thing I can
+say that overall rating so overall
+rating I can say that the blue one I'm
+not telling which one is which because
+uh the first one is basically the blue
+and the second one is pink uh the first
+one the hotel one is not doing as good
+as Hotel 2 obviously the overall rating
+is a little bit lower based on the data
+set that we have and I can also say by
+seeing this particular uh this thing
+that okay so that vfm is more or less
+same location is also more or less same
+one of the major thing with which is not
+same is cleanliness so cleanliness is
+much lower for uh for the blue guy and
+probably the SRV is also much lower the
+service is also lower than so I would
+strongly say that the last four aspects
+SQ RMS cleanliness and service these are
+the four
+contributors now it is very easy to say
+that cleanliness is a something that you
+can improve right very easily and
+sometimes if you
+improve cleanliness it might also have
+an effect on SQ that is service Sleep
+Quality or if not sleep quality at least
+in SRV the service it will have an
+impact on that so it it might be a more
+economical choice that I will focus on
+cleanliness now other than that I have
+to also focus on that which one is more
+important and which one is less
+important this is something that matters
+how I will find out that with we have
+discussed in the previous video that I
+have to find out that using something
+called a uh uh a regression equation
+where overall rating will be my y
+variable and X1 to X6 which is all the
+aspects will be my X
+variable so before we R regression there
+are certain steps what are those steps
+the first step before you run a
+regression is that we have missing value
+so miss missing value imputation is my
+first
+step then what is the step so I will
+deal with that there are lots of ways of
+missing value imputation ideally that
+should have been done in uh that should
+have been covered in a course called
+introduction to business analytics here
+you can I will just follow something
+called a uh median imputation because
+you see all our observations we will see
+later point of time all our observation
+is uh a little bit of
+I would say bias towards the higher side
+that means the more numbers of fours and
+fives are there that than twos and
+threes and uh ones probably in the
+review so it is not symmetric and if it
+is not symmetric probably median is a
+better choice than mean to uh when I'm
+doing the imputation because that will
+not change the distribution of the data
+so that is something that I am trying to
+do the second one is missing value
+imputation after that we have to also
+find out outliers because this is a
+linear regression uh all of variables
+are let's say I can assume them to be
+numerical and continuous and if by
+chance I'm assuming them to be
+continuous we'll see that whether that
+assumption works or not but if by chance
+that they are continuous then there
+might be outliers and I have to find out
+those outliers and remove them that is
+Step number two and step number three is
+basically we have to see correlation so
+at least the X variables cannot be
+correlated with each other to run a
+regression that is also an assumption
+that we have and we have to check that
+whether that is fulfilled or not and I
+will stop here uh there are other things
+that you have to check we have to check
+for heteroscedasticity you have to check
+for variance inflation factor and Etc
+but today's class is only about how to
+do it in Excel uh sorry in our in in
+easy format so I will not focus on that
+so let's say the first one is missing
+value so what I'm writing here carefully
+see for I is equal to 6 to1 now how do I
+know 6 to1 because I have checked the
+names of data and the missing values are
+there in the service rating the aspect
+wise rating part so those are six that
+is rating value to service rating
+service these are the six aspects where
+uh the na values are there and which
+will be used in my X as my X variable in
+the regression so I am focusing on them
+6 to 11 so for I is equal to 6 to 11 so
+here I told that how to what these names
+do within bracket data will come in
+handy so I in 6 to 11 what happens is
+this I keeps on changing I takes the
+value of six and then seven then eight
+when I takes the value of six data then
+comma 6 that means the sixth column will
+be replaced in such a way such that if
+else if else means if something happens
+you do something if that does not happen
+you do something other so there will be
+if Els if you remember there are three
+things in ifs in if Els there were three
+things uh
+condition if the condition is true what
+happens if the condition is false what
+happens so these are the three entries
+that I have given in my if Els function
+as well so if Els is do na data dollar I
+so let's say I is equal to 6 let's just
+assume I equal to 6 then what will this
+particular guy give is. na data dollar
+I this guy will give me see lots of
+trues and false there are some trues in
+between also and lots of falses so it is
+actually checking out of my 900
+observations
+where the values are na so is do whether
+it is na like it is asking if it is yes
+it is na then it will come as true if it
+is not any not missing value then it
+will come as false so whever it is
+true replace it with what median of my
+data comma 6 so what is the median value
+of six when I is equal to 6 what is the
+median value four and when that is not
+the case then keep it as it is when the
+isna is false we do no change changes so
+this particular thing will actually
+change it will find go one column at a
+time find out where the N values are
+replace it with the part that particular
+column's median
+value so when I do that I actually
+replace the everything with the median
+value so how will I know that that it
+has been replaced now if you do a
+summary of the
+data sorry will be capital D Capital
+summary of the data you will see there
+is no nothing no n in the last six here
+when there is a na this is actually
+saying na but this is review type we
+have not touched that we have touched
+the last six attributes there were some
+na values because you have seen that is
+do na give me true in in some of the
+cases but right now I have removed them
+so here there is no any coming here
+there is no any coming in any of these
+things there no na coming so that means
+that all the na values has been replaced
+so summary is something that I wanted to
+show so that will actually remove all
+the so so it it does not remove it it
+actually shows the basic I would say
+descriptive statistics of all the
+variables like what is the mean what is
+the median what is the first quti what
+is the third quti etc etc so you can
+quickly see that in
+summary now we have done missing Val
+what is the next step in the next step I
+told the next step is outlier removal so
+remove the outlier so how to remove the
+outlier so outlier will be there both in
+the Y variable and the X variable so X
+variables were 6 to 11 but y variable
+was the second variable in my data set
+two so I written for I varies from Two
+and 6 to1 2 comma 6 to1 so 2 6 7 8 9 10
+11 these are the the values that I will
+take then what I'm doing I have written
+something carefully check what I have
+written so one by
+one so when I try to do missing value uh
+I'm trying to do outlier what is an
+outlier so there are various ways to
+Define an outlier outlier is a value
+which is very away from the mean and how
+do we decide we if there's an X which is
+a variable long variable we find out
+mean of X which is M and we find out
+standard deviation of X which is s and
+anything which
+is which is beyond let's say x
+is within uh x x is within m + 3s and M
+minus 3s this is not an
+outlier three is something that I take
+if you are a little bit more
+conservative you can take two as per
+your wish
+so X where as long as it is within this
+limit it is not a outlier so I can also
+write x - M has to be within - 3S to 3s
+or I can write x - M by S has to be
+within Min -3 and 3 that means I can
+also write x - M is what actually z z
+the standardized form a xus mean by
+standard deviation so Zed has to be
+between -3 to 3 that means the mod of
+Zed has to be lower than three when it
+is higher than three it is outlier when
+this is lower than three I will keep it
+as simple as that so that's what I've
+done here in my in my uh code that I
+found out out the Zed value for each of
+the columns and I have checked that
+whether that Z value is lower than three
+or not so what did I do this
+part so let's say I is equal to two then
+what does this part does this part only
+this part so
+sorry only this part does Is What It
+Takes data's second column and scale it
+scale it means it changes it to its Z
+values so all the values that you are
+saying that is the second column's Zed
+value these are the Z value of the
+second column which is overall rating so
+it has turned now now I want the
+absolute value mod of Z so ABS is the
+function so ABS will give me the same
+things but in an absolute form that
+means it will say that all the negatives
+will be positive and all the positive
+will be positive so see here all the
+values coming are positive no negatives
+everything are positive now what I'm
+doing I'm checking whether they are
+higher than three or not if they are
+higher than three it will come as true
+if it is lower than three it will come
+as false so all those guys are coming
+false there might be some truths in
+between I'm not checking it right now so
+there will be Tru and false now I want
+to keep the false ones
+actually right I want to keep the false
+one so instead of doing this let's make
+it
+simple delete this one just check what
+I'm deleting there was a exclanation
+sign which was not of whatever I was
+doing in the right side so I'm removing
+this and I am putting a smaller than
+sign smaller than sign means it will
+give me True Values when guys are within
+three when the mod of Z is lower than
+three it will give me true and those are
+the values I want to keep in my data set
+because they are not outliers so I am
+putting that so this is my a this is my
+a but all the truths means these are all
+not outl so if there is some bite and
+some falses in between then that will be
+an outlier and take that subset of the
+data in such a way that I am taking only
+the truths and not the false so I'm
+taking only such rows where this
+particular column is coming as to be
+true rather than false if it is by
+chance coming false don't take the whole
+row the whole row you just remove it so
+this is the thing that I am running so
+you stop the video again or go back to
+the a few steps again in in in the video
+and listen and understand what I have
+done so the moment I I do that you will
+see if I run this particular line you
+will see that we had 952 or something
+like that from there I got 872 which is
+a huge drop so there will be around uh
+probably 80 odd outliers and we have
+removed
+that the next step is correlation so
+okay so I've REM removed that so
+correlation is so I will I only wanting
+to find out the the the X variables
+correlation 6 to 11 so I am writing that
+correlation of what data is my data set
+that that data set 6th to 11th column so
+if I run
+this that's get saved in something
+called coral Coral is a matrix I click
+on that and this gives me the Matrix and
+if you carefully see all the values in
+The Matrix are lower than 6
+I think so let's check yes all the
+values are lower than 6 it is coming
+lower than 6 so there is no very very
+hard and fast uh I would say multicity
+issue or correlation problem right now
+as of
+now and then we have to also check for
+normality another important thing is
+that that all the X and Y variables are
+normal so what we have to do is I have
+to find out the histogram of everything
+from from from the X variable which is
+two and then 6 to 11 all the variables
+is histogram and there is something
+called sapido test which is just go and
+check it's a goodness of f fit test for
+normality so it checks that whether it
+is normal or not the W there's a w
+coefficient that it calculates that
+value has to be higher than one if it is
+lower than one it is not normal so if I
+just run
+this you will see that there are so many
+diagrams that got created and I will
+show you one by one so the first one is
+overall rating this is not
+normal it cannot be normal because it is
+a categorical variable actually 1 2 34
+5 again this is not normal this is not
+normal and so on so these are the can be
+because they are categorical variable
+they are non normal but
+still probably a little bit of up and
+down is being seen now often times we
+actually ignore this normality and often
+times because that our major goal is not
+to focus on the the rightness of
+econometrics techniques our sometimes
+our goal is to get an overall vague
+level idea that which one is more
+important which one is less important so
+sometimes we ignor it in many many
+research papers of marketing people have
+ignored the normality part but you
+probably should the the right practice
+is to consider it that these are not
+normal and if you have checked this
+thing you will see that all the W values
+the I have checked it for all this thing
+all the W values are coming lower than
+one so there are no none of them thing
+is normal so ideally if it are not
+normal you should not do linear
+regression but for the uh for current
+purpose I will do a linear regression
+and then I will do something else also
+which will deal with this particular
+normality issue but linear regression is
+something that most people know most
+people have idea about those who are
+doing this particular course probably so
+linear regression and I will discuss
+about linear regression in further
+details in a different class but here
+I'm just showing you how to do linear
+regation which is fit is equal to fit is
+the if is the value where all the data
+sets get saved and all all the results
+of of the linear regression gets saved
+and Fe is equal to have written LM LM
+stands for LM stands for linear model
+and then within
+bracket my y variable which is review
+overall rating and then Tilla and then
+X1 + X2 + X3 up to service so all the
+aspects I just write it down and data is
+equal to the data set name which is
+capital da coming from
+here so once I done this and want to see
+the summary of my feed the summary of
+the result
+I see something like
+this so the call and then and this is
+the first thing that I will see that the
+F statistic and the corresponding P
+value the P value is coming 2.2 into
+this e minus 16 means 10 the^ - 16 so
+2.2 into 10 ^ - 16 so that means 0 0 0 0
+15 zos be after the decimal point and
+then 22 so that means very small that
+means the F statistics is significant so
+so I can believe on this model then the
+adjusted R squ is 5651 it is good enough
+at least in the context of marketing it
+can be further improved but as of now it
+is good enough The Intercept is also
+coming not
+significant that means see the how to
+know not segement the P value is higher
+than
+05 so I can say that okay fairly good
+model and I can find out see all this
+value location Etc has been measured in
+1 to 5 point scale so I can probably
+compare them another way of comparing is
+before you do this regression you change
+all these six values to their scaled
+form so you change to their standardized
+form then you do the regression so that
+might be a better step whatever if you
+do the regression I can see from the
+data set that service is the most
+important part so 24 is service and11 is
+cleaniness and20 is rooms and12 slep
+quality so how that matter if I see now
+this
+particular this particular one so I was
+doing cleanliness was a bigger problem
+for me so this jump is much bigger than
+this but service is twice as important
+as
+cleanliness so then probably that that
+that the weightage that the uh service
+gets is much higher than what the weight
+is the cleanliness Gates and you have to
+think about that when you are dealing
+with this thing and probably in in
+comparison to the all the aspects rooms
+and service are more or L similar and
+slep quality and cleaniness is more or L
+similar and location is the least
+important factor in in in in this
+particular data set that I have created
+location is the least important factor
+now the last step and this is the step
+for those people who have a little bit
+of idea about uh econometrics and who
+thinks that lineary integration is not a
+Best Choice here what we have done is
+something called ordered logic my y
+variable is 1 2 3 4 5 so they are
+ordered so ordered logistic regation is
+another way of dealing with this so what
+we did is we actually converted all our
+X variable and Y variable to their
+factor form so I took data 1 is equal to
+data another data set I've created
+another data set and from 2 and 6 to 11
+for all these columns the Y column and
+the X columns I have s written data one
+dollar I comma I that means the data one
+the new data sets I column is the factor
+version of that particular variable so I
+have changed everything to factor so now
+if you write Str Str data 1 if you want
+to see the structure of data one you
+will see all these guys were integer now
+they have become factors these guys have
+become factors so the structure says
+that the new data set has all the X
+variables as
+factors now there are a library called
+mass in which there is a uh P LR
+function which is uh actually a function
+which has been used for uh multinomial
+actually ordinal logit so ordinal logit
+regression olr so Fe f one a new name I
+have given where all my details will be
+saved everything remain remains same
+instead of LM we write p P LR that's all
+so P LR makes sure that this particular
+thing the Y variable is a categorical
+variable so once I run
+this I get certain result and I want you
+to want to show you the result so here
+the P values are not coming but doesn't
+matter if the t is higher than two I can
+say that it is significant so the first
+thing is see the rating value one got
+dropped this is category variable it's
+dummy variable so one of the dummy
+variable will get dropped and the other
+will remain so here for the rating value
+one got dropped and the other four are
+there and you will see that you will
+carefully see that in comparison to
+rating value one that means value for
+money whoever giving is one if you by
+chance improve your value for money from
+1 to two the overall thing increases by
+1.9 if you further increase from 1 to 3
+it increases by 3.4 if you increase by 1
+to 4 it increases by 4.3 it's not a
+linear increase it's a it's a logistic
+regation so logistic increase but you
+will see that as you go ahead as you
+keep on increasing your rating in value
+for money the overall rating goes up and
+all of these things are
+significant similarly here three got
+dropped for location three got dropped
+and four and five so in anything lower
+than three is not even accepted there is
+no review in my data set where the
+location is lower than three now for
+those word the three if you go from
+three to five it will increase but you
+see that jump is not so much 73.9 in
+comparison to 5 4 Etc so then this jump
+is not so much so I can say that
+location has less
+impact similarly Sleep Quality you will
+see Sleep Quality has lesser impact so
+first of all from 2 to three it is
+insignificant T value is lesser than
+even one so it is insignificant but
+sleep quality in comparison to two when
+you go to four and five you get you make
+a jump from 2 to 4 or 2 to 5 it
+increases but the increase is still at
+the range of one not 9 not five not four
+in a range of
+one then if I go ahead
+this is probably a little bit more
+important because the jump is at a range
+of
+3.4 here something is very interesting
+that if you see that if you increase
+cleanliness from 2 to 3 and 2 to 4 it is
+showing that they your overall rating
+will drop actually your overall rating
+does not drop because your T values are
+very low that so these results the first
+two results are not meaningful these two
+results are not meaningful but only when
+you jum make a jump from 2 to 5 so 2 to
+3 doesn't happen 2 to 4 doesn't mean
+anything 2 to 5 there will be some
+change which is positive still it is not
+significant so cleanliness has no
+meaning as part this particular result
+it has no meaning you do not even focus
+on cleaniness whatever happens in
+cleaniness you don't care on the other
+hand Services it has some meaning it can
+be seen when you jump from 2 to five the
+increase is 2.6 so this guy gives you an
+idea that exactly if I jump from 2 to
+four or 2 to three or 2 to five in terms
+of some improvement in the aspect
+ratings how that will impact the overall
+rating so that is why our in this
+particular uh video what we did
+thoroughly is we have read a data set we
+have grouped the data set and get
+certain insights we have created a b
+plot next then we have uh to do a
+regression what are the steps we find
+first remove the missing values we then
+uh found out that whether there is any
+outl or not we remove the outliers and
+then we uh actually found out that
+whether it is a normality test are done
+for the X variables and the Y variables
+and we didn't find them normal but still
+we actually tried for linear regression
+we got good result good insight and we
+also did ordinal logic and we have got
+some bit of idea now till now I just
+wanted you to show the coding not linear
+regression not ordered logic we will
+actually focus on each of them
+specifically at a later context here we
+I wanted you to actually uh get a little
+bit handy with the coding and that was
+our purpose this is all that was there
+in week one week two onwards we will
+actually come into the marketing
+problems and we'll use various tools
+again I would suggest at this point of
+time I would suggest that if you have
+studied statistics for management the
+basic statistics you should go and
+revise that that is number one if you
+have studied marketing management basic
+marketing management you should go and
+revise that and if you have studied
+let's say introduction to business
+analytics some of the concepts of
+regression
+if a little bit of machine learning
+techniques if if you have ever heard
+about them or if you have ever studied
+about them it is the good time to revise
+that because in our classes we will
+actually combine all of this stuff in
+solving marketing problems and it is a
+prerequisite it is a expectation that
+you might have a little bit of idea
+about marketing management probably
+statistics and introduction to business
+analytics so this is the right time to
+go back and revise all of these things
+from the next session which will be week
+two we will actually focus on all of
+this stuff to solve marketing problems
+thank you thank you for being in this
+particular video thank you for being
+patient enough and we'll see you in the
+next video

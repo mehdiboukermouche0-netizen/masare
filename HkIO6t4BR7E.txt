@@ -1,0 +1,600 @@
+[Music]
+[Music]
+hello everybody uh welcome to session
+two of uh marketing analytics this is Dr
+shagi from V kakur who will be taking
+your class in the last session we have
+done till this part where we have just
+started with this uh to lines and uh I
+in this particular class we'll go ahead
+from here so sequence is the function
+that we have used
+SQ and I have shown you that if you know
+the function name you can run this help
+line help of sequence you can run this
+line and in uh here you will get all the
+overall uh help of that particular uh
+function and if you come down there are
+also arguments which explains that what
+are the various syntax you have to write
+what that mean and if you further come
+out come down and read all of these
+things and further come down you can
+find out examples as well and from the
+examples you get an idea that what these
+things are and I have run this to line
+at probably the line number
+17 and that created a which is a
+sequence of 1 3 1 3 5 7 9 and so on till
+29 similarly L there is another function
+called repeat function and the function
+is written as R so here if I run this
+function and if I just print b as I have
+saved it it actually repeats 2 20 times
+so uh repeat whatever you want to repeat
+then comma How many times you want to
+repeat and if you want to know the of
+about the syntax you can also write
+question mark so instead of writing
+health within bracket uh RDP you can
+also write question mark RDP it will do
+the same thing in the uh in this area it
+will give you the uh I would say the the
+help of that particular function now all
+of these things is valid as long as you
+are you know that okay that there is a
+SQ function available or there is a RP
+function available now if you do not
+know the function name actually as I
+told in the last class there are if not
+Millions probably lacks of functions
+that are there inbuilt developed by
+somebody and stored in a in a package in
+R so it is not possible for anybody to
+actually go ahead and know all those
+functions it's absolutely impossible but
+as I again told that R is open source
+software so uh so there are lots of
+helps available online so the best
+choice in this particular case is to go
+online so how will you go online you
+will just open your uh your uh probably
+browser and search in the browser that
+I'm just writing it down that how to
+repeat a number in R something like this
+whatever mean something like this and
+then there will be lots of results
+coming in and some of the results will
+help you so for example if you just
+click on the first one how to repeat
+vectors in R and there is something
+called R dummies and there are other s
+other Pages as well I'm not uh saying
+that this is the only page where you can
+go and you will see that somebody has
+written so there are lots of helps
+available online that's what I'm trying
+to say that there are lots of helps
+available online and somebody has reping
+that this is how you have to write or
+this is how you have to write and that's
+the result that comes so when you write
+repeat 007 * 3 that 007 007 07 comes up
+so similarly you can get lots of other
+helps and those helps are something that
+you can use so it's very easy in that
+way in r that you can get lots of online
+resources available and you can actually
+take help of
+that now as I go ahead I will try to see
+something else so I will clean my
+console contrl
+L and then in we will try to create
+subset of a vector that means we'll try
+to find out a smaller part of the vector
+so if I just run a as I told the third
+bracket whenever you write something XY
+Z let's say XY Z and then a third
+bracket that third bracket actually
+stands for a
+location within XY Z so whatever you
+have saved under XY Z within that you
+giving a third bracket you are trying to
+actually give a location and now that
+location is nothing but an address so
+imagine that uh so there is a there is a
+multi story building it's a long
+multi-story building and uh something
+like like this I will just try to show
+you uh let's say there is a multi-story
+building like
+this so this is the multi story building
+and many people stays in this building
+and you want to know that who stays in
+this particular floor in this particular
+building so what you have to give that
+okay I have to give the building
+name and then within that the store the
+probably the floor name floor number
+so similarly here if the building name
+in this case is XY Z you write XY Z and
+if the floor number is three you write
+within bracket three so that will give
+what whoever is present in the third
+floor of XY Z on the other
+hand if you want to do let's say a
+further multi building another one
+building which look like this now you
+want to know whoever stays in this floor
+this floor and let's say another
+probably this floor also so this is the
+whole building so you want to know this
+this and this these three things you
+want to know so then you have to
+actually again give the building
+name and within that you have to give
+somehow three
+values now if you have to give three
+values within the there you have to
+write if it is let's say second floor
+third floor fourth and fifth floor you
+have to write XY Z within that somehow
+you have to write 2 3 5 together so you
+write c 2 comma 3 comma 5 something like
+this so that's what we will do in
+our R
+also so in R also we will do the same
+thing so we write a and then third
+bracket 5 if I run this it gives me the
+whatever is there in a the fifth entry
+of a so if you write see that the fifth
+entry of a is 1 2 3 4 5 this is my fifth
+entry this is nine so that's why a of a
+within third bracket five is giving nine
+similarly if I want to give what are the
+fifth sth eighth or ninth entry of a I
+can store this five 7 8 and 9 in a
+vector called C and then call whatever
+is with within whatever is within a by
+this name c so you give this particular
+Vector 5 7 8 9 also a name c and call C
+within a so if I call that the fifth
+entry is nine we have shown it right now
+and the seventh entry is 13 the eighth
+entry is 15 and the ninth entry is 17
+that is gets getting printed you can
+directly write it like this as well you
+can also write a c 5 comma 7 comma 8
+comma 9 something like this you can
+directly write that as well instead of
+creating a c within a c Vector
+separately and you will get the same
+result so that's how you create a subset
+of the vector now here I have given you
+the location not always I will be able
+to give you the location sometimes we
+try to find out that which are the guys
+who has let's say profitability higher
+than 10% margin higher than
+10% so you sometimes the subsetting is
+conditional so when there are
+conditional subsetting you have to give
+a condition for the subsetting we use
+certain conditional notations as well so
+for example logical operators we call
+them for example let's say if I just
+write a greater than 7 as written in
+line number 31 if I enter here it is
+giving lots of false and lots of Tru the
+false are what so a is like this 1 3 5 7
+9 11 and I have written a greater than 7
+so these four guys are not greater than
+seven so that's why the first four
+entries are
+false and then 9 to 29 all are greater
+than seven so the rest of the entries
+are true so whatever a is higher than
+seven it is giving me false whever a is
+sorry it is giving me true and whever a
+is smaller than seven it is giving me
+false so a greater than 7 gives me a
+true false kind of a output a output
+that gives me true and
+false now if I use this true false
+within a so if I just write something
+like this where let's say this is my
+house sorry this is my multistory
+building and I say that okay you give me
+the person who's living here living here
+living here and not living here not
+living here so this part is the true
+false part so I this is the true false
+thing that I'm fitting on this XY Z
+building so then this is sck so this
+result comes up this is sck so this
+result comes up and this is sck so this
+result comes up so all these three
+result comes up when within XY Z I give
+this true false function this is what I
+will do it here so I will write uh let's
+say a within that a greater than S so if
+I run
+this what it gives you a greater than
+seven whoever is true in that Vector
+whatever it was coming true
+corresponding values of a is giving me
+is being given to me and all the values
+were false is not been given to
+me now I can do it for the other one
+also so let's say if I ask you that how
+to get the same thing where a is smaller
+than 10 print a where a is smaller than
+10 so all you have to write is a within
+bracket is smaller than 10 and all the
+values who are smaller than 10 is being
+shown to you
+so at this moment I would probably
+sometimes sometimes it is my suggestion
+that you you probably pause the video
+and try to do a little bit of playing on
+your own let's say if you want to find
+out which a are higher than 15 how to do
+that try to do it on your own so next is
+sometimes these operators are there no
+more than one conditions and you have to
+we all know that if there are more than
+one conditions we have to join them by
+and operator or or operator or not
+operator and so on so I will show you
+the easiest one and you can search as
+you as I told that if you do not know
+how to find out this thing you can go to
+Google and close your eyes and just
+search that how to do or operator in uh
+r or how to do and operator in R and you
+will find out the results but I will
+show you some basic ones so for example
+let's say if I just write a greater than
+15 or or is like this sign which is
+shift and the line which the the the key
+which is just above enter so and then a
+smaller than
+8 so a greater than 15- a smaller than 8
+and if I just run this it will give me
+Tru and false such that let see I have
+got first four as TRS because a was like
+this 1 3 5 7 so these are smaller than
+eight that's why they are true again I
+got last few values are true because 9
+18 to 28 are higher than 15 so these
+guys are also
+true in
+between so 7 to 17 they're neither
+higher 7 to 15 they're neither higher
+than 15 or not smaller uh 9 to 15
+actually they're neither higher than 15
+nor smaller than eight so these four
+guys are coming false so that's why
+there are four
+falses so now if I use this true false
+in the sub setting if I just run on the
+line which has been written in line
+number
+34 I get all the values who are in bit
+so all I'm trying to show in this
+particular line is how to write or
+function similarly you change it to and
+function it's it's just like this so a
+greater than 6 and a smaller than 10 so
+that means between 6 and 10 if I just
+print that I get the value seven and 9
+because these are the only two values
+which are between 6 and 10 so this is
+how I can subset
+a particular
+Vector now if I can subset a particular
+Vector I can change the values also so
+now if you if you want to see that okay
+so I will be
+using this particular building and I'm
+saying that the person who was living in
+this particular building has changed and
+in this building whoever was living in
+the fourth floor whatever was the name
+you have to change the name to something
+else and I have given you the new name
+whoever stays in the building so 1 2 3 4
+this is the fourth floor or this
+actually this is the fourth floor the
+ground floor and then 1 2 3 4 this one
+is the fourth floor so in the fourth
+floor I will say that okay this name
+whatever resides here I don't care the
+name whatever name plate is written here
+you just remove that template and put a
+new name the new name is let's say AB BC
+D whatever you want to put here so what
+you have to do if the building's name is
+XY Z you have to say XY
+Z and there is a fourth floor whatever
+is a floor number and this value has to
+be whatever was the value I don't care
+this value has to be a b c d something
+like this so the same thing we try to do
+it here also
+so so the same thing we try to do it
+here also so we write you will see that
+A5 is equal to 23 means whatever is the
+fifth guy in the vector a change it to
+23 so if I now see a a gets changed here
+there is automatically 23 comes up
+similarly if I want to change more than
+one value more than one places where I
+want to change I will write 5 comma 9
+comma 10 that means fifth 9th and 10th
+and3 all of them changes to 23 now if I
+write a I will say that here 5 value is
+23 the n9th value is 23 and 10th value
+is 23 instead of 23 I can have multiple
+values as well different values as well
+so what I will do I will write 5A 9
+comma 10 is there are three entries we
+are changing so 27A 36 comma 111
+something like that some values so the
+moment I put that and again I print a I
+will see that okay the fifth entry is 27
+the ninth entry is 36 and the 10th entry
+is 111 so this is
+I can actually change the values in a
+particular Vector as
+well we have dealt quite a lot of time
+with a numeric Vector not all Vector
+will be numeric so let's say I will be
+creating a character Vector so just
+check line number 46 carefully so line
+number 46 how what this part does only
+this part it will create repeat function
+so it will create five pngs PNG PNG PNG
+PNG PNG so if I just copy that copy that
+part and paste it here and run it it
+will create something like this so what
+I'm doing I'm creating five pngs and
+then I'm creating 10 HS and then I'm
+creating five medicos and then this see
+what this guy doing it is joining all of
+them five PNG then 10 uh H and then five
+Marico joining all of them and creating
+a vector and then it is putting that
+Vector in a name called a some a name I
+have given so in that name it is getting
+saved so m is equal to this so if I just
+run M it will be like this see first
+five pngs then 10 HS and then five
+maros so if what is the type of M so
+what is the class of M Class of M is a
+character variable it's a character
+variable now what does that mean if I
+try to forcefully change a character
+variable to its numeric form it will
+give me any values it will give me not
+available values error some form of
+error so if I write s. numeric within
+bracket M and run this you will see lots
+of Nas are coming that means that it is
+a character Vector you cannot change it
+to numeric it cannot be changed to
+numeric but what happens is that
+sometimes R actually tries to compress
+this character vectors in a some form
+which can be remembered and which will
+take less space for example let's say
+that there are lots of States people are
+coming in my class let's say there
+people are coming from lots of different
+states and some people is coming from
+let's say Andhra Pradesh Andhra Pradesh
+West Bengal West Bengal West Bengal
+harana harana somewhere all of a huge
+long list is there now if this long list
+is there each of them is a text and text
+you know take more space than
+numbers so if there is a huge huge long
+list and this list of 100 students then
+it becomes it takes lots of space
+instead of that if I create a small list
+that okay AP is equal to 1 WB is equal
+to 2 and harana is equal to 3 and some 4
+five code numbers and if I write 1 2 3 4
+so one 1 one uh 222 3 3 and so on if I
+just create this particular thing as
+code number with 100 numbers
+then my problem is solved then I have I
+can actually put the same information in
+less space because this number number
+column will take much less space than a
+character column so this kind of
+formation will actually help us in
+further analysis as well in lots of
+places so this is called a factor form
+so what we do in a factor form is try to
+change so we we generally try to change
+it in
+a code code code word kind of a form so
+what we do is here if I write mm is
+equal to as do Factor
+M mm still looks like this it's still
+the the names are coming up but
+internally inherently R has stored these
+as code numbers what kind of code
+numbers R knows that there are three
+levels H Maro and PNG HL is code one
+Marico is code two PNG is code three so
+in in his mind it's it's numerical it's
+actually alphabetically ordered and in
+its mind it knows that okay it is 3 3 3
+3 3 then 1 1 one 1 10 times then two
+five times that's how it internally in
+his memory it has stored it like this
+and it is showing it to you with the
+corresponding values How will I know
+that whether I'm saying it is correct or
+not now if I change this mm to its numer
+form as. numeric mm you will see that
+this internal code numbers are coming up
+and this will have lots of usage at a
+later point of time we'll talk about
+that but I am just asking you to
+understand that class of mm is Factor
+not character and factor and character
+are two different things in R character
+is not something that is numeric factor
+is internally saved as numeric variable
+what are the levels what are the what
+are the group groups various groups in a
+factor variable as it can be shown using
+the levels function HL Maro and PNG now
+the advantage is I can change this
+things so if you remember here if there
+was let's say 1 one 2 2 2 33 3 and so on
+and one is AP two is West Bengal three
+is uh let's say harana and so on I can
+change West Bengal I can say that okay I
+have written wrong name this is not
+actually West Bengal this should be uh
+let's say
+orisha and all of a sudden all that
+places where West Bengal was there
+changes to I can have do not have to
+change each of them individually so I
+can change the level name the code
+number and corresponding value for that
+code number and the whole column gets
+changed so that's what we can do it here
+as well so we can just say that levels
+of mm what is levels of mm these values
+what is the second entry of that second
+entry of levels of mm is Maro this value
+so whatever is the second entry of
+levels of mm change it to Nestle so if I
+change it to Nestle what happens mm
+becomes like this see all of a sudden
+the second entry was Maro that changed
+to Nestle and whatever Maro was coming
+up nesle is coming up now so I just
+changed the level name the underlying
+coding is still the same threes and then
+ones and then
+twos I can if I can change one level I
+can change multiple levels as well so I
+can change the whole thing as well I can
+change set levels of mm instead of it is
+H Mico Nestle blah blah blah it will be
+shag Arpita and anab so if I click it
+and now I enter mm see the five anab and
+then 10 Swagat and then five Aras comes
+up so you can change it like any
+anything so that's what I wanted to just
+show that you can change it like
+anything so this is how you can deal
+with a factor
+variable now if we can do it a little
+bit of or a little bit more on this
+thing so we have shown you till now the
+repeat function we have shown you the
+sequence function and I will show you uh
+a few a few more things on
+Vector so let's
+say that uh I want to to find out that
+how I will find out a very basic
+statistical analysis on the numerical
+variables that I have till now so for
+example I have let's say A and A is
+looks like this 1 3 5 7 27 so there are
+certain inbuilt functions available also
+which can be used on these particular
+vectors vectors or variables which can
+help you to find out some basic
+statistical analysis for example I want
+to find out the mean the basic
+statistical analysis of of a vector is
+called let's a mean standard deviation
+if you know so mean mean is the average
+the arithmetic average of a numerical
+Vector so you write mean of a that will
+give you the basic arithmetical average
+but often times in a particular Vector
+there will be missing values you will
+see that in in the data set when we
+create there are missing values
+available also so let's see let's say
+that I actually add a missing value in
+my a I say a is equal to c a comma na a
+that means whatever a values were there
+at the end of the de n a one missing
+value that means not available value
+will get added so now if I press a see
+there are whatever a values were there
+addition of that at the end there is one
+single not available value so if there
+is one single not available value how
+the problem comes is if I write mean of
+a it will give me n so for that
+particular one single value it is
+creating a problem it's a very common
+mistake that we generally do it's a very
+common mistake that when we deal with a
+vector we write mean of a and it does
+not come so if you don't if it does not
+convert will you do again you you either
+can go to Google or you can search mean
+so if I just search mean help of
+mean it will say that okay so there is
+something called na. RM is equal to
+false that means this is default by
+default it is saying that na. RM is
+equal to false means na. RM stands for
+whether I want to remove na a logical
+value indicating whether na value should
+be stri before the computation processs
+so should I remove the N values before
+the computation process
+and the answer is yes in this particular
+case yes default is no defaults is false
+but in this particular case I want to do
+that so I will write na. RM is equal to
+true and if I press an enter I will get
+the mean value similarly I can do it the
+similar thing for standard deviation as
+well I can find out the standard
+deviation of this particular value as
+well so what will I do I will do SD SD
+stands for standard deviation SD of a
+and SD of a is still giving me na I can
+still do na. RM is equal to true and I
+will get certain amount of some some
+standard deviation similarly there are
+other functions which is called median
+median is the middle value of any
+variable when it is ordered in a either
+ascending order or descending order you
+can find out medians you can find out
+quantiles first quantiles third quantile
+second quantile and you can also find
+out probably the percentile values so
+some of these particular things you
+should learn on your own I would
+strongly suggest that is something that
+will not cover separately I will
+strongly suggest you go to Google and
+search for them and search for the
+particular particular function which
+helps uh in doing this median is easy
+mean is easy sometimes percentile is
+also so something that you can do and
+that's all for Vector in the next
+session we will talk about Matrix and
+data frame and we'll do a little bit of
+manipulation also so thank you for this
+particular session thank you for
+attending this particular session we I
+will see you in the next session

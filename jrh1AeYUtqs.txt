@@ -1,0 +1,325 @@
+Hello everybody, welcome to marketing
+analytics course. This is Dr. Energy
+from so my car pool is taking this
+course and this particular video is on
+recommendation engine. And and we are in
+week 7 and this in this particular video
+actually discuss about one particular
+example of recommendation engine again
+with movie dating data.
+So like the previous one, we will again
+set working directory to source file
+location, put by recommender lab
+library. The data in this case is
+inbuilt called movielens. So data is
+equal to movielens. And the movielens
+data has basically again the various
+movies, their years, and etc. and the
+genres. Remember this is something that
+we have created in the last video.
+And movielens is the matrix which is
+like looks like this. So this is
+something that is there in movielens
+data set already available with us. Now
+I have in the previous video I have
+manually created and all of these
+things. So here our focus is not to
+manually create. It is already there in
+the data set. So we will directly jump
+into the picture. So what I'm doing here
+is that
+the pre-processing fast. So movielens I
+am changing it to a a sparse data set.
+Sparse is a specific form of data set.
+So movie as that means
+it changes it to sparse data set. It
+looks like this.
+The user, the item, and the rating that
+you have getting. The user ID, the item
+ID, and the rating ID.
+Okay. Now I'm changing user to numeric
+and item to numeric data. So both are
+numeric. Fair enough.
+Now what is sparse ratings? Sparse
+ratings is a sparse matrix where I is
+equal to user
+user ID, J is equal to item ID, and X is
+equal to user rating. So this is how I
+am creating a sparse matrix instead of a
+sparse data set. And all the rest of the
+things remain same.
+So now I have created a sparse matrix
+which is a big matrix which looks like
+this. So carefully see. These are the
+dimension names. User one to user one to
+user 943. And this is movie one to movie
+1664. There are 1664 movies. So
+basically if you see 943 into 1664
+will create 1569152
+this many
+elements.
+Now this many elements, this many
+reviews are not there. Actually if you
+check the large matrix,
+there are how many reviews? There are
+99,392
+reviews. Unique reviews. If you check
+this this particular data set, each
+column is one unique review. Each row is
+one unique review. So there are 99,392
+reviews. But I have 156
+1569152
+this much is the value. So 1569152
+minus 99,392
+gives me
+So most of the places are blank. Now if
+I put zeros there and etc., that will
+create a huge matrix. That much matrix,
+a large matrix, I might not need.
+Because that So all I would rather know
+that okay, this is a matrix.
+I can create those the same thing, the
+same information I am create like this.
+That this is a matrix which has let's
+say 10 lakh rows here. I don't know. And
+15 lakh columns here. I don't know.
+And I will tell that in this 10 lakhs 15
+lakhs there are only let's say 9,000
+elements which are
+actually positive elements or or
+or valid elements. All other elements is
+zero.
+So I if I just give tell you that there
+are 10 lakhs and 15 lakhs and there are
+9,000 elements. For each element I'm
+giving you I, J, and value. That means
+the row number, column number, and the
+value of that. Then you can create this
+matrix.
+You can create it will be very big, but
+you can create on your own. So all the
+information that you need to create such
+a matrix is how many rows, how many
+columns, this number,
+and then how many elements, and the
+element position, and the element value.
+So if you get that, the matrix is
+created. You do not have to create the
+matrix. So that is what is here.
+In sparse matrix it is giving you the I,
+the P. That means the integer integer
+num This is I think the position if I'm
+not wrong.
+Uh
+This is the cell number 1665. There are
+1665 movies. So the movie movies numbers
+I would say. And this is the dimension.
+Just one minute.
+Okay. So currently it is absolutely
+zero. Everything is zero and then I will
+populate it slowly. So real ratings is
+equal to new real rating matrix. Data is
+equal to sparse ratings. So if I just
+populate it, real ratings,
+this will give me the same thing where
+the rating figures are given.
+See the rating figures are given 4 3 1 2
+etc. etc. That is the rating figure that
+is given. And correspondingly the U1 U2
+U3 and the character name the dimension
+names are given and the position will
+also be given. So these are the
+positions. This 993 is the position and
+this is basically the
+corresponding values of at that
+position. So that has been given to you
+in this sparse matrix.
+Now based on this sparse matrix, what
+I'm getting basically I'm getting
+something like this where there are
+these are my users and these are my
+movies and these are my ratings.
+So now from there I can create a
+similarity matrix either user user or
+rating or item item.
+So here I'm creating a similarity
+ratings. Method is equal to cosine and
+which is equal to user. So I'm taking
+each users at a time and creating a
+similarity matrix. So if I just run
+this,
+the similarity of users
+first 25 I've taken. This is the
+similarity of the first 25 users
+corresponding matrix. So this looks a
+little bit bad. Let's do it for first 10
+or first okay, 10. And you will be able
+to
+understand this.
+So this is the similarity matrix for
+first 10 guys.
+And if I just find out the image, that
+is the image. So the more red it is,
+the more red it is, the stronger is the
+similarity between two people. So one to
+25 I have taken initially. I will come
+back to that one to 25. And then I will
+just run this once more.
+So image of similarity comes up to be
+this. You will see there are certain
+guys which are absolutely zero. The red
+ones are very similar and there are some
+small less red ones which are in
+between. So something like that is
+there.
+Now I will find out with this similarity
+matrix how I can create a user based
+collaborative filtering. So E is the
+evaluation where I'm saying the
+evaluation parameter is just split
+method with training data 80% testing
+data 20% and given is equal to minus
+five. So I run that.
+And then the recommender model is UBCF.
+That means user based collaborative
+filtering. And the parameter is
+normalized towards the center. So it is
+a center normalization. Method is cosine
+and nearest neighbor is 25. So take top
+first 25 similarity.
+So if I just run that and based on that
+if I mark the predictions,
+I get
+These are my predictions for the first
+five M1 M2 M3 M4 M5. These are my
+corresponding user one to user 25. The
+predictions are giving. Now based on
+that I will estimate the RMSE of this
+particular model. So the RMSE of this
+particular model is See it is a training
+testing model. So 80% data has been
+taken. Rest of the 20% we are checking
+that whatever recommendations I am
+giving and whatever this guy has
+actually seen are same or not. So to do
+that, I'm creating the prediction here
+based on the same UBCF same model that
+I've created.
+And then I'm calculating the RMSE which
+is the calculating the prediction
+accuracy. The RMSE is coming 1.02. So I
+will I've used UBCF. The same thing I
+will use by item based IBCF. And then I
+will see that is the RMSE score. So
+whatever was there before UBCF, I've
+changed it to IBCF. That's all. And K is
+equal to 350 means nearest 350 movies
+you will be taken into account. So
+instead of 25 because there are more
+number of movies and very less number of
+users. So user to user similarity 25
+users is okay. But movie to movie
+similarity you have to take more movies.
+So that is what I'm doing here and then
+predicting it.
+So it will take some time to do a 350 by
+350.
+You might want to probably
+run it in the background because it
+might take some time because I've taken
+350 350. Rather I would stop it
+probably. Let's do it for 35 then then
+we we can actually see the result. So,
+35 by 35.
+So, you it has to be actually 350. It
+has to be big. But, I'm doing it because
+the time otherwise will be very high.
+So, 35
+Let's check the result.
+Okay, it's still taking quite a bit of
+time.
+So, let it I will give it 1 minute if it
+does not stop in 1 minute then we'll see
+we'll probably reduce it. So, the real
+ratings then what we'll do is
+we'll actually change it to to
+probably a little bit. So, I've got 35
+for M1, M2, M3, M4, M5. And that has
+been that is something that has been
+plotted for the 25 observations. And
+then if I do it for let's say it's one
+the same thing K is equal to 35 and try
+to make the prediction I will get the
+prediction something like this. So, it
+might take 1 minute again because now it
+will be creating the model for the for
+the testing data and for the with the
+testing data it will create the
+prediction and then match the prediction
+with the actual value and it will give
+me the RMSC score. So, it might take
+another 1 minute probably to give the
+RMSC score. If you remember the previous
+RMSC score was 1.02.
+So, I have to check that whether this
+RMSC score is similar to that or not.
+So, you can do a
+So, here it is 1.35 which is higher. So,
+user to user is something that matches
+better than than item to item. So, this
+is a trial and error procedure.
+And the model application is what? So,
+let's say for
+six item number 610 I will be creating
+that whether somebody should see it or
+not. So,
+So, 164 ratings of class and this class
+has been used for user 610 the best
+movies are
+M831, M100, M574, M623 and M1502.
+So, again the reference is this
+particular link. You can go and read
+about from this link the details that
+the code has been taken from there. But,
+the idea is that you can create a user
+if you even if you have a huge rating
+matrix you can change it to a uh your
+sparse matrix and then use the
+recommender lab. Recommender lab I am
+suggesting because recommender lab is
+fast much faster than you running your
+loop.
+If you do not want to use recommender
+lab you can run your own loops also. It
+might take a little bit more time if you
+do column operations it might be a
+little bit more faster
+uh but but that is something that you
+can do.
+So, we have discussed quite a lot about
+recommendation engine for the last six
+videos.
+Please carefully see them. The code
+sometimes are difficult. Please listen
+to it carefully and try to do it on your
+hand. Try to do it in a new data set. It
+best practice is create a new data set
+from some other sources from from let's
+say a source that is available in Kaggle
+or you get your own data set from
+somewhere or create a small matrix on
+your own and then try to replicate
+whatever work
+whatever data that we have done because
+this codes were ready made for those
+that particular data. That's why it is
+coming very simple and spoon. But, if
+the data is bad then the codes has to be
+changed and you have to actually fight a
+little bit to find out those codes. So,
+I will strongly suggest try to do that
+and in the next uh
+week we will meet with newer topics.
+Thank you very much for listening to me
+and following me up and I will see you
+in the next week. Thank you.

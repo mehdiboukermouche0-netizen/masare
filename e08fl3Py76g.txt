@@ -1,0 +1,652 @@
+[Music]
+[Music]
+hello everybody Welcome to marketing
+analytics course this is Dr shag
+chatarji from V mati kakur who is taking
+this course and we are in week five and
+we are discussing about pricing so in
+this whole week we will discuss about
+pricing in great detail
+and in this particular class we will
+discuss about power block pricing so
+power block pricing is the pricing that
+generally the power companies the
+electricity companies generally try to
+use so even there also you will see that
+the demand of electricity will be
+dependent on the price as price goes up
+the demand comes down but uh electricity
+companies has to decide that there are
+various time periods from at which uh
+the prices will be different and
+probably there are various kinds of
+users for whom prices will be different
+the charges for domestic users and the
+charges for uh probably the industry
+user should be different so all of these
+things comes into this picture and we
+try to and then there are certain cost
+which are fixed for example let's say if
+you if I I'm pretty sure you know that
+let's say you have went uh out from your
+home for a very long time let's say
+probably 2 months 3 months you still
+have to pay a little bit of money for
+the electricity uh probably for the
+meter that is there or some basic base
+price you have to pay so there are those
+that is also one type of pricing where
+you have to pay some amount of price
+which is base and after that for every
+additional usage of uh electricity you
+will actually pay more so all of these
+things comes under the power block
+pricing and we will discuss about that
+that particular strategies various
+strategies that one can adopt in to to
+take care of block strategy in
+details so in this particular class
+we'll talk about basically four ways and
+this is the very basic one the starting
+one which we start with so let's say I
+have from the past data I find out that
+demand is a function of price and the
+formula that is written is demand is
+equal to 20 - 4 price so if D is equal
+to 20 - 4 price
+then basically I can write 4 P isal to
+20 minus D and I can also write p is
+equal to basically 20 - d by 4 which
+comes around 5
+-25 p and that is what is probably
+written here that I can also write price
+as a function of demand instead of
+demand as a function of price so both
+ways I can write that and why that what
+is the second line mean actually does it
+does the price price is affected by the
+demand it's actually sometimes affected
+by the demand as demand goes up if the
+supply is constant then the price will
+also go up so you will know that that
+the equilibrium will come and both
+demand and price can actually impact
+each other another thing for this
+cyclical relationship other than the
+cyclical relationship another thing
+which we want to say by saying this the
+last line is probably this price can
+also be used as willingness to to pay of
+the customers of the last customer so if
+the demand is X so let's say according
+to this formula the demand is let's say
+by any chance the demand is let's say
+four then the last customer who who has
+the lowest willingness to pay the
+willingness to pay for the last customer
+will be
+5-25 into 4 comes up to be around 4 5 -
+1 which is 4 so that is were also this
+particular uh uh equation this
+particular equation comes in handy and
+we will use this equation to solve
+certain problem which is related to
+willingness to pay as well so now before
+I go ahead and do all the
+stuff the first thing that I want to
+focus on is what happens when there is a
+normal pricing there is nothing extra
+excess excessive thing that is there is
+a normal pricing so I have written price
+demand cost and profit price let's say
+let's say I said the price as 3 rupees
+so if the price is 3 rupees what will be
+the demand $3 in this case what will the
+demand demand is basically 20 - 4 into
+price so that is the formula that has
+been written there 20 - 4 into d8 by d8
+because d8 is where the price is written
+the $3 is written there so 20 - 4 into 3
+comes up to be 20 - 12
+that means 8 8 is my demand and I am
+assuming that the unit cost is $2 so
+let's say this is the situation that has
+been given that the demand function is
+given $2 unit cost is given what is the
+maximum profit that you can make out of
+it you can make profit as carefully see
+D9 D9 is what D9 is the demand part D9
+into d8 minus d10 what is d8 d8 is the
+price and minus you cost so this formula
+comes up to be like this that your
+profit
+is your profit is basically
+demand into the revenue minus the price
+so that comes up to be sorry the demand
+into price minus the unit cost that
+comes up to be your profit now I have to
+do something to maximize this profit so
+I can write write it in a in a formal
+way also so I can write it like this
+that that okay so my profit is basically
+D into P minus C by C is the unit cost
+and D is also a function of P so
+basically P minus C so this I can find
+out for which P this becomes zero and
+this
+becomes negative I can solve that so in
+the in a previous class we have seen
+that this can be solved using solver in
+your Excel file so I will also use
+solver in my Excel to solve this thing
+so I will go to this and I will go to
+data and there there is a solver button
+in an previous video I've shown you if
+the this particular button is not there
+what to do to get this button so I will
+click on this
+one and when I click on this one so it
+is asking me that which one I will want
+to optimize so I will want to optimize
+D12 by changing so maximize D12 by
+changing what by changing my price so by
+changing
+d8 and d8 is greater than zero this you
+can probably delete and make the
+unconstraint variables non- negative
+that is enough so if we just select that
+and grg nonlinear because it's nonlinear
+function try to solve it you will get a
+solution and the solution is saying that
+$3.5 is the optimal price in this
+particular case and the profit in this
+particular case you are getting is $9
+because there will be six people who
+will be buying it your unit cost is $2
+so 3.5 minus $2 comes up to be $1.5 and
+then for $1.5
+into six is your demand 1.5 is your unit
+margin actually so 1.5 into six comes up
+to be $9 so that is something that you
+generate when you are doing a profit
+maximization and you can set up only one
+single price but in real life situation
+as I told that you can actually set out
+multiple levels of pricing so you can
+say that in in our uh in in in some of
+the uh places where I stayed it was 0 to
+100 units some price 100 to 150 units
+some other price 150 to 200 units some
+other unit price and that actually is
+dependent on how much is the willingness
+to pay of those people who actually
+consume up to that level so they keep on
+a tap on so keep on actually doing
+surveys or some things and they say that
+this demand curve that you have put is
+not always a linear curve it can be a
+broken linear but even if it is linear
+even if there are one single line that
+Divine defines the demand C still we can
+have prices at different levels and that
+is something that we will talk about
+right
+now so in this particular
+thing we have suggested that there are
+two types of price so let's say the high
+price and low price defined as HP and LP
+in this particular graph HP and LP and
+the cut off is something so people who
+are below this cut off has to pay so up
+to this cut off the charges is $3 and
+after this cut off the CES is let's say
+$6 or I will write five or two let's
+say5 or $2 now what is the situation
+that I have to find out so this is
+something that I have to decide my
+decision variables are three points
+my decision variables are basically
+three numbers the first number is what
+will be the cut
+off then the second decision is how much
+price how much unit
+price below the cut
+off and how much unit price
+above the cut
+off so this is basically the decision
+variable that we are trying to find out
+so you have to decide a cut of value up
+to a level and now I am talking about
+two price ranges there can be multiple
+price ranges there can be low price
+medium price and high price with the
+same demand cve you can try to find out
+that when the when the uh usage is
+between 0 to $5 one pricing 5 to $10
+another pricing and 10 to $15 another
+pricing so I will try to do that in this
+particular session itself I will try to
+do that so let's say right now I have
+been told that I can only have two
+particular cut off one particular cut
+off and there will be two prices high
+price and low price now remember that
+this thing there this particular uh it's
+it's a electricity and electricity is
+measured in units so one unit two unit
+and so on so these are the units that
+has been consumed the demand so one
+demand to demand and Etc and because we
+are trying to do um trying to actually
+focus on the uh on a on a continuous
+variable in my in here in this
+particular equation my demand is equal
+to 20 - 4 into price the assumption is
+that the demand is a continuous variable
+so because the assumption is that the
+demand is a continuous variable we have
+changed this unit one unit consumption
+two unit consumption to a continuous
+variable so one is basically zero and
+one's mean which is 0.5 two is one and
+two's means which is 1.5 and so on and I
+have till 20 I have taken so TI 20 units
+you can actually have in a real life
+situation it will be up to probably 100
+units or something like that or if the
+measurement of unit is different then
+then things will be different but let's
+say we are doing it up to 20 units we
+think that most of the people will
+actually purchase below 20 unit one
+other remember another thing is that so
+if I if the price is zero if the price
+is zero the maximum possible demand is
+20 you cannot according to this
+particular equation the demand cannot be
+higher than 20 in a practical situation
+because otherwise the price has to be
+negative that means somebody uses and
+you are paying him money which is not
+possible so when the price is zero
+demand is 20 so that's why we have taken
+up to 20 now what is the value thing the
+value is the willingness to pay so this
+is something that we remember in the
+bundling case we did this thing so that
+whenever your price your willingness to
+pay is higher than your price so let's
+say you have two options you have two
+options
+and option one
+and option
+two and you will choose option one over
+option
+two only when V1 - P1 is greater than
+vs2 minus P2 you will only then you will
+choose this option one where VI are
+value and P are
+price now VI if I change it to this
+value if I change it to the monetary
+term we can also say this is the
+willingness to pay how much money you
+are willing to pay that is the that is
+also proxy of value and you will choose
+this one over this one only when this
+happens so this is something is a basic
+thing and if you have three options or
+multiple options whichever has VI minus
+Pi maximum if you have multiple options
+you will maximize based on I VI us Pi so
+that is the same thing that we are going
+to do here so if you check carefully
+this is the value what is it come from
+the formula is 5
+-25 into C6 and what is the C6 C6 is the
+midpoint demand so a a continuous
+variable which is representing the
+demand of electricity 5 Min -25 into C6
+gives me the value what is value value
+is nothing but the willingness to pay
+the formula for the corresponding thing
+is this this is what we are using there
+as well so 5 -
+25 5 -25 into C6 and then I am dragging
+that up so I'm getting the same thing
+for all of them now what is the
+cumulative value so if somebody consumes
+carefully you see that if somebody when
+I consume only one unit this is the
+money that I'm with willing to
+pay when I'm I'm actually consuming two
+units for the last unit for the second
+unit the second person so let's say
+there are two each person is actually
+consuming one unit let's assume then the
+first person is willing to pay 4.875 the
+second person is willing to pay
+4.625 in other words if the same person
+is with actually using both the units
+then for the first unit he is willing to
+pay
+4.875 for second unit he is willing to
+pay
+4.625 for the third unit so it will
+slowly come down how much I am willing
+to pay for one extra it's like let's say
+you have been offered uh let's say one
+Suite so I am a Bengali so I will say
+one rasula so you have been offered one
+rasula I will probably pay 10 Rupees for
+that one rasula you give me another
+rasula I will probably want to pay a
+little bit less now I have already have
+the sweet uh taste on my mouth so I will
+pay another uh 7 rupees but if you keep
+on giving me rulas for the fifth seventh
+ninth one I am already stuffed so I'm
+not willing to pay the unit price for
+the extra rasgula will not be much
+higher not be like the first one where I
+paid 10 Rupees per rasgula so similarly
+here the unit cost is coming down you
+the the unit price that you are willing
+to pay for one extra unit of consumption
+is coming down so the then how much you
+willing to pay for two units that is
+nothing but this is the first unit and
+this is the second unit the summation of
+these two comes up to be 9.5 so 9.5 is
+the
+cumulative value up to Second unit
+similarly 13.85 is 9.5 plus
+4.375 that is the cumulative one so
+which is nothing but this cell 9 5 Cale
+plus 4.375 Cale these two sales together
+that is a cumulative price you are
+willing to
+pay when you are when when when you are
+consuming up to three units and you go
+on doing that till this thing so this is
+your basically the willingness to pay
+based on the demand function that is
+given now how much is the price I told
+let's say the cut off is let's say five
+let's assume that the cut off is five so
+if the cut off is five then up to five
+units you will pay $2 per unit so 5 into
+2 $10 up to fifth unit and then after
+that you will
+pay $5 per unit so that is what is
+written here so when D6 carefully 6 when
+D6 that means the unit consumed is less
+than F1 F1 means the cut off value when
+the consumption is less than the cut off
+value how much you how much you pay you
+pay actually F2 F2 is the high price
+okay so for here it is the other way for
+for uh if we are doing it in the other
+way for for uh lower consumption you
+will pay more for higher consumption you
+will pay less obviously so for for lower
+consumption F2 which is not the case for
+many many uh the domestic consumption in
+domestic consumption as you go up uh the
+charges the prices also go up and that
+is because the there are supply chain
+issues there the how the transmission
+happens and Etc are different there but
+in common situations always in all
+common situations let's say in
+industrial situation Etc the consumption
+goes up your unit prices come down so
+initially your unit prices will be high
+up to the cut off so I did it wrong
+actually initially so F2 F2 is the high
+price into D6 D6 is how much D6 is the
+consumption so this much is the money
+that you pay till your D6 is less than
+F1 that means till your consumption is
+less than the cut off now when it is
+higher than the cut off then what do you
+pay so let's say it is higher than the
+cut off then up to the cut off you will
+pay the high price that's why FS2 into
+fub1 F2 is the high price into F1 so if
+you have consumed seven units then 5
+into five high price five is the your
+cuto into five is your high price so 5
+into five plus the rest two units which
+is above the cut off for that you will
+pay 2 rupees so F3 which is the 2 rupees
+or $2 into D6 minus F1 which is the
+extra that is above the cut off so this
+is something that I have written
+carefully you see once more when D6 is
+smaller than F1 till my consumption is
+less than my cut off value I will pay
+high price for each consumption so high
+price is basically FS2 so that's why D6
+into FS2 into D6 is my overall payment
+but if by chance it is higher than the
+cut of value then what will I pay if it
+is higher than the cut off value then up
+to the cut off value I will pay the high
+price but anything extra I will pay the
+low price so up to the cut off that
+means up to F1 I will pay F2 that's why
+F2 into fub1 Plus for the rest rest of
+the things rest of the things means what
+D6 minus F1 for the rest of the things I
+will pay F3 so this is something that I
+have written and I have actually did it
+for it now what is the Surplus my
+Surplus
+is basically the V minus P vus pi to
+this minus this this is my
+Surplus so I have to make sure that I
+have to check that whether the Surplus
+is positive at some point yes so supp
+are positive in some point so there are
+some choices which the customers can
+make okay so I will put it here okay
+there are some choices for the customers
+can be there and they can make certain
+choices here so now you will see
+carefully that there are certain choices
+where it is positive and I have to find
+out out of this which one is maximum so
+if you CH check the formula it is saying
+that if maximum of H6 to H25 is greater
+than Z then put the maximum by chance if
+everything is negative put zero that is
+something that is meant so the maximum
+Surplus is three and how much is the
+value for corresponding to three 12 unit
+so you will see this one how did I get I
+did a match so so if H4 is greater than
+zero by chance this particular maximum
+suppli is greater than zero match H4 in
+this
+particular uh in the particular column
+otherwise give me zero so when this
+maximum suppli is zero the units B is
+also zero when maximum suppli is
+positive match at what unit it is being
+purchased so 12 units is being purchased
+what is the revenue for this 12 unit
+that is basically uh you can say V look
+up we look
+up this
+value if into
+this
+Cale and fourth
+column and match type is equal to false
+that means exact match so how much how
+much money I'm paying I'm searching i1
+which is 12 into this red uh uh or pink
+I would say pink uh box in the First
+Column of the pink box corresponding to
+12 I'm paying
+$39 so that $39 is coming here what is
+the product cost the product cost is
+units bought into the cost which is $2
+so how much is the profit my profit is
+basically this minus the production cost
+this is my profit now I have to find out
+so now see this is my output net output
+is $15 and this is my now if I change
+the cut off to six this value changes so
+this value becomes Z na actually I have
+to write
+it carefully so
+if this is greater than zero then only
+all of these things happens otherwise it
+is
+zero and then the production cost is
+also zero and the profit is also Zero by
+chance if this cut off is four then I
+get some value if the cut off is three I
+get some value so I can change it so I
+can change my uh this three sales and
+that will change my profit so this is
+something that I have to do now what
+will I do I will run a solver so in the
+running a solver there are certain
+constants that has been given carefully
+check so I have set my objective
+function this one and I'm maximizing
+this one by changing this three
+cells
+now fub1 to
+F3 so fub1 what is the minimum value of
+F1 the minimum value F1 is so how did I
+put this uh we have done this before or
+not so first of
+all just one minute so I will reset all
+everything so okay I'm maximizing this
+one by changing the three values such
+that these three values has to be lower
+than 20
+let's say I say the price is lower than
+20 so these all these three values are
+lower than 20 okay and what else uh this
+value is basically greater than
+one add and these two values are
+basically greater
+than I mean to say
+zero add and let's say take this two
+value as integer
+add anything else so fub1 to F3 has to
+be between 1 0 to 20 and this has to be
+integer and that is okay I think and the
+high price has to be higher than the low
+price that is also important so I will
+put that so another thing is that this
+high price has to be greater than equal
+to the low price okay so if I just check
+this and if I try try now try to run
+this one evolutionary is the method that
+I have chosen because here in the in
+this thing evolutionary is the method
+that I have chosen because there are
+lots of uh I would say lots of uh uh
+integer programming involved here there
+are also ifs whenever you say if this is
+happening or that is happening that is
+there in your calculation you should use
+evolutionary so I'm running
+solve and it is running evolutionary
+method takes some time in running this
+thing and it will try to solve uh uh and
+try to find out the best possible
+solution based on the optimization
+functions of integer programming so we
+are not going into the details of
+integer programming and Etc but it will
+do a little bit of that to find out that
+which particular option is based and we
+have chosen HP and LP to be integer so
+that is also something that will be
+taken care of it is currently running it
+might run for a minute or so and it will
+give you a result at any point of time
+if if you want to stop it so you can
+below you can see that the objective
+sale is $18 and it is not moving much
+but it is still trying in a real life
+situation in bigger problem you will see
+that that might move after 1 minute or 2
+minute and Etc but any point of time if
+you want to stop you can press an escape
+and it will give you the solution that
+it has find out up to that point up to
+that moment it has find out whatever it
+will give you that so I I can still
+continue if you do not want to stop you
+can continue or
+there are limits that that you can set
+when you when you actually run a uh run
+this kind of optimization function there
+a limit that can sell so solver cannot
+improve the solution anymore so I'm
+saying okay and it is saying that this
+should be the price the dollar they got
+is $18 so now I want to just show you
+this one that is when you are doing
+price maximiz profit maximization with
+one single price you are getting $9 when
+you are doing it with two possible price
+you are actually
+charging less for certain point people
+so $3.5 is the price here and here $6 is
+the initial price and $2 is later price
+so you are for high users you charging
+low and you are getting more money so
+that is something that becomes important
+here which we have to focus on so
+another thing that I would uh look here
+is this is almost very close to zero so
+that that might be uh uh something which
+which we have to take care of so ideally
+I would run this once more let's say 5 6
+and two or let's say 3 6 and two this is
+where I will start and in the solver
+thing I will not say F2 F3 as integer I
+will change this and say all of these
+things things are integer then things
+gets a little bit more good because
+putting a cut of 4.99 998 is practically
+not possible so
+uh so this has to be a integer so okay
+so F12 F2 integer and now I try to solve
+it so it is solving is quickly solving
+once more see $17 is where it got fixed
+and I can actually stop it right now so
+I can put an escape you will try out
+later point of time it is saying one 192
+and I think I can continue a little bit
+you can get better Solutions out of it
+one 192 is not such a good option you
+can actually get better Solutions if you
+go on and running
+so again Escape let's say so okay 19 and
+2 is the solution that I currently have
+got so so you put a $19 and $2 and you
+can find out some other options if you
+change the if the demand curve are
+different so that is something that I am
+trying to say when the prices we have
+two prices high price and low price and
+you can charge high price when the
+charges are uh when when the consumption
+is low and you can charge low price when
+the consumption is right so keep on
+going and see what it actually converges
+at the end I think it will converge in
+whatever values it is showing right now
+and we will continue on this particular
+discussion in our next slide next video
+so thank you thank you for being with me
+in this particular uh video I will meet
+you in the next video thank you
